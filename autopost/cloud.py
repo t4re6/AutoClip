@@ -371,6 +371,35 @@ def diagnose(cfg, posts, stand=None):
                 n = e["node"]
                 log(f"Diagnose: abgelehnt {kan.get(n.get('channelId'), '?')} {kurz_von.get(n['id'], n['id'])} "
                     f"({(n.get('dueAt') or '')[:10]}): {json.dumps(n.get('error'), ensure_ascii=False)[:300]}", leise=True)
+        # Wie puenktlich veroeffentlicht Buffer? (sentAt - dueAt in Sekunden, alt -> neu; X = abgelehnt)
+        q = ('query { posts(input:{organizationId:"%s", filter:{channelIds:%s}}, first:100) '
+             '{ edges { node { id status dueAt sentAt createdAt updatedAt channelId } } } }') % (
+             cfg["organization_id"], json.dumps([k["id"] for k in cfg["kanaele"].values()]))
+        nodes = [e["node"] for e in buffer(q)["posts"]["edges"]]
+        for name in sorted(set(kan.values())):
+            teile = []
+            for n in sorted((n for n in nodes if kan.get(n.get("channelId")) == name and n.get("status") in ("sent", "error")),
+                            key=lambda n: n.get("dueAt") or ""):
+                if n["status"] == "error":
+                    v = "X"
+                    if n.get("updatedAt") and n.get("dueAt"):
+                        v = f"X({(von_iso(n['updatedAt']) - von_iso(n['dueAt'])).total_seconds():.0f})"
+                elif n.get("sentAt") and n.get("dueAt"):
+                    v = f"{(von_iso(n['sentAt']) - von_iso(n['dueAt'])).total_seconds():.0f}"
+                else:
+                    v = "?"
+                teile.append(f"{lokal(von_iso(n['dueAt'])):%d.%H}h:{v}" if n.get("dueAt") else v)
+            log(f"Diagnose: {name} Verzug in s (Tag.Stunde:Sekunden): " + " ".join(teile), leise=True)
+        # Was die API aendern kann (nur Namen und Eingaben, es wird nichts aufgerufen)
+        m = buffer("{ __schema { mutationType { fields { name args { name %s } } } } }" % T)["__schema"]["mutationType"]["fields"]
+        log("Diagnose: Mutationen: " + ", ".join(x["name"] for x in m), leise=True)
+        for x in m:
+            if "ost" in x["name"] and any(w in x["name"].lower() for w in ("update", "edit", "delete", "remove", "schedul", "move", "retry")):
+                for a in x["args"]:
+                    n = typ(a["type"]).replace("!", "").replace("[]", "")
+                    d = buffer('{ __type(name:"%s") { inputFields { name %s } } }' % (n, T)).get("__type") or {}
+                    log(f"Diagnose: {x['name']}({a['name']}: {typ(a['type'])}) {{ "
+                        + ", ".join(f"{y['name']}: {typ(y['type'])}" for y in d.get("inputFields") or []) + " }", leise=True)
     except Exception as e:                                                    # Diagnose darf die Probe nie kippen
         log(f"Diagnose unvollständig: {type(e).__name__}: {str(e)[:200]}", leise=True)
 
