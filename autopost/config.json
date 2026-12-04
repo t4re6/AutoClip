@@ -1,0 +1,42 @@
+{
+ "organization_id": "6ad5c71dc05119067b743aa4",
+ "kanaele": {
+  "tiktok": {
+   "id": "6ad5c77d778b240e2f558e1d",
+   "slots": [
+    "12:15",
+    "19:30"
+   ]
+  },
+  "youtube": {
+   "id": "6ad5c761778b240e2f558d4c",
+   "slots": [
+    "13:00",
+    "20:00"
+   ]
+  }
+ },
+ "vorrat": 10,
+ "vorlauf_min": 20,
+ "youtube_kategorie": {
+  "arn-": "17",
+  "paradox-": "27",
+  "simply-": "27",
+  "smoking-": "27",
+  "poly-": "25",
+  "crim-": "24",
+  "folk-": "27",
+  "pick-": "20",
+  "fnstory-": "20",
+  "terafab-": "28",
+  "teslasolar-": "28",
+  "starlink-": "28",
+  "boring-": "28",
+  "verschw-": "24",
+  "*": "20"
+ },
+ "repo": "t4re6/AutoClip",
+ "zeitzone": "Europe/Zurich",
+ "aktiv": false,
+ "alarm_unter": 4
+}
