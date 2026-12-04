@@ -1,0 +1,42 @@
+name: Autopost
+
+# Füllt bei Buffer den Vorrat an geplanten Posts auf (TikTok und YouTube).
+# Läuft alle 30 Minuten in der Cloud, unabhängig vom PC. Erklärung: autopost/LIESMICH.md
+
+on:
+  schedule:
+    - cron: "7,37 * * * *"
+  workflow_dispatch:
+    inputs:
+      modus:
+        description: "normal = einplanen, probe = nur nachsehen (plant nichts ein)"
+        type: choice
+        options:
+          - normal
+          - probe
+        default: normal
+
+permissions:
+  contents: write
+
+concurrency:
+  group: autopost
+  cancel-in-progress: false
+
+jobs:
+  autopost:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Script holen
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          curl -sSf --retry 3 -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github.raw+json" \
+            "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/contents/autopost/cloud.py?ref=$GITHUB_SHA" -o cloud.py
+      - name: Buffer auffüllen
+        env:
+          BUFFER_KEY: ${{ secrets.BUFFER_KEY }}
+          GITHUB_TOKEN: ${{ github.token }}
+          MODUS: ${{ inputs.modus || 'normal' }}
+        run: python3 cloud.py
