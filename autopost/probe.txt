@@ -1,35 +1,35 @@
-04.12. 11:21  Lauf 2.2, Modus probe, pausiert: 156 Clips im Plan, 102 im Stand
-04.12. 11:21  Buffer-Abfrage: Variante «seiten+text»
-04.12. 11:21  Buffer: 100 Posts gelesen (neueste), 20 von 20 offenen wiedergefunden
-04.12. 11:21  Diagnose: tiktok scheduled: 10, tiktok sent: 40, youtube error: 7, youtube scheduled: 10, youtube sent: 33
-04.12. 11:21  Diagnose: Reihenfolge der Antwort: erster 2026-12-08T19:00:00.000Z (scheduled), letzter 2026-11-14T11:15:00.000Z (sent)
-04.12. 11:21  Diagnose: posts(after: String, first: Int, input: !PostsInput)
-04.12. 11:21  Diagnose: PostsInput { filter: PostsFiltersInput, organizationId: !OrganizationId, sort: []!PostSortInput }
-04.12. 11:21  Diagnose: PostsFiltersInput { channelIds: []!ChannelId, dueAt: DateTimeComparator, dueAtPresence: DateTimePresence, postTypes: []!PostType, status: []!PostStatus, tags: TagComparator, createdAt: DateTimeComparator }
-04.12. 11:21  Diagnose: Post hat Felder id, allowedActions, assets, author, channel, channelId, channelService, contentItemId, dueAt, error, externalLink, ideaId, isCustomScheduled, metadata, metrics, metricsUpdatedAt, notificationStatus, schedulingType, sentAt, sharedNow, shareMode, status, tags, text, via, createdAt, updatedAt
-04.12. 11:21  Diagnose: PostSortInput { direction: !SortDirection, field: !PostSortableKey }
-04.12. 11:21  Diagnose: PostStatus = draft | error | needs_approval | scheduled | sending | sent
-04.12. 11:21  Diagnose: PostType = carousel | event | ghost_post | offer | post | reel | regularVideo | short | story | thread | whats_new
-04.12. 11:21  Diagnose: SortDirection = asc | desc
-04.12. 11:21  Diagnose: PostSortableKey (ENUM) = dueAt | createdAt
-04.12. 11:21  Diagnose: Post.error: PostPublishingError, Post.sentAt: DateTime
-04.12. 11:21  Diagnose: PostPublishingError hat Felder message: !String, rawError: String, supportUrl: String
-04.12. 11:21  Diagnose: abgelehnt youtube smoking-15 (2026-11-28): {"message": "The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.", "rawError": "Looks like you've hit the limit of 2 posts per 24 hours.", "supportUrl": "https://support.buffer.com/articles/daily-posting-lim
-04.12. 11:21  Diagnose: abgelehnt youtube paradox-14 (2026-11-27): {"message": "The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.", "rawError": "Looks like you've hit the limit of 2 posts per 24 hours.", "supportUrl": "https://support.buffer.com/articles/daily-posting-lim
-04.12. 11:21  Diagnose: abgelehnt youtube smoking-12 (2026-11-25): {"message": "The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.", "rawError": "Looks like you've hit the limit of 2 posts per 24 hours.", "supportUrl": "https://support.buffer.com/articles/daily-posting-lim
-04.12. 11:21  Diagnose: abgelehnt youtube smoking-11 (2026-11-24): {"message": "The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.", "rawError": "Looks like you've hit the limit of 2 posts per 24 hours.", "supportUrl": "https://support.buffer.com/articles/daily-posting-lim
-04.12. 11:21  Diagnose: abgelehnt youtube smoking-10 (2026-11-22): {"message": "The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.", "rawError": "Looks like you've hit the limit of 2 posts per 24 hours.", "supportUrl": "https://support.buffer.com/articles/daily-posting-lim
-04.12. 11:21  Diagnose: abgelehnt youtube gta-bigsosa-clip11 (2026-11-20): {"message": "The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.", "rawError": "Looks like you've hit the limit of 2 posts per 24 hours.", "supportUrl": "https://support.buffer.com/articles/daily-posting-lim
-04.12. 11:21  Diagnose: abgelehnt youtube paradox-09 (2026-11-19): {"message": "The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.", "rawError": "Looks like you've hit the limit of 2 posts per 24 hours.", "supportUrl": "https://support.buffer.com/articles/daily-posting-lim
-04.12. 11:21  Diagnose: tiktok Verzug in s (Tag.Stunde:Sekunden): 14.12h:117 14.19h:199 15.12h:114 15.19h:199 16.12h:120 16.19h:172 17.12h:116 17.19h:247 18.12h:119 18.19h:198 19.12h:115 19.19h:211 20.12h:113 20.19h:227 21.12h:125 21.19h:148 22.12h:119 22.19h:195 23.12h:116 23.19h:201 24.12h:126 24.19h:227 25.12h:129 25.19h:211 26.12h:119 26.19h:228 27.12h:71 27.19h:223 28.12h:115 28.19h:196 29.12h:120 29.19h:140 30.12h:126 30.19h:158 01.12h:122 01.19h:210 02.12h:118 02.19h:232 03.12h:114 03.19h:234
-04.12. 11:21  Diagnose: youtube Verzug in s (Tag.Stunde:Sekunden): 14.13h:131 14.20h:160 15.13h:125 15.20h:153 16.13h:180 16.20h:318 17.13h:238 17.20h:277 18.13h:237 18.20h:260 19.13h:X(-328508) 19.20h:261 20.13h:222 20.20h:X(-431639) 21.13h:173 21.20h:166 22.13h:X(-426589) 22.20h:158 23.13h:234 23.20h:210 24.13h:X(-335202) 24.20h:258 25.13h:225 25.20h:X(-206503) 26.13h:292 26.20h:227 27.13h:X(-354101) 27.20h:251 28.13h:189 28.20h:X(-376107) 29.13h:165 29.20h:165 30.13h:193 30.20h:302 01.13h:237 01.20h:301 02.13h:271 02.20h:327 03.13h:256 03.20h:299
-04.12. 11:21  Diagnose: Mutationen: createPinterestBoard, refreshPinterestBoards, createSnippet, deleteSnippet, updateSnippet, createCollaborationNote, deleteCollaborationNote, updateCollaborationNote, createPost, deletePost, editPost, movePostInQueue, publishPostNow, addPostToContentItem, createContentItem, createContentItemDraft, deleteContentItem, promoteContentItemDraftToPosts, removePostFromContentItem, updateContentItem, updateContentItemDraft, createTag, deleteTag, updateTag, shortenLink, createPostTemplate, deletePostTemplate, updatePostTemplate, createIdea
-04.12. 11:21  Diagnose: deletePost(input: !DeletePostInput) { id: !PostId }
-04.12. 11:21  Diagnose: editPost(input: !EditPostInput) { id: !PostId, aiAssisted: Boolean, approvalChange: PostApprovalChange, assets: []!AssetInput, draftId: DraftId, dueAt: DateTime, ideaId: IdeaId, metadata: PostInputMetaData, mode: ShareMode, saveToDraft: Boolean, schedulingType: SchedulingType, source: String, tagIds: []!TagId, text: String }
-04.12. 11:21  Diagnose: movePostInQueue(input: !MovePostInQueueInput) { id: !PostId, position: !QueuePosition }
-04.12. 11:21  Diagnose: removePostFromContentItem(input: !RemovePostFromContentItemInput) { id: !ContentItemId, postId: !PostId }
-04.12. 11:21  Diagnose: deletePostTemplate(input: !DeletePostTemplateInput) { id: !PostTemplateId }
-04.12. 11:21  Diagnose: updatePostTemplate(input: !UpdatePostTemplateInput) { id: !PostTemplateId, body: String, description: String, emoji: String, title: String, visibility: PostTemplateVisibility }
+04.12. 11:36  Lauf 2.3, Modus probe, pausiert: 156 Clips im Plan, 102 im Stand
+04.12. 11:36  Buffer-Abfrage: Variante «seiten+text+fehler»
+04.12. 11:36  Buffer: 100 Posts gelesen (neueste), 20 von 20 offenen wiedergefunden
+04.12. 11:36  Diagnose: tiktok scheduled: 10, tiktok sent: 40, youtube error: 7, youtube scheduled: 10, youtube sent: 33
+04.12. 11:36  Diagnose: Reihenfolge der Antwort: erster 2026-12-08T19:00:00.000Z (scheduled), letzter 2026-11-14T11:15:00.000Z (sent)
+04.12. 11:36  Diagnose: posts(after: String, first: Int, input: !PostsInput)
+04.12. 11:36  Diagnose: PostsInput { filter: PostsFiltersInput, organizationId: !OrganizationId, sort: []!PostSortInput }
+04.12. 11:36  Diagnose: PostsFiltersInput { channelIds: []!ChannelId, dueAt: DateTimeComparator, dueAtPresence: DateTimePresence, postTypes: []!PostType, status: []!PostStatus, tags: TagComparator, createdAt: DateTimeComparator }
+04.12. 11:36  Diagnose: Post hat Felder id, allowedActions, assets, author, channel, channelId, channelService, contentItemId, dueAt, error, externalLink, ideaId, isCustomScheduled, metadata, metrics, metricsUpdatedAt, notificationStatus, schedulingType, sentAt, sharedNow, shareMode, status, tags, text, via, createdAt, updatedAt
+04.12. 11:36  Diagnose: PostSortInput { direction: !SortDirection, field: !PostSortableKey }
+04.12. 11:36  Diagnose: PostStatus = draft | error | needs_approval | scheduled | sending | sent
+04.12. 11:36  Diagnose: PostType = carousel | event | ghost_post | offer | post | reel | regularVideo | short | story | thread | whats_new
+04.12. 11:36  Diagnose: SortDirection = asc | desc
+04.12. 11:36  Diagnose: PostSortableKey (ENUM) = dueAt | createdAt
+04.12. 11:36  Diagnose: Post.error: PostPublishingError, Post.sentAt: DateTime
+04.12. 11:36  Diagnose: PostPublishingError hat Felder message: !String, rawError: String, supportUrl: String
+04.12. 11:36  Diagnose: abgelehnt youtube smoking-15 (2026-11-28): {"message": "The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.", "rawError": "Looks like you've hit the limit of 2 posts per 24 hours.", "supportUrl": "https://support.buffer.com/articles/daily-posting-lim
+04.12. 11:36  Diagnose: abgelehnt youtube paradox-14 (2026-11-27): {"message": "The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.", "rawError": "Looks like you've hit the limit of 2 posts per 24 hours.", "supportUrl": "https://support.buffer.com/articles/daily-posting-lim
+04.12. 11:36  Diagnose: abgelehnt youtube smoking-12 (2026-11-25): {"message": "The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.", "rawError": "Looks like you've hit the limit of 2 posts per 24 hours.", "supportUrl": "https://support.buffer.com/articles/daily-posting-lim
+04.12. 11:36  Diagnose: abgelehnt youtube smoking-11 (2026-11-24): {"message": "The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.", "rawError": "Looks like you've hit the limit of 2 posts per 24 hours.", "supportUrl": "https://support.buffer.com/articles/daily-posting-lim
+04.12. 11:36  Diagnose: abgelehnt youtube smoking-10 (2026-11-22): {"message": "The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.", "rawError": "Looks like you've hit the limit of 2 posts per 24 hours.", "supportUrl": "https://support.buffer.com/articles/daily-posting-lim
+04.12. 11:36  Diagnose: abgelehnt youtube gta-bigsosa-clip11 (2026-11-20): {"message": "The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.", "rawError": "Looks like you've hit the limit of 2 posts per 24 hours.", "supportUrl": "https://support.buffer.com/articles/daily-posting-lim
+04.12. 11:36  Diagnose: abgelehnt youtube paradox-09 (2026-11-19): {"message": "The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.", "rawError": "Looks like you've hit the limit of 2 posts per 24 hours.", "supportUrl": "https://support.buffer.com/articles/daily-posting-lim
+04.12. 11:36  Diagnose: tiktok Verzug in s (Tag.Stunde:Sekunden): 14.12h:117 14.19h:199 15.12h:114 15.19h:199 16.12h:120 16.19h:172 17.12h:116 17.19h:247 18.12h:119 18.19h:198 19.12h:115 19.19h:211 20.12h:113 20.19h:227 21.12h:125 21.19h:148 22.12h:119 22.19h:195 23.12h:116 23.19h:201 24.12h:126 24.19h:227 25.12h:129 25.19h:211 26.12h:119 26.19h:228 27.12h:71 27.19h:223 28.12h:115 28.19h:196 29.12h:120 29.19h:140 30.12h:126 30.19h:158 01.12h:122 01.19h:210 02.12h:118 02.19h:232 03.12h:114 03.19h:234
+04.12. 11:36  Diagnose: youtube Verzug in s (Tag.Stunde:Sekunden): 14.13h:131 14.20h:160 15.13h:125 15.20h:153 16.13h:180 16.20h:318 17.13h:238 17.20h:277 18.13h:237 18.20h:260 19.13h:X(-328508) 19.20h:261 20.13h:222 20.20h:X(-431639) 21.13h:173 21.20h:166 22.13h:X(-426589) 22.20h:158 23.13h:234 23.20h:210 24.13h:X(-335202) 24.20h:258 25.13h:225 25.20h:X(-206503) 26.13h:292 26.20h:227 27.13h:X(-354101) 27.20h:251 28.13h:189 28.20h:X(-376107) 29.13h:165 29.20h:165 30.13h:193 30.20h:302 01.13h:237 01.20h:301 02.13h:271 02.20h:327 03.13h:256 03.20h:299
+04.12. 11:36  Diagnose: Mutationen: createPinterestBoard, refreshPinterestBoards, createSnippet, deleteSnippet, updateSnippet, createCollaborationNote, deleteCollaborationNote, updateCollaborationNote, createPost, deletePost, editPost, movePostInQueue, publishPostNow, addPostToContentItem, createContentItem, createContentItemDraft, deleteContentItem, promoteContentItemDraftToPosts, removePostFromContentItem, updateContentItem, updateContentItemDraft, createTag, deleteTag, updateTag, shortenLink, createPostTemplate, deletePostTemplate, updatePostTemplate, createIdea
+04.12. 11:36  Diagnose: deletePost(input: !DeletePostInput) { id: !PostId }
+04.12. 11:36  Diagnose: editPost(input: !EditPostInput) { id: !PostId, aiAssisted: Boolean, approvalChange: PostApprovalChange, assets: []!AssetInput, draftId: DraftId, dueAt: DateTime, ideaId: IdeaId, metadata: PostInputMetaData, mode: ShareMode, saveToDraft: Boolean, schedulingType: SchedulingType, source: String, tagIds: []!TagId, text: String }
+04.12. 11:36  Diagnose: movePostInQueue(input: !MovePostInQueueInput) { id: !PostId, position: !QueuePosition }
+04.12. 11:36  Diagnose: removePostFromContentItem(input: !RemovePostFromContentItemInput) { id: !ContentItemId, postId: !PostId }
+04.12. 11:36  Diagnose: deletePostTemplate(input: !DeletePostTemplateInput) { id: !PostTemplateId }
+04.12. 11:36  Diagnose: updatePostTemplate(input: !UpdatePostTemplateInput) { id: !PostTemplateId, body: String, description: String, emoji: String, title: String, visibility: PostTemplateVisibility }
 
 # AutoVideo: Stand
 
@@ -75,14 +75,14 @@ Insgesamt veröffentlicht: TikTok 92, YouTube 85
 
 ## Probleme
 
-- smoking-15 auf YouTube: von der Plattform abgelehnt (28.11.)
-- paradox-14 auf YouTube: von der Plattform abgelehnt (27.11.)
-- smoking-12 auf YouTube: von der Plattform abgelehnt (25.11.)
-- smoking-11 auf YouTube: von der Plattform abgelehnt (24.11.)
-- smoking-10 auf YouTube: von der Plattform abgelehnt (22.11.)
-- gta-bigsosa-clip11 auf YouTube: von der Plattform abgelehnt (20.11.)
-- paradox-09 auf YouTube: von der Plattform abgelehnt (19.11.)
+- smoking-15 auf YouTube: nicht veröffentlicht (28.11.). Tageslimit von Buffer erreicht (2 Posts in 24 Stunden)
+- paradox-14 auf YouTube: nicht veröffentlicht (27.11.). Tageslimit von Buffer erreicht (2 Posts in 24 Stunden)
+- smoking-12 auf YouTube: nicht veröffentlicht (25.11.). Tageslimit von Buffer erreicht (2 Posts in 24 Stunden)
+- smoking-11 auf YouTube: nicht veröffentlicht (24.11.). Tageslimit von Buffer erreicht (2 Posts in 24 Stunden)
+- smoking-10 auf YouTube: nicht veröffentlicht (22.11.). Tageslimit von Buffer erreicht (2 Posts in 24 Stunden)
+- gta-bigsosa-clip11 auf YouTube: nicht veröffentlicht (20.11.). Tageslimit von Buffer erreicht (2 Posts in 24 Stunden)
+- paradox-09 auf YouTube: nicht veröffentlicht (19.11.). Tageslimit von Buffer erreicht (2 Posts in 24 Stunden)
 
 ---
-Das Auffüllen läuft alle 30 Minuten als GitHub-Action (`autopost/cloud.py`, Version 2.2), auch wenn der PC aus ist.
-Zuletzt bestätigter Lauf: Fr 04.12. 11:21 <!-- puls 2026-12-04T10:21:08.000Z -->
+Das Auffüllen läuft alle 30 Minuten als GitHub-Action (`autopost/cloud.py`, Version 2.3), auch wenn der PC aus ist.
+Zuletzt bestätigter Lauf: Fr 04.12. 11:36 <!-- puls 2026-12-04T10:36:09.000Z -->
