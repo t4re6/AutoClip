@@ -1452,11 +1452,6 @@
     "id": "6b10ae9c5a3ee983ae28e106",
     "status": "scheduled",
     "dueAt": "2026-12-07T18:30:00.000Z"
-   },
-   "youtube": {
-    "id": "6b10ae9d6842936700b2202c",
-    "status": "scheduled",
-    "dueAt": "2026-12-07T19:00:00.000Z"
    }
   },
   "fnstory-02": {
@@ -1483,7 +1478,7 @@
  },
  "meta": {
   "version": 2,
-  "zeit": "2026-12-04 12:30",
+  "zeit": "2026-12-04 12:31",
   "herkunft": "Umzug vom PC-Script am 04.12.2026",
   "abfrage": "seiten+text+fehler",
   "fehlversuche": {},
@@ -1496,7 +1491,6 @@
   },
   "umbau_offen": {
    "youtube": [
-    "6b10ae9d6842936700b2202c",
     "6b1009aac8fd4a300f38f199",
     "6b0f1ccddfc081cb313a28a8",
     "6b0ebd0cae63d4b0f7cdfd54",
