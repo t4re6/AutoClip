@@ -1416,6 +1416,11 @@
     "id": "6b0ebd0a60a475d574d0be59",
     "status": "scheduled",
     "dueAt": "2026-12-06T11:15:00.000Z"
+   },
+   "youtube": {
+    "id": "6b12a4861aff23c60e69a3f0",
+    "status": "scheduled",
+    "dueAt": "2026-12-06T12:30:00.000Z"
    }
   },
   "paradox-31": {
