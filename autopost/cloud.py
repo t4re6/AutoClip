@@ -26,7 +26,9 @@ MODUS (Umgebungsvariable): normal | probe (liest Buffer, plant nichts ein, schre
 import base64
 import datetime as dt
 import json
+import math
 import os
+import re
 import sys
 import time
 import traceback
@@ -34,7 +36,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 
-VERSION = "2.2"
+VERSION = "2.3"
 REPO = os.environ.get("GITHUB_REPOSITORY", "t4re6/AutoClip")
 BRANCH = os.environ.get("AUTOPOST_BRANCH", "main")
 GH_API = os.environ.get("AUTOPOST_API") or os.environ.get("GITHUB_API_URL", "https://api.github.com")
@@ -45,9 +47,17 @@ DIR = "autopost"
 OFFEN = ("scheduled", "sending")
 TAGE = ["Mo", "Di", "Mi", "Do", "Fr", "Sa", "So"]
 
+ZAEHLT = ("scheduled", "sending", "sent")      # was bei Buffer fuers Tageslimit zaehlt
+
 DEFAULT = {
     "vorrat": 10, "vorlauf_min": 20, "zeitzone": "Europe/Zurich", "aktiv": True, "alarm_unter": 4,
     "youtube_kategorie": {"*": "20"},
+    # Buffer veroeffentlicht im Gratis-Plan hoechstens 2 YouTube-Shorts in 24 Stunden (gleitend, nicht pro Kalendertag).
+    # Zwei Posts im festen 24-Stunden-Takt liegen genau auf der Grenze und scheitern deshalb immer wieder (gemessen:
+    # Buffer braucht bei YouTube 2 bis 6 Minuten bis zur Veroeffentlichung, mal mehr, mal weniger). Darum haelt das
+    # Script zum vorletzten Post 24 Stunden plus Puffer Abstand und rueckt dafuer bis `slot_spielraum_min` hinter
+    # den Slot. Reicht das nicht, laesst es den Slot aus.
+    "tageslimit": {"youtube": 2}, "limit_puffer_min": 15, "slot_spielraum_min": 90,
 }
 
 CREATE = """mutation($input: CreatePostInput!){ createPost(input:$input){ __typename
@@ -58,6 +68,8 @@ CREATE = """mutation($input: CreatePostInput!){ createPost(input:$input){ __type
 
 # Abfragen von neu nach alt. Die letzte ist die des alten PC-Scripts und hat nachweislich funktioniert.
 POSTS = [
+    ("seiten+text+fehler", """query($after: String){ posts(input:{organizationId:"%(org)s", filter:{channelIds:%(ids)s}}, first:100, after:$after) {
+  edges { node { id status dueAt channelId externalLink text sentAt error { message rawError } } } pageInfo { hasNextPage endCursor } } }"""),
     ("seiten+text", """query($after: String){ posts(input:{organizationId:"%(org)s", filter:{channelIds:%(ids)s}}, first:100, after:$after) {
   edges { node { id status dueAt channelId externalLink text } } pageInfo { hasNextPage endCursor } } }"""),
     ("seiten", """query($after: String){ posts(input:{organizationId:"%(org)s", filter:{channelIds:%(ids)s}}, first:100, after:$after) {
@@ -269,7 +281,8 @@ def hole_posts(cfg, state, gesucht):
     """Posts der eigenen Kanaele. Liefert (liste, vollstaendig, hat_text).
     Blaettert, bis alle gesuchten IDs gefunden sind oder Buffer nichts mehr hat."""
     arg = {"org": cfg["organization_id"], "ids": json.dumps([k["id"] for k in cfg["kanaele"].values()])}
-    start = state.setdefault("meta", {}).get("abfrage", 0)
+    merk = state.setdefault("meta", {}).get("abfrage")
+    start = next((i for i, (n, _) in enumerate(POSTS) if n == merk), 0)
     fehler = None
     for i in list(range(start, len(POSTS))) + list(range(0, start)):
         name, q = POSTS[i]
@@ -288,11 +301,11 @@ def hole_posts(cfg, state, gesucht):
                 if gesucht <= {p["id"] for p in posts}:
                     break                             # alles Offene gefunden, aeltere Seiten braucht es nicht
                 after = info.get("endCursor")
-            if state["meta"].get("abfrage") != i:
-                state["meta"]["abfrage"] = i
-                log(f"Buffer-Abfrage: Variante «{name}»")
+            if merk != name:
+                state["meta"]["abfrage"] = name
+                log(f"Buffer-Abfrage: Variante «{name}»", leise=True)
             mine = {k["id"] for k in cfg["kanaele"].values()}
-            return [p for p in posts if p.get("channelId") in mine], voll, "text" in q
+            return [p for p in posts if p.get("channelId") in mine], voll, bool(re.search(r"\btext\b", q))
         except BufferFehler as e:
             fehler = e
             log(f"Buffer-Abfrage «{name}» geht nicht: {str(e)[:300]}", leise=True)
@@ -450,6 +463,54 @@ def norm(s):
     return " ".join((s or "").split())
 
 
+def grund(err):
+    """Fehlermeldung von Buffer in einem kurzen Satz."""
+    if not isinstance(err, dict):
+        return str(err)[:160]
+    roh = " ".join(str(err.get(k) or "") for k in ("message", "rawError"))
+    m = re.search(r"limit of (\d+) posts? per 24 hours", roh)
+    if m or "daily posting limit" in roh.lower():
+        return f"Tageslimit von Buffer erreicht ({m.group(1) + ' Posts' if m else 'zu viele Posts'} in 24 Stunden)"
+    return " ".join((err.get("message") or err.get("rawError") or "ohne Angabe").split())[:160]
+
+
+def zeitpunkt(p):
+    """Wann ein Post bei Buffer fuers Tageslimit zaehlt: geplante Zeit, bei veroeffentlichten die spaetere von beiden."""
+    z = von_iso(p["dueAt"])
+    if p.get("sentAt"):
+        try:
+            z = max(z, von_iso(p["sentAt"]))
+        except ValueError:
+            pass
+    return z
+
+
+def termin(slots, nach, zeiten, limit, fenster, spielraum):
+    """Naechster Termin nach `nach` (lokale Zeit). Ohne Tageslimit der naechste Slot. Mit Tageslimit duerfen im
+    Fenster vor dem Termin hoechstens limit-1 Posts liegen: dafuer rueckt er bis `spielraum` Minuten hinter den
+    Slot, sonst wird der Slot ausgelassen. Spaetere, schon feststehende Posts duerfen durch den neuen Termin
+    ebenfalls nicht ueber das Limit kommen."""
+    anker = next_slot(slots, nach)
+    if not limit:
+        return anker
+    zs = sorted(zeiten)
+    for _ in range(400):
+        t0 = t = nach_utc(anker)
+        for _ in range(50):
+            im = [z for z in zs if t - fenster < z <= t]
+            if len(im) < limit:
+                break
+            t = im[len(im) - limit] + fenster
+        schub = max(0, math.ceil((t - t0).total_seconds() / 60))
+        if schub <= spielraum:
+            t = t0 + dt.timedelta(minutes=schub)
+            spaeter = [u for u in zs if t < u < t + fenster]
+            if all(sum(1 for z in zs if u - fenster < z < u) + 1 < limit for u in spaeter):
+                return anker + dt.timedelta(minutes=schub)
+        anker = next_slot(slots, anker)
+    raise Schluss("kein Termin gefunden, der das Tageslimit einhält")
+
+
 class Lauf:
     def __init__(self):
         self.alarme = []          # (schluessel, text)
@@ -490,13 +551,20 @@ def sync(L, cfg, posts, voll):
                 p["dueAt"] = n["dueAt"]
                 L.geaendert = True
                 log(f"{kanal}: {kurz} wurde in Buffer verschoben auf {tag(lokal(von_iso(n['dueAt'])))}")
+            if n["status"] == "error" and n.get("error") and not p.get("fehler"):
+                p["fehler"] = grund(n["error"])
+                L.geaendert = True
+            if n["status"] == "sent" and n.get("sentAt") and p.get("sentAt") != n["sentAt"]:
+                p["sentAt"] = n["sentAt"]
+                L.geaendert = True
             if n["status"] != p.get("status"):
                 p["status"] = n["status"]
                 L.geaendert = True
                 if n.get("externalLink"):
                     p["url"] = n["externalLink"]
                 if n["status"] == "error":
-                    L.alarm(f"error:{kurz}:{kanal}", f"{kanal} hat {kurz} abgelehnt, in Buffer nachsehen")
+                    L.alarm(f"error:{kurz}:{kanal}", f"{kanal} hat {kurz} abgelehnt"
+                            + (f": {p['fehler']}" if p.get("fehler") else ", in Buffer nachsehen"))
                 elif n["status"] == "sent":
                     log(f"{kanal}: veröffentlicht — {kurz}  {p.get('url', '')}")
                 else:
@@ -556,6 +624,15 @@ def fuellen(L, cfg, plan, posts, voll, hat_text, im_repo):
         fremd = {von_iso(p["dueAt"]): p for p in bei_buffer if p["id"] not in eigene and p.get("dueAt")}
         letzte = max([lokal(von_iso(p["dueAt"])) for p in mine if p.get("dueAt")] + [now])
         blockiert, skip = None, set()
+        limit = (cfg.get("tageslimit") or {}).get(kanal)
+        fenster = dt.timedelta(hours=24, minutes=cfg["limit_puffer_min"])
+        zeiten = [zeitpunkt(p) for p in mine if p.get("dueAt") and p.get("status") in ZAEHLT]
+        frueh = lambda: max(letzte, now + dt.timedelta(minutes=cfg["vorlauf_min"]))
+
+        def fremde_zeiten():
+            """Posts, die Buffer auf dem Kanal kennt, der Stand aber nicht (von Hand eingeplant): zaehlen fuers Limit mit."""
+            return [zeitpunkt(p) for p in posts if p.get("channelId") == kc["id"] and p.get("id") not in eigene
+                    and p.get("dueAt") and p.get("status") in ZAEHLT]
 
         def aussetzen(item, serie, grund):
             """Clip lässt sich gerade nicht einplanen. Liefert True, wenn der Kanal deshalb warten muss."""
@@ -582,7 +659,8 @@ def fuellen(L, cfg, plan, posts, voll, hat_text, im_repo):
             # naechster Slot; liegt dort schon ein Post, den der Stand nicht kennt, wird er uebernommen oder umgangen
             uebernommen = False
             while True:
-                due = next_slot(kc["slots"], max(letzte, now + dt.timedelta(minutes=cfg["vorlauf_min"])))
+                # ohne die fremden Posts gerechnet: so kommt derselbe Termin heraus wie in dem Lauf, der den Post angelegt hat
+                due = termin(kc["slots"], frueh(), zeiten, limit, fenster, cfg["slot_spielraum_min"])
                 f = fremd.get(nach_utc(due))
                 if f is None:
                     break
@@ -591,18 +669,24 @@ def fuellen(L, cfg, plan, posts, voll, hat_text, im_repo):
                     del fremd[nach_utc(due)]
                     L.state["clips"].setdefault(kurz, {})[kanal] = {"id": f["id"], "status": f["status"], "dueAt": f["dueAt"]}
                     eigene.add(f["id"])
+                    zeiten.append(nach_utc(due))
                     log(f"{kanal}: {kurz} lag schon bei Buffer ({tag(due)}), in den Stand übernommen")
                     L.speichern(f"{kurz} uebernommen")
                     uebernommen = True
                     break
             if uebernommen:
                 continue
+            if limit:
+                fz = fremde_zeiten()
+                if fz:
+                    due = termin(kc["slots"], frueh(), zeiten + fz, limit, fenster, cfg["slot_spielraum_min"])
             if frei <= 0:
                 break
             if not cfg["aktiv"] or MODUS != "normal":
                 log(f"[{'probe' if MODUS != 'normal' else 'pausiert'}] {kanal}: würde einplanen {tag(due)} — {kurz}", leise=True)
                 L.state["clips"].setdefault(kurz, {})[kanal] = {"id": None, "status": "probe", "dueAt": iso(nach_utc(due))}
                 L.probe.append((kurz, kanal))
+                zeiten.append(nach_utc(due))
                 letzte, frei = due, frei - 1
                 continue
             key = f"{kurz}:{kanal}"
@@ -638,6 +722,7 @@ def fuellen(L, cfg, plan, posts, voll, hat_text, im_repo):
             eigene.add(post["id"])
             log(f"{kanal}: eingeplant {tag(due)} — {kurz}")
             L.speichern(f"{kurz} auf {kanal} eingeplant")
+            zeiten.append(nach_utc(due))
             letzte, frei, neu = due, frei - 1, neu + 1
         # Vorrat pruefen
         stand = sum(1 for e in L.state["clips"].values() for k, p in e.items() if k == kanal and p.get("status") in OFFEN)
@@ -729,7 +814,8 @@ def status_md(L, cfg, plan, protokoll=()):
         for k, p in e.items():
             if p.get("status") in ("error", "fehlt"):
                 wann = f" ({lokal(von_iso(p['dueAt'])):%d.%m.})" if p.get("dueAt") else ""
-                alt.append((p.get("dueAt", ""), f"- {kurz} auf {name(k)}: {'von der Plattform abgelehnt' if p['status'] == 'error' else 'bei Buffer nicht mehr gefunden'}{wann}"))
+                was = "bei Buffer nicht mehr gefunden" if p["status"] == "fehlt" else ("nicht veröffentlicht" if p.get("fehler") else "von der Plattform abgelehnt")
+                alt.append((p.get("dueAt", ""), f"- {kurz} auf {name(k)}: {was}{wann}" + (f". {p['fehler']}" if p.get("fehler") else "")))
     prob += [x for _, x in sorted(alt, reverse=True)]
     if prob:
         out += ["", "## Probleme", ""] + prob
