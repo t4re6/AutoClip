@@ -1,12 +1,11 @@
 # AutoVideo: Stand
 
-Stand: Fr 04.12.2026 12:37 · bei Buffer eingeplant: TikTok 10, YouTube 10 · im Plan warten 61 Clips · reicht bis etwa Sa 09.01.2027
+Stand: Fr 04.12.2026 13:06 · bei Buffer eingeplant: TikTok 10, YouTube 10 · im Plan warten 60 Clips · reicht bis etwa Fr 08.01.2027
 
 ## Fix bei Buffer eingeplant
 
 | Clip | TikTok | YouTube |
 |---|---|---|
-| paradox-26 — Das Lügner-Paradoxon | – | Fr 04.12. 13:00 |
 | paradox-27 — Das Hirsekorn-Paradoxon | Fr 04.12. 19:30 | Fr 04.12. 20:20 |
 | paradox-28 — Das Boltzmann-Gehirn | Sa 05.12. 12:15 | Sa 05.12. 13:15 |
 | paradox-29 — Das Paradoxon der Anreicherung | Sa 05.12. 19:30 | Sa 05.12. 20:35 |
@@ -16,18 +15,18 @@ Stand: Fr 04.12.2026 12:37 · bei Buffer eingeplant: TikTok 10, YouTube 10 · im
 | fnstory-01 — Fortnite-Story Teil 1/10: Der Nullpunkt | Mo 07.12. 19:30 | Mo 07.12. 21:05 |
 | fnstory-02 — Fortnite-Story Teil 2/10: Geno, die Schleife und die Sieben | Di 08.12. 12:15 | Di 08.12. 14:00 |
 | fnstory-03 — Fortnite-Story Teil 3/10: Der Besucher und der Würfel | Di 08.12. 19:30 | Di 08.12. 21:20 |
-| fnstory-04 — Fortnite-Story Teil 4/10: Das Monster und der Mech | Mi 09.12. 12:15 | – |
+| fnstory-04 — Fortnite-Story Teil 4/10: Das Monster und der Mech | Mi 09.12. 12:15 | Mi 09.12. 14:15 |
 
 ## Wartet im Plan
 
-61 Clips. Als Nächstes:
+60 Clips. Als Nächstes:
 
 - TikTok: fnstory-05, fnstory-06, fnstory-07, fnstory-08, fnstory-09, fnstory-10, terafab-1, terafab-2 …
-- YouTube: fnstory-04, fnstory-05, fnstory-06, fnstory-07, fnstory-08, fnstory-09, fnstory-10, paradox-09 …
+- YouTube: fnstory-05, fnstory-06, fnstory-07, fnstory-08, fnstory-09, fnstory-10, paradox-09, gta-bigsosa-clip11 …
 
 ## Zuletzt veröffentlicht
 
-- Fr 04.12. 12:15 · paradox-26 — Das Lügner-Paradoxon · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7715405943617506599) · YouTube: scheduled
+- Fr 04.12. 13:00 · paradox-26 — Das Lügner-Paradoxon · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7715405943617506599) · [YouTube](https://www.youtube.com/shorts/nzGVH920mrM)
 - Do 03.12. 20:00 · paradox-25 — Das Karten-Paradoxon · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7715147381435600161) · [YouTube](https://www.youtube.com/shorts/2x1YosAFc0s)
 - Do 03.12. 13:00 · paradox-24 — Hilberts Hotel · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7715034821050846503) · [YouTube](https://www.youtube.com/shorts/DQFcBGRlyAA)
 - Mi 02.12. 20:00 · paradox-23 — Das Pfeil-Paradoxon · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7714776426066529569) · [YouTube](https://www.youtube.com/watch?v=-dnNr5xDA0U)
@@ -40,7 +39,7 @@ Stand: Fr 04.12.2026 12:37 · bei Buffer eingeplant: TikTok 10, YouTube 10 · im
 - So 29.11. 13:00 · paradox-16 — Die unerwartete Hinrichtung · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7713550512448081185) · [YouTube](https://www.youtube.com/shorts/T6o4YkIntUA)
 - Sa 28.11. 19:30 · smoking-15 — Gleicher Rauch, andere Welt · [TikTok](https://www.tiktok.com/@usert4re69298394883925/video/7713291848529317153?utm_campaign=tt4d_open_api&utm_source=7103819247981182978) · YouTube: offen
 
-Insgesamt veröffentlicht: TikTok 93, YouTube 85
+Insgesamt veröffentlicht: TikTok 93, YouTube 86
 
 ## Protokoll
 
@@ -64,8 +63,10 @@ Insgesamt veröffentlicht: TikTok 93, YouTube 85
 04.12. 12:37  youtube: smoking-12 wird nachgeholt (war am 25.11. nicht veröffentlicht)
 04.12. 12:37  youtube: paradox-14 wird nachgeholt (war am 27.11. nicht veröffentlicht)
 04.12. 12:37  youtube: smoking-15 wird nachgeholt (war am 28.11. nicht veröffentlicht)
+04.12. 13:06  youtube: veröffentlicht — paradox-26  https://www.youtube.com/shorts/nzGVH920mrM
+04.12. 13:06  youtube: eingeplant Mi 09.12. 14:15 — fnstory-04
 ```
 
 ---
 Das Auffüllen läuft alle 30 Minuten als GitHub-Action (`autopost/cloud.py`, Version 2.6), auch wenn der PC aus ist.
-Zuletzt bestätigter Lauf: Fr 04.12. 12:37 <!-- puls 2026-12-04T11:37:49.000Z -->
+Zuletzt bestätigter Lauf: Fr 04.12. 13:06 <!-- puls 2026-12-04T12:06:03.000Z -->
