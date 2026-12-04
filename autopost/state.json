@@ -1440,6 +1440,11 @@
     "id": "6b0fff5b36ff560ac7a4eb04",
     "status": "scheduled",
     "dueAt": "2026-12-07T11:15:00.000Z"
+   },
+   "youtube": {
+    "id": "6b12a48ba62369c6f2d7c155",
+    "status": "scheduled",
+    "dueAt": "2026-12-07T12:45:00.000Z"
    }
   },
   "fnstory-01": {
