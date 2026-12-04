@@ -1,12 +1,12 @@
 # AutoVideo: Stand
 
-Stand: Fr 04.12.2026 11:57 · bei Buffer eingeplant: TikTok 10, YouTube 10 · im Plan warten 54 Clips · reicht bis etwa Mo 04.01.2027
+Stand: Fr 04.12.2026 12:18 · bei Buffer eingeplant: TikTok 10, YouTube 10 · im Plan warten 54 Clips · reicht bis etwa Di 05.01.2027
 
 ## Fix bei Buffer eingeplant
 
 | Clip | TikTok | YouTube |
 |---|---|---|
-| paradox-26 — Das Lügner-Paradoxon | Fr 04.12. 12:15 | Fr 04.12. 13:00 |
+| paradox-26 — Das Lügner-Paradoxon | – | Fr 04.12. 13:00 |
 | paradox-27 — Das Hirsekorn-Paradoxon | Fr 04.12. 19:30 | Fr 04.12. 20:00 |
 | paradox-28 — Das Boltzmann-Gehirn | Sa 05.12. 12:15 | Sa 05.12. 13:00 |
 | paradox-29 — Das Paradoxon der Anreicherung | Sa 05.12. 19:30 | Sa 05.12. 20:00 |
@@ -16,6 +16,7 @@ Stand: Fr 04.12.2026 11:57 · bei Buffer eingeplant: TikTok 10, YouTube 10 · im
 | fnstory-01 — Fortnite-Story Teil 1/10: Der Nullpunkt | Mo 07.12. 19:30 | Mo 07.12. 20:00 |
 | fnstory-02 — Fortnite-Story Teil 2/10: Geno, die Schleife und die Sieben | Di 08.12. 12:15 | Di 08.12. 13:00 |
 | fnstory-03 — Fortnite-Story Teil 3/10: Der Besucher und der Würfel | Di 08.12. 19:30 | Di 08.12. 20:00 |
+| fnstory-04 — Fortnite-Story Teil 4/10: Das Monster und der Mech | Mi 09.12. 12:15 | – |
 
 ## Wartet im Plan
 
@@ -23,6 +24,7 @@ Stand: Fr 04.12.2026 11:57 · bei Buffer eingeplant: TikTok 10, YouTube 10 · im
 
 ## Zuletzt veröffentlicht
 
+- Fr 04.12. 12:15 · paradox-26 — Das Lügner-Paradoxon · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7715405943617506599) · YouTube: scheduled
 - Do 03.12. 20:00 · paradox-25 — Das Karten-Paradoxon · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7715147381435600161) · [YouTube](https://www.youtube.com/shorts/2x1YosAFc0s)
 - Do 03.12. 13:00 · paradox-24 — Hilberts Hotel · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7715034821050846503) · [YouTube](https://www.youtube.com/shorts/DQFcBGRlyAA)
 - Mi 02.12. 20:00 · paradox-23 — Das Pfeil-Paradoxon · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7714776426066529569) · [YouTube](https://www.youtube.com/watch?v=-dnNr5xDA0U)
@@ -34,9 +36,8 @@ Stand: Fr 04.12.2026 11:57 · bei Buffer eingeplant: TikTok 10, YouTube 10 · im
 - So 29.11. 20:00 · paradox-17 — Warum ist Wasser billiger als Diamanten? · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7713662916557540641) · [YouTube](https://www.youtube.com/shorts/FoZa81ZqRsw)
 - So 29.11. 13:00 · paradox-16 — Die unerwartete Hinrichtung · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7713550512448081185) · [YouTube](https://www.youtube.com/shorts/T6o4YkIntUA)
 - Sa 28.11. 19:30 · smoking-15 — Gleicher Rauch, andere Welt · [TikTok](https://www.tiktok.com/@usert4re69298394883925/video/7713291848529317153?utm_campaign=tt4d_open_api&utm_source=7103819247981182978) · YouTube: error
-- Sa 28.11. 13:00 · paradox-15 — Das Sparparadoxon · [TikTok](https://www.tiktok.com/@usert4re69298394883925/video/7713179390917594407?utm_campaign=tt4d_open_api&utm_source=7103819247981182978) · [YouTube](https://www.youtube.com/shorts/AHO5v4UDCOM)
 
-Insgesamt veröffentlicht: TikTok 92, YouTube 85
+Insgesamt veröffentlicht: TikTok 93, YouTube 85
 
 ## Probleme
 
@@ -48,6 +49,13 @@ Insgesamt veröffentlicht: TikTok 92, YouTube 85
 - gta-bigsosa-clip11 auf YouTube: nicht veröffentlicht (20.11.). Tageslimit von Buffer erreicht (2 Posts in 24 Stunden)
 - paradox-09 auf YouTube: nicht veröffentlicht (19.11.). Tageslimit von Buffer erreicht (2 Posts in 24 Stunden)
 
+## Protokoll
+
+```
+04.12. 12:18  tiktok: veröffentlicht — paradox-26  https://tiktok.com/@usert4re69298394883925/video/7715405943617506599
+04.12. 12:18  tiktok: eingeplant Mi 09.12. 12:15 — fnstory-04
+```
+
 ---
 Das Auffüllen läuft alle 30 Minuten als GitHub-Action (`autopost/cloud.py`, Version 2.4), auch wenn der PC aus ist.
-Zuletzt bestätigter Lauf: Fr 04.12. 11:57 <!-- puls 2026-12-04T10:57:07.000Z -->
+Zuletzt bestätigter Lauf: Fr 04.12. 12:18 <!-- puls 2026-12-04T11:18:46.000Z -->
