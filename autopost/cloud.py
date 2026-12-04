@@ -36,7 +36,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 
-VERSION = "2.4"
+VERSION = "2.5"
 REPO = os.environ.get("GITHUB_REPOSITORY", "t4re6/AutoClip")
 BRANCH = os.environ.get("AUTOPOST_BRANCH", "main")
 GH_API = os.environ.get("AUTOPOST_API") or os.environ.get("GITHUB_API_URL", "https://api.github.com")
@@ -58,6 +58,10 @@ DEFAULT = {
     # Script zum vorletzten Post 24 Stunden plus Puffer Abstand und rueckt dafuer bis `slot_spielraum_min` hinter
     # den Slot. Reicht das nicht, laesst es den Slot aus.
     "tageslimit": {"youtube": 2}, "limit_puffer_min": 15, "slot_spielraum_min": 90,
+    # Darf das Script eigene, noch nicht veroeffentlichte Posts loeschen und neu einplanen? Es tut das in zwei Faellen:
+    # geplante Posts halten den Abstand fuers Tageslimit nicht ein, oder ein Serienteil ist ausgefallen und die
+    # Serie muss von diesem Teil an neu eingeplant werden, damit die Reihenfolge stimmt.
+    "umplanen": True, "umplanen_schutz_min": 45,
 }
 
 CREATE = """mutation($input: CreatePostInput!){ createPost(input:$input){ __typename
@@ -79,6 +83,8 @@ POSTS = [
     ("ohne-filter", """query { posts(input:{organizationId:"%(org)s"}, first:100) {
   edges { node { id status dueAt channelId externalLink } } } }"""),
 ]
+
+DELETE = "mutation($input: DeletePostInput!){ deletePost(input:$input){ __typename ... on DeletePostSuccess { id } } }"
 
 CHANNELS = 'query { channels(input:{organizationId:"%s"}) { id service name isDisconnected } }'
 
@@ -429,6 +435,12 @@ def diagnose(cfg, posts, stand=None):
         log(f"Diagnose unvollständig: {type(e).__name__}: {str(e)[:200]}", leise=True)
 
 
+def delete_post(post_id):
+    res = buffer(DELETE, {"input": {"id": post_id}})["deletePost"]
+    if res.get("__typename") != "DeletePostSuccess":
+        raise BufferFehler(f"Buffer löscht den Post nicht ({res.get('__typename')})")
+
+
 def create_post(channel_id, text, due_utc, video_url, metadata=None):
     inp = {"channelId": channel_id, "text": text, "mode": "customScheduled",
            "schedulingType": "automatic", "dueAt": due_utc, "assets": [{"video": {"url": video_url}}]}
@@ -513,7 +525,7 @@ def termin(slots, nach, zeiten, limit, fenster, spielraum):
             if len(im) < limit:
                 break
             t = im[len(im) - limit] + fenster
-        schub = max(0, math.ceil((t - t0).total_seconds() / 60))
+        schub = max(0, math.ceil((t - t0).total_seconds() / 300) * 5)        # auf volle fuenf Minuten
         if schub <= spielraum:
             t = t0 + dt.timedelta(minutes=schub)
             spaeter = [u for u in zs if t < u < t + fenster]
@@ -573,11 +585,12 @@ def nachholen(L, cfg):
 def sync(L, cfg, posts, voll):
     """Status der eigenen Posts aus Buffer nachziehen."""
     by_id = {p["id"]: p for p in posts}
+    im_umbau = {i for ids in L.state["meta"].get("umbau_offen", {}).values() for i in ids}
     for kurz, entry in L.state["clips"].items():
         for kanal, p in entry.items():
             n = by_id.get(p.get("id"))
             if n is None:
-                if voll and p.get("status") in OFFEN:
+                if voll and p.get("status") in OFFEN and p.get("id") not in im_umbau:
                     p["status"] = "fehlt"
                     L.geaendert = True
                     L.alarm(f"fehlt:{kurz}:{kanal}", f"{kurz} ist bei Buffer auf {kanal} nicht mehr zu finden (gelöscht?)")
@@ -607,6 +620,137 @@ def sync(L, cfg, posts, voll):
             elif n["status"] == "sent" and n.get("externalLink") and not p.get("url"):
                 p["url"] = n["externalLink"]
                 L.geaendert = True
+
+
+def erster_verstoss(L, cfg, kanal, kc, posts, schutz):
+    """Erster eigener geplanter Post (Zeit), vor dem im 24-Stunden-Fenster schon so viele Posts liegen, wie das
+    Tageslimit erlaubt. Gerechnet wird mit den geplanten Zeiten und zwei Dritteln des Puffers, damit ein Post,
+    den das Script selbst mit vollem Puffer eingeplant hat, nie als Verstoss gilt."""
+    limit = (cfg.get("tageslimit") or {}).get(kanal)
+    if not limit:
+        return None
+    pruef = dt.timedelta(hours=24, minutes=cfg["limit_puffer_min"] * 2 / 3)
+    eigene = {p.get("id") for e in L.state["clips"].values() for p in e.values()}
+    alle = [(von_iso(e[kanal]["dueAt"]), e[kanal].get("status") in OFFEN) for e in L.state["clips"].values()
+            if e.get(kanal, {}).get("dueAt") and e[kanal].get("status") in ZAEHLT]
+    alle += [(von_iso(p["dueAt"]), False) for p in posts if p.get("channelId") == kc["id"] and p.get("id") not in eigene
+             and p.get("dueAt") and p.get("status") in ZAEHLT]
+    alle.sort(key=lambda x: x[0])
+    for i, (t, eigen_geplant) in enumerate(alle):
+        if eigen_geplant and t > schutz and sum(1 for z, _ in alle[:i] if t - pruef < z) >= limit:
+            return t
+    return None
+
+
+def umplanen(L, cfg, plan, posts, voll):
+    """Eigene geplante Posts bei Buffer loeschen, damit das Auffuellen sie gleich danach richtig neu einplant.
+    Anlass 1: Ein Serienteil ist ausgefallen. Dann kommen alle spaeteren Posts des Kanals weg und der Teil wird
+    einmal nachgeholt, die Serie bleibt in der Reihenfolge. Ein Einzelclip, der am Tageslimit scheiterte, wird
+    einmal hinten nachgeholt, ohne etwas zu loeschen.
+    Anlass 2: Geplante Posts halten den Abstand fuers Tageslimit nicht ein (im alten 24-Stunden-Takt eingeplant
+    oder von Hand verschoben).
+    Geloescht wird von hinten nach vorn. Vorher steht im Stand, welche Posts dran sind (`umbau_offen`), und nach
+    jedem Post wird gespeichert: Bricht es mittendrin ab, raeumt der naechste Lauf auf und nichts geht verloren."""
+    if not cfg.get("umplanen", True):
+        return
+    scharf = cfg["aktiv"] and MODUS == "normal"
+    if not scharf and MODUS == "normal":
+        return                                        # pausiert: nichts anfassen
+    now = jetzt()
+    schutz = now + dt.timedelta(minutes=cfg["umplanen_schutz_min"])
+    meta = L.state["meta"]
+    heute = f"{lokal(now):%Y-%m-%d}"
+    index = {x["kurz"]: i for i, x in enumerate(plan)}
+    clips = L.state["clips"]
+    by_id = {p["id"]: p for p in posts}
+
+    def raus(kurz, kanal):
+        del clips[kurz][kanal]
+        if not clips[kurz]:
+            del clips[kurz]
+        L.geaendert = True
+
+    for kanal, kc in cfg["kanaele"].items():
+        # Aufraeumen nach einem abgebrochenen Lauf: bei Buffer schon geloescht, im Stand noch eingetragen
+        merk = meta.get("umbau_offen", {}).get(kanal, [])
+        if scharf:
+            for pid in list(merk):
+                kurz = next((k for k, e in clips.items() if e.get(kanal, {}).get("id") == pid), None)
+                if kurz is None or (pid in by_id and by_id[pid].get("status") not in OFFEN):
+                    merk.remove(pid)                  # schon ausgetragen, oder inzwischen veroeffentlicht
+                elif pid not in by_id and voll:
+                    raus(kurz, kanal)
+                    merk.remove(pid)
+                    log(f"{kanal}: {kurz} war schon gelöscht, wird neu eingeplant", leise=True)
+        ab, grund, wiederholen = None, None, []
+        for kurz in [k for k, e in clips.items() if e.get(kanal, {}).get("status") == "error"]:
+            p = clips[kurz][kanal]
+            if kurz not in index or not p.get("dueAt") or von_iso(p["dueAt"]) < now - dt.timedelta(hours=36):
+                continue                              # nur frisch ausgefallene Posts, alte bleiben, wie sie sind
+            item, key = plan[index[kurz]], f"{kurz}:{kanal}"
+            am_limit = "Tageslimit" in (p.get("fehler") or "")
+            if meta.get("nachgeholt", {}).get(key) or not (item.get("serie") or am_limit):
+                continue                              # schon einmal nachgeholt, oder Einzelclip mit anderem Grund
+            wiederholen.append((kurz, p))
+            if item.get("serie"):
+                t = von_iso(p["dueAt"])
+                if ab is None or t < ab:
+                    ab, grund = t, f"{kurz} ausgefallen ist: Die Serie «{item['serie']}» wird ab diesem Teil neu eingeplant"
+        v = erster_verstoss(L, cfg, kanal, kc, posts, schutz)
+        if v is not None and (ab is None or v < ab):
+            ab, grund = v, grund or "der Abstand fürs Tageslimit von Buffer fehlt"
+        opfer = []
+        if ab is not None:
+            opfer = sorted(((von_iso(p["dueAt"]), kurz, p) for kurz, e in clips.items() for k, p in e.items()
+                            if k == kanal and p.get("status") in OFFEN and p.get("id") and p.get("dueAt")
+                            and von_iso(p["dueAt"]) >= ab and von_iso(p["dueAt"]) > schutz), key=lambda x: x[0], reverse=True)
+        ok = True
+        if opfer:
+            zaehler = meta.get("umgeplant", {}).get(kanal) or {"tag": "", "n": 0}
+            neu_heute = not any(p["id"] in merk for _, _, p in opfer)          # Fortsetzung zaehlt nicht neu
+            if neu_heute and zaehler["tag"] == heute and zaehler["n"] >= 2:
+                L.alarm(f"umplanen:{kanal}", f"{kanal}: heute schon zweimal umgeplant und es reicht nicht (weil {grund}). In Buffer nachsehen")
+                continue
+            erster = tag(lokal(opfer[-1][0]))
+            if not scharf:
+                log(f"[probe] {kanal}: würde {len(opfer)} Posts ab {erster} neu einplanen, weil {grund}", leise=True)
+            else:
+                log(f"{kanal}: plane {len(opfer)} Posts ab {erster} neu ein, weil {grund}")
+                if neu_heute:
+                    meta.setdefault("umgeplant", {})[kanal] = {"tag": heute, "n": (zaehler["n"] if zaehler["tag"] == heute else 0) + 1}
+                merk = meta.setdefault("umbau_offen", {}).setdefault(kanal, merk)
+                merk += [p["id"] for _, _, p in opfer if p["id"] not in merk]
+                L.speichern(f"{kanal}: {len(opfer)} Posts werden umgeplant")       # erst merken, dann loeschen
+            for _, kurz, p in opfer:
+                if scharf:
+                    try:
+                        delete_post(p["id"])
+                    except BufferFehler as e:
+                        ok = False
+                        log(f"{kanal}: {kurz} liess sich nicht löschen ({e}), das Umplanen hört hier auf")
+                        L.alarm(f"umplanen:{kanal}", f"{kanal}: Umplanen ist bei {kurz} stehen geblieben ({e})")
+                        break
+                    merk.remove(p["id"])
+                raus(kurz, kanal)
+                posts[:] = [q for q in posts if q.get("id") != p["id"]]
+                if scharf:
+                    log(f"{kanal}: gelöscht zum Umplanen — {kurz} ({tag(lokal(von_iso(p['dueAt'])))})", leise=True)
+                    L.speichern(f"{kurz} auf {kanal} zum Umplanen geloescht")
+        if scharf and merk:                           # vorgemerkt bleibt nur, was jetzt noch zu loeschen waere
+            rest = {p["id"] for _, _, p in opfer}
+            merk[:] = [pid for pid in merk if pid in rest]
+        if "umbau_offen" in meta:
+            if not meta["umbau_offen"].get(kanal):
+                meta["umbau_offen"].pop(kanal, None)
+            if not meta["umbau_offen"]:
+                del meta["umbau_offen"]
+        if ok:
+            for kurz, p in wiederholen:                 # erst jetzt: vorher stuende der Teil hinter den spaeteren
+                meta.setdefault("nachgeholt", {}).setdefault(f"{kurz}:{kanal}", []).append(
+                    dict({k: p[k] for k in ("id", "dueAt", "status", "fehler") if p.get(k)}, von_selbst=True))
+                raus(kurz, kanal)
+                log(f"{kanal}: {kurz} wird einmal nachgeholt" + (f" ({p['fehler']})" if p.get("fehler") else ""),
+                    leise=not scharf)
 
 
 def naechster(L, plan, kanal, skip, im_repo):
@@ -920,6 +1064,7 @@ def run():
     if MODUS != "normal":
         diagnose(cfg, posts, L.state)
     sync(L, cfg, posts, voll)          # gespeichert wird mit dem naechsten neuen Post oder am Ende des Laufs
+    umplanen(L, cfg, plan, posts, voll)
     L.im_repo = im_repo = clips_im_repo()
     neu = fuellen(L, cfg, plan, posts, voll, hat_text, im_repo)
 
