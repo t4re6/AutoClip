@@ -36,6 +36,7 @@ Der Buffer-Key liegt als Secret `BUFFER_KEY` unter Settings → Secrets and vari
 - **Nichts doppelt.** Jeder Clip wird pro Kanal genau einmal eingeplant. Der Stand wird nach jedem neuen Post sofort
   gespeichert.
 - **Fehlgeschlagene Posts werden nicht von selbst wiederholt.** Sie stehen mit dem Grund in `STATUS.md` unter «Probleme».
+  Nachholen lassen sie sich über `nachholen` in `config.json`, siehe unten.
 
 ## YouTube: höchstens 2 Posts in 24 Stunden
 
@@ -71,7 +72,7 @@ am Tag): Key ungültig, Kanal bei Buffer getrennt, Post von der Plattform abgele
 | im Repo fehlen Clips | Clips nach `clips/` hochladen (macht Claude oder `clips_hochladen.bat` auf dem PC) |
 | Plan ist leer | neue Clips schneiden lassen |
 | Clip lässt sich nicht einplanen | Datei prüfen (Format, Grösse) und neu hochladen, oder den Eintrag aus dem Plan nehmen |
-| Post abgelehnt: Tageslimit von Buffer | steht oben. Der Clip fehlt auf dem Kanal und muss von Hand nachgeholt werden |
+| Post abgelehnt: Tageslimit von Buffer | steht oben. Der Clip fehlt auf dem Kanal, bis er über `nachholen` nochmals eingeplant wird |
 
 ## Von Hand
 
@@ -80,6 +81,9 @@ am Tag): Key ungültig, Kanal bei Buffer getrennt, Post von der Plattform abgele
   dann in `probe.txt`.
 - **Reihenfolge ändern:** Einträge in `postplan.json` umstellen. Was schon bei Buffer liegt, bleibt, wie es ist.
 - **Posting-Zeiten ändern:** `slots` in `config.json`. Gilt für alles, was ab dann eingeplant wird.
+- **Abgelehnten Post nachholen:** in `config.json` eintragen, zum Beispiel `"nachholen": {"youtube": ["paradox-09"]}`.
+  Der Clip wird auf diesem Kanal neu eingeplant: hinter allem, was schon bei Buffer liegt, und nie mitten in einer Serie.
+  Pro Clip und Kanal höchstens zweimal. Der Eintrag darf danach stehen bleiben.
 
 ## Der PC
 

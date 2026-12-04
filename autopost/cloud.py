@@ -36,7 +36,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 
-VERSION = "2.3"
+VERSION = "2.4"
 REPO = os.environ.get("GITHUB_REPOSITORY", "t4re6/AutoClip")
 BRANCH = os.environ.get("AUTOPOST_BRANCH", "main")
 GH_API = os.environ.get("AUTOPOST_API") or os.environ.get("GITHUB_API_URL", "https://api.github.com")
@@ -535,6 +535,29 @@ class Lauf:
         self.geaendert = False
 
 
+def nachholen(L, cfg):
+    """Abgelehnte Posts, die laut Konfiguration (`nachholen`) nochmals raus sollen: Der Eintrag kommt aus dem Stand,
+    danach plant das Auffuellen den Clip in Plan-Reihenfolge neu ein. Hoechstens zweimal pro Clip und Kanal."""
+    merk = L.state["meta"].setdefault("nachgeholt", {})
+    for kanal, liste in (cfg.get("nachholen") or {}).items():
+        for kurz in liste or []:
+            p = L.state["clips"].get(kurz, {}).get(kanal)
+            if not p or p.get("status") not in ("error", "fehlt"):
+                continue
+            key = f"{kurz}:{kanal}"
+            if len(merk.get(key, [])) >= 2:
+                continue
+            merk.setdefault(key, []).append({k: p[k] for k in ("id", "dueAt", "status", "fehler") if p.get(k)})
+            del L.state["clips"][kurz][kanal]
+            if not L.state["clips"][kurz]:
+                del L.state["clips"][kurz]
+            L.geaendert = True
+            wann = f" (war am {lokal(von_iso(p['dueAt'])):%d.%m.} nicht veröffentlicht)" if p.get("dueAt") else ""
+            log(f"{kanal}: {kurz} wird nachgeholt{wann}")
+    if not merk:
+        del L.state["meta"]["nachgeholt"]
+
+
 def sync(L, cfg, posts, voll):
     """Status der eigenen Posts aus Buffer nachziehen."""
     by_id = {p["id"]: p for p in posts}
@@ -874,6 +897,8 @@ def run():
     except BufferFehler as e:
         log(f"Kanal-Abfrage ging nicht: {e}")
 
+    if cfg["aktiv"] or MODUS != "normal":
+        nachholen(L, cfg)
     offene_ids = {p["id"] for e in L.state["clips"].values() for p in e.values() if p.get("status") in OFFEN and p.get("id")}
     posts, voll, hat_text = hole_posts(cfg, L.state, offene_ids)
     gefunden = offene_ids & {p["id"] for p in posts}
