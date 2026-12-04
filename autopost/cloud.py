@@ -406,6 +406,18 @@ def diagnose(cfg, posts, stand=None):
         # Was die API aendern kann (nur Namen und Eingaben, es wird nichts aufgerufen)
         m = buffer("{ __schema { mutationType { fields { name args { name %s } } } } }" % T)["__schema"]["mutationType"]["fields"]
         log("Diagnose: Mutationen: " + ", ".join(x["name"] for x in m), leise=True)
+        R = "kind name possibleTypes { name } fields { name }"
+        mt = buffer("{ __schema { mutationType { fields { name type { kind name ofType { kind name } } } } } }")["__schema"]["mutationType"]["fields"]
+        for x in mt:
+            if x["name"] in ("deletePost", "editPost", "createPost"):
+                rn = x["type"].get("name") or (x["type"].get("ofType") or {}).get("name")
+                d = buffer('{ __type(name:"%s") { %s } }' % (rn, R)).get("__type") or {}
+                log(f"Diagnose: {x['name']} liefert {rn} ({d.get('kind')}): "
+                    + ", ".join(y["name"] for y in (d.get("possibleTypes") or d.get("fields") or [])), leise=True)
+                for y in d.get("possibleTypes") or []:
+                    if "Success" in y["name"] or "Delete" in y["name"]:
+                        e = buffer('{ __type(name:"%s") { fields { name %s } } }' % (y["name"], T)).get("__type") or {}
+                        log(f"Diagnose: {y['name']} {{ " + ", ".join(f"{z['name']}: {typ(z['type'])}" for z in e.get("fields") or []) + " }", leise=True)
         for x in m:
             if "ost" in x["name"] and any(w in x["name"].lower() for w in ("update", "edit", "delete", "remove", "schedul", "move", "retry")):
                 for a in x["args"]:
