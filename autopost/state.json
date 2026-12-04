@@ -1392,11 +1392,6 @@
     "id": "6b0d5c5da16467d3bf9862fe",
     "status": "scheduled",
     "dueAt": "2026-12-05T11:15:00.000Z"
-   },
-   "youtube": {
-    "id": "6b0d7fce3c659e6be2ac62ff",
-    "status": "scheduled",
-    "dueAt": "2026-12-05T12:00:00.000Z"
    }
   },
   "paradox-29": {
@@ -1471,7 +1466,6 @@
   },
   "umbau_offen": {
    "youtube": [
-    "6b0d7fce3c659e6be2ac62ff",
     "6b0c77977409e3e862a3a3ee"
    ]
   }
