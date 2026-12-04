@@ -34,7 +34,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 
-VERSION = "2.1"
+VERSION = "2.2"
 REPO = os.environ.get("GITHUB_REPOSITORY", "t4re6/AutoClip")
 BRANCH = os.environ.get("AUTOPOST_BRANCH", "main")
 GH_API = os.environ.get("AUTOPOST_API") or os.environ.get("GITHUB_API_URL", "https://api.github.com")
@@ -275,7 +275,7 @@ def hole_posts(cfg, state, gesucht):
         name, q = POSTS[i]
         try:
             posts, after, voll = [], None, False
-            for seite in range(12):
+            for seite in range(60):
                 data = buffer(q % arg, {"after": after} if "$after" in q else None)["posts"]
                 posts += [e["node"] for e in data.get("edges", [])]
                 info = data.get("pageInfo")
@@ -299,8 +299,9 @@ def hole_posts(cfg, state, gesucht):
     raise Schluss(f"Buffer-Posts nicht abfragbar: {fehler}")
 
 
-def diagnose(cfg, posts):
+def diagnose(cfg, posts, stand=None):
     """Nur in der Probe: zeigt, was Buffer wirklich liefert (Reihenfolge, Felder, Filter). Aendert nichts."""
+    STAND = stand or {}
     try:
         kan = {k["id"]: n for n, k in cfg["kanaele"].items()}
         zahl = {}
@@ -344,6 +345,32 @@ def diagnose(cfg, posts):
                 log(f"Diagnose: {name} = " + " | ".join(x["name"] for x in d["enumValues"]), leise=True)
             elif d.get("fields"):
                 log(f"Diagnose: {name} hat Felder " + ", ".join(x["name"] for x in d["fields"]), leise=True)
+        # Sortierschluessel und Fehlergrund abgelehnter Posts
+        d = buffer('{ __type(name:"PostSortableKey") { kind enumValues { name } } }').get("__type") or {}
+        log(f"Diagnose: PostSortableKey ({d.get('kind')}) = " + " | ".join(x["name"] for x in d.get("enumValues") or []), leise=True)
+        pf = buffer('{ __type(name:"Post") { fields { name %s } } }' % T)["__type"]["fields"]
+        et = [typ(x["type"]) for x in pf if x["name"] == "error"]
+        log("Diagnose: Post.error: " + (et[0] if et else "gibt es nicht") + ", Post.sentAt: "
+            + "".join(typ(x["type"]) for x in pf if x["name"] == "sentAt"), leise=True)
+        auswahl = "error"
+        if et:
+            en = et[0].replace("!", "").replace("[]", "")
+            ed = buffer('{ __type(name:"%s") { kind fields { name %s } } }' % (en, T)).get("__type") or {}
+            if ed.get("fields"):
+                einfach = [x["name"] for x in ed["fields"]
+                           if typ(x["type"]).replace("!", "") in ("String", "Int", "Boolean", "ID", "Float", "DateTime")
+                           or (x["type"].get("kind") == "ENUM" or (x["type"].get("ofType") or {}).get("kind") == "ENUM")]
+                log(f"Diagnose: {en} hat Felder " + ", ".join(f"{x['name']}: {typ(x['type'])}" for x in ed["fields"]), leise=True)
+                auswahl = "error { " + " ".join(einfach) + " }" if einfach else None
+        if auswahl:
+            q = ('query { posts(input:{organizationId:"%s", filter:{channelIds:%s, status:[error]}}, first:30) '
+                 '{ edges { node { id status dueAt channelId %s } } } }') % (
+                 cfg["organization_id"], json.dumps([k["id"] for k in cfg["kanaele"].values()]), auswahl)
+            kurz_von = {p.get("id"): k for k, e in STAND.get("clips", {}).items() for p in e.values()}
+            for e in buffer(q)["posts"]["edges"]:
+                n = e["node"]
+                log(f"Diagnose: abgelehnt {kan.get(n.get('channelId'), '?')} {kurz_von.get(n['id'], n['id'])} "
+                    f"({(n.get('dueAt') or '')[:10]}): {json.dumps(n.get('error'), ensure_ascii=False)[:300]}", leise=True)
     except Exception as e:                                                    # Diagnose darf die Probe nie kippen
         log(f"Diagnose unvollständig: {type(e).__name__}: {str(e)[:200]}", leise=True)
 
@@ -739,7 +766,7 @@ def run():
     if offene_ids and len(gefunden) < len(offene_ids) / 2:
         raise Schluss("Buffer liefert die offenen Posts nicht zurück, Stand und Buffer passen nicht zusammen. Nichts eingeplant.")
     if MODUS != "normal":
-        diagnose(cfg, posts)
+        diagnose(cfg, posts, L.state)
     sync(L, cfg, posts, voll)          # gespeichert wird mit dem naechsten neuen Post oder am Ende des Laufs
     L.im_repo = im_repo = clips_im_repo()
     neu = fuellen(L, cfg, plan, posts, voll, hat_text, im_repo)
