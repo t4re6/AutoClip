@@ -1,6 +1,6 @@
 # AutoVideo: Stand
 
-Stand: Fr 04.12.2026 12:31 · bei Buffer eingeplant: TikTok 10, YouTube 10 · im Plan warten 54 Clips · reicht bis etwa Di 05.01.2027
+Stand: Fr 04.12.2026 12:37 · bei Buffer eingeplant: TikTok 10, YouTube 10 · im Plan warten 61 Clips · reicht bis etwa Sa 09.01.2027
 
 ## Fix bei Buffer eingeplant
 
@@ -20,7 +20,10 @@ Stand: Fr 04.12.2026 12:31 · bei Buffer eingeplant: TikTok 10, YouTube 10 · im
 
 ## Wartet im Plan
 
-54 Clips. Als Nächstes: fnstory-04, fnstory-05, fnstory-06, fnstory-07, fnstory-08, fnstory-09, fnstory-10, terafab-1 …
+61 Clips. Als Nächstes:
+
+- TikTok: fnstory-05, fnstory-06, fnstory-07, fnstory-08, fnstory-09, fnstory-10, terafab-1, terafab-2 …
+- YouTube: fnstory-04, fnstory-05, fnstory-06, fnstory-07, fnstory-08, fnstory-09, fnstory-10, paradox-09 …
 
 ## Zuletzt veröffentlicht
 
@@ -35,19 +38,9 @@ Stand: Fr 04.12.2026 12:31 · bei Buffer eingeplant: TikTok 10, YouTube 10 · im
 - Mo 30.11. 13:00 · paradox-18 — Das Pinocchio-Paradoxon · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7713921604752805153) · [YouTube](https://www.youtube.com/shorts/JyPuu7Zd86Y)
 - So 29.11. 20:00 · paradox-17 — Warum ist Wasser billiger als Diamanten? · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7713662916557540641) · [YouTube](https://www.youtube.com/shorts/FoZa81ZqRsw)
 - So 29.11. 13:00 · paradox-16 — Die unerwartete Hinrichtung · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7713550512448081185) · [YouTube](https://www.youtube.com/shorts/T6o4YkIntUA)
-- Sa 28.11. 19:30 · smoking-15 — Gleicher Rauch, andere Welt · [TikTok](https://www.tiktok.com/@usert4re69298394883925/video/7713291848529317153?utm_campaign=tt4d_open_api&utm_source=7103819247981182978) · YouTube: error
+- Sa 28.11. 19:30 · smoking-15 — Gleicher Rauch, andere Welt · [TikTok](https://www.tiktok.com/@usert4re69298394883925/video/7713291848529317153?utm_campaign=tt4d_open_api&utm_source=7103819247981182978) · YouTube: offen
 
 Insgesamt veröffentlicht: TikTok 93, YouTube 85
-
-## Probleme
-
-- smoking-15 auf YouTube: nicht veröffentlicht (28.11.). Tageslimit von Buffer erreicht (2 Posts in 24 Stunden)
-- paradox-14 auf YouTube: nicht veröffentlicht (27.11.). Tageslimit von Buffer erreicht (2 Posts in 24 Stunden)
-- smoking-12 auf YouTube: nicht veröffentlicht (25.11.). Tageslimit von Buffer erreicht (2 Posts in 24 Stunden)
-- smoking-11 auf YouTube: nicht veröffentlicht (24.11.). Tageslimit von Buffer erreicht (2 Posts in 24 Stunden)
-- smoking-10 auf YouTube: nicht veröffentlicht (22.11.). Tageslimit von Buffer erreicht (2 Posts in 24 Stunden)
-- gta-bigsosa-clip11 auf YouTube: nicht veröffentlicht (20.11.). Tageslimit von Buffer erreicht (2 Posts in 24 Stunden)
-- paradox-09 auf YouTube: nicht veröffentlicht (19.11.). Tageslimit von Buffer erreicht (2 Posts in 24 Stunden)
 
 ## Protokoll
 
@@ -64,8 +57,15 @@ Insgesamt veröffentlicht: TikTok 93, YouTube 85
 04.12. 12:31  youtube: eingeplant Mo 07.12. 21:05 — fnstory-01
 04.12. 12:31  youtube: eingeplant Di 08.12. 14:00 — fnstory-02
 04.12. 12:31  youtube: eingeplant Di 08.12. 21:20 — fnstory-03
+04.12. 12:37  youtube: paradox-09 wird nachgeholt (war am 19.11. nicht veröffentlicht)
+04.12. 12:37  youtube: gta-bigsosa-clip11 wird nachgeholt (war am 20.11. nicht veröffentlicht)
+04.12. 12:37  youtube: smoking-10 wird nachgeholt (war am 22.11. nicht veröffentlicht)
+04.12. 12:37  youtube: smoking-11 wird nachgeholt (war am 24.11. nicht veröffentlicht)
+04.12. 12:37  youtube: smoking-12 wird nachgeholt (war am 25.11. nicht veröffentlicht)
+04.12. 12:37  youtube: paradox-14 wird nachgeholt (war am 27.11. nicht veröffentlicht)
+04.12. 12:37  youtube: smoking-15 wird nachgeholt (war am 28.11. nicht veröffentlicht)
 ```
 
 ---
-Das Auffüllen läuft alle 30 Minuten als GitHub-Action (`autopost/cloud.py`, Version 2.5), auch wenn der PC aus ist.
-Zuletzt bestätigter Lauf: Fr 04.12. 12:31 <!-- puls 2026-12-04T11:31:32.000Z -->
+Das Auffüllen läuft alle 30 Minuten als GitHub-Action (`autopost/cloud.py`, Version 2.6), auch wenn der PC aus ist.
+Zuletzt bestätigter Lauf: Fr 04.12. 12:37 <!-- puls 2026-12-04T11:37:49.000Z -->
