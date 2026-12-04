@@ -1,21 +1,21 @@
 # AutoVideo: Stand
 
-Stand: Fr 04.12.2026 12:18 · bei Buffer eingeplant: TikTok 10, YouTube 10 · im Plan warten 54 Clips · reicht bis etwa Di 05.01.2027
+Stand: Fr 04.12.2026 12:31 · bei Buffer eingeplant: TikTok 10, YouTube 10 · im Plan warten 54 Clips · reicht bis etwa Di 05.01.2027
 
 ## Fix bei Buffer eingeplant
 
 | Clip | TikTok | YouTube |
 |---|---|---|
 | paradox-26 — Das Lügner-Paradoxon | – | Fr 04.12. 13:00 |
-| paradox-27 — Das Hirsekorn-Paradoxon | Fr 04.12. 19:30 | Fr 04.12. 20:00 |
-| paradox-28 — Das Boltzmann-Gehirn | Sa 05.12. 12:15 | Sa 05.12. 13:00 |
-| paradox-29 — Das Paradoxon der Anreicherung | Sa 05.12. 19:30 | Sa 05.12. 20:00 |
-| paradox-30 — Das Service-Recovery-Paradoxon | So 06.12. 12:15 | So 06.12. 13:00 |
-| paradox-31 — Das Stabilitäts-Instabilitäts-Paradoxon | So 06.12. 19:30 | So 06.12. 20:00 |
-| crim-01 — Einbrecher vs. 82-jährige Gewichtheberin | Mo 07.12. 12:15 | Mo 07.12. 13:00 |
-| fnstory-01 — Fortnite-Story Teil 1/10: Der Nullpunkt | Mo 07.12. 19:30 | Mo 07.12. 20:00 |
-| fnstory-02 — Fortnite-Story Teil 2/10: Geno, die Schleife und die Sieben | Di 08.12. 12:15 | Di 08.12. 13:00 |
-| fnstory-03 — Fortnite-Story Teil 3/10: Der Besucher und der Würfel | Di 08.12. 19:30 | Di 08.12. 20:00 |
+| paradox-27 — Das Hirsekorn-Paradoxon | Fr 04.12. 19:30 | Fr 04.12. 20:20 |
+| paradox-28 — Das Boltzmann-Gehirn | Sa 05.12. 12:15 | Sa 05.12. 13:15 |
+| paradox-29 — Das Paradoxon der Anreicherung | Sa 05.12. 19:30 | Sa 05.12. 20:35 |
+| paradox-30 — Das Service-Recovery-Paradoxon | So 06.12. 12:15 | So 06.12. 13:30 |
+| paradox-31 — Das Stabilitäts-Instabilitäts-Paradoxon | So 06.12. 19:30 | So 06.12. 20:50 |
+| crim-01 — Einbrecher vs. 82-jährige Gewichtheberin | Mo 07.12. 12:15 | Mo 07.12. 13:45 |
+| fnstory-01 — Fortnite-Story Teil 1/10: Der Nullpunkt | Mo 07.12. 19:30 | Mo 07.12. 21:05 |
+| fnstory-02 — Fortnite-Story Teil 2/10: Geno, die Schleife und die Sieben | Di 08.12. 12:15 | Di 08.12. 14:00 |
+| fnstory-03 — Fortnite-Story Teil 3/10: Der Besucher und der Würfel | Di 08.12. 19:30 | Di 08.12. 21:20 |
 | fnstory-04 — Fortnite-Story Teil 4/10: Das Monster und der Mech | Mi 09.12. 12:15 | – |
 
 ## Wartet im Plan
@@ -54,8 +54,18 @@ Insgesamt veröffentlicht: TikTok 93, YouTube 85
 ```
 04.12. 12:18  tiktok: veröffentlicht — paradox-26  https://tiktok.com/@usert4re69298394883925/video/7715405943617506599
 04.12. 12:18  tiktok: eingeplant Mi 09.12. 12:15 — fnstory-04
+04.12. 12:30  youtube: plane 9 Posts ab Fr 04.12. 20:00 neu ein, weil der Abstand fürs Tageslimit von Buffer fehlt
+04.12. 12:31  youtube: eingeplant Fr 04.12. 20:20 — paradox-27
+04.12. 12:31  youtube: eingeplant Sa 05.12. 13:15 — paradox-28
+04.12. 12:31  youtube: eingeplant Sa 05.12. 20:35 — paradox-29
+04.12. 12:31  youtube: eingeplant So 06.12. 13:30 — paradox-30
+04.12. 12:31  youtube: eingeplant So 06.12. 20:50 — paradox-31
+04.12. 12:31  youtube: eingeplant Mo 07.12. 13:45 — crim-01
+04.12. 12:31  youtube: eingeplant Mo 07.12. 21:05 — fnstory-01
+04.12. 12:31  youtube: eingeplant Di 08.12. 14:00 — fnstory-02
+04.12. 12:31  youtube: eingeplant Di 08.12. 21:20 — fnstory-03
 ```
 
 ---
-Das Auffüllen läuft alle 30 Minuten als GitHub-Action (`autopost/cloud.py`, Version 2.4), auch wenn der PC aus ist.
-Zuletzt bestätigter Lauf: Fr 04.12. 12:18 <!-- puls 2026-12-04T11:18:46.000Z -->
+Das Auffüllen läuft alle 30 Minuten als GitHub-Action (`autopost/cloud.py`, Version 2.5), auch wenn der PC aus ist.
+Zuletzt bestätigter Lauf: Fr 04.12. 12:31 <!-- puls 2026-12-04T11:31:32.000Z -->
