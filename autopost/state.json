@@ -1428,6 +1428,11 @@
     "id": "6b0f1ccca411b89602e5c87c",
     "status": "scheduled",
     "dueAt": "2026-12-06T18:30:00.000Z"
+   },
+   "youtube": {
+    "id": "6b12a488c7c1bb0fce55f9d0",
+    "status": "scheduled",
+    "dueAt": "2026-12-06T19:50:00.000Z"
    }
   },
   "crim-01": {
