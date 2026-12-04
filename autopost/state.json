@@ -1428,11 +1428,6 @@
     "id": "6b0f1ccca411b89602e5c87c",
     "status": "scheduled",
     "dueAt": "2026-12-06T18:30:00.000Z"
-   },
-   "youtube": {
-    "id": "6b0f1ccddfc081cb313a28a8",
-    "status": "scheduled",
-    "dueAt": "2026-12-06T19:00:00.000Z"
    }
   },
   "crim-01": {
@@ -1486,7 +1481,6 @@
   },
   "umbau_offen": {
    "youtube": [
-    "6b0f1ccddfc081cb313a28a8",
     "6b0ebd0cae63d4b0f7cdfd54",
     "6b0e086472c127ea56fde18c",
     "6b0d7fce3c659e6be2ac62ff",
