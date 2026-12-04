@@ -1,0 +1,1410 @@
+{
+ "clips": {
+  "arn-43": {
+   "tiktok": {
+    "id": "6ad5cdabfd8708632323e876",
+    "status": "sent",
+    "dueAt": "2026-10-19T10:15:00.000Z",
+    "url": "https://tiktok.com/@usert4re69298394883925/video/7698320468696141088"
+   },
+   "youtube": {
+    "id": "6ad5cf8ffd8708632324be88",
+    "status": "sent",
+    "dueAt": "2026-10-19T11:00:00.000Z",
+    "url": "https://www.youtube.com/shorts/mCxYJseByWA"
+   }
+  },
+  "arn-44": {
+   "tiktok": {
+    "id": "6ad5cf839180368199efb586",
+    "status": "sent",
+    "dueAt": "2026-10-19T17:30:00.000Z",
+    "url": "https://tiktok.com/@usert4re69298394883925/video/7698432740319890721"
+   },
+   "youtube": {
+    "id": "6ad5cf8f8499c6b28d717246",
+    "status": "sent",
+    "dueAt": "2026-10-19T18:00:00.000Z",
+    "url": "https://www.youtube.com/shorts/a4h2dm-_-fo"
+   }
+  },
+  "arn-45": {
+   "tiktok": {
+    "id": "6ad5cf849180368199efb5cd",
+    "status": "sent",
+    "dueAt": "2026-10-20T10:15:00.000Z",
+    "url": "https://tiktok.com/@usert4re69298394883925/video/7698691598707739936"
+   },
+   "youtube": {
+    "id": "6ad5cf909180368199efb9e2",
+    "status": "sent",
+    "dueAt": "2026-10-20T11:00:00.000Z",
+    "url": "https://www.youtube.com/shorts/NNyd5306HPg"
+   }
+  },
+  "arn-46": {
+   "tiktok": {
+    "id": "6ad5cf8541a12ee99c6e5781",
+    "status": "sent",
+    "dueAt": "2026-10-20T17:30:00.000Z",
+    "url": "https://tiktok.com/@usert4re69298394883925/video/7698803896726162721"
+   },
+   "youtube": {
+    "id": "6ad5cf918499c6b28d717278",
+    "status": "sent",
+    "dueAt": "2026-10-20T18:00:00.000Z",
+    "url": "https://www.youtube.com/shorts/zUKr7MsMfJE"
+   }
+  },
+  "arn-47": {
+   "tiktok": {
+    "id": "6ad5cf869180368199efb67f",
+    "status": "sent",
+    "dueAt": "2026-10-21T10:15:00.000Z",
+    "url": "https://tiktok.com/@usert4re69298394883925/video/7699062706946706721"
+   },
+   "youtube": {
+    "id": "6ad5cf929180368199efba41",
+    "status": "sent",
+    "dueAt": "2026-10-21T11:00:00.000Z",
+    "url": "https://www.youtube.com/shorts/fkYv4qgEOrY"
+   }
+  },
+  "timgioh-14": {
+   "tiktok": {
+    "id": "6ad5cf8741a12ee99c6e589b",
+    "status": "sent",
+    "dueAt": "2026-10-21T17:30:00.000Z",
+    "url": "https://tiktok.com/@usert4re69298394883925/video/7699174982617779489"
+   },
+   "youtube": {
+    "id": "6ad5cf934572d5e4b66c92ea",
+    "status": "sent",
+    "dueAt": "2026-10-21T18:00:00.000Z",
+    "url": "https://www.youtube.com/shorts/URL9cpvbink"
+   }
+  },
+  "timgioh-20": {
+   "tiktok": {
+    "id": "6ad5cf899180368199efb7d0",
+    "status": "sent",
+    "dueAt": "2026-10-22T10:15:00.000Z",
+    "url": "https://tiktok.com/@usert4re69298394883925/video/7699433846122515745"
+   },
+   "youtube": {
+    "id": "6ad5cf944572d5e4b66c9327",
+    "status": "sent",
+    "dueAt": "2026-10-22T11:00:00.000Z",
+    "url": "https://www.youtube.com/shorts/iq30xgn4FOM"
+   }
+  },
+  "timgioh-23": {
+   "tiktok": {
+    "id": "6ad5cf8a8499c6b28d71714a",
+    "status": "sent",
+    "dueAt": "2026-10-22T17:30:00.000Z",
+    "url": "https://tiktok.com/@usert4re69298394883925/video/7699546173702556960"
+   },
+   "youtube": {
+    "id": "6ad5cf95fd8708632324bf2f",
+    "status": "sent",
+    "dueAt": "2026-10-22T18:00:00.000Z",
+    "url": "https://www.youtube.com/shorts/ADnZOi6F1h8"
+   }
+  },
+  "timgioh-36": {
+   "tiktok": {
+    "id": "6ad5cf8c8499c6b28d7171d5",
+    "status": "sent",
+    "dueAt": "2026-10-23T10:15:00.000Z",
+    "url": "https://tiktok.com/@usert4re69298394883925/video/7699804841299725601"
+   },
+   "youtube": {
+    "id": "6ad5cf969180368199efba88",
+    "status": "sent",
+    "dueAt": "2026-10-23T11:00:00.000Z",
+    "url": "https://www.youtube.com/shorts/baTe8L-vbv0"
+   }
+  },
+  "gta-bigsosa-clip02": {
+   "tiktok": {
+    "id": "6ad5cf8e7ad0c844b40affda",
+    "status": "sent",
+    "dueAt": "2026-10-23T17:30:00.000Z",
+    "url": "https://tiktok.com/@usert4re69298394883925/video/7699917161317354785"
+   },
+   "youtube": {
+    "id": "6ad5cf979180368199efbab2",
+    "status": "sent",
+    "dueAt": "2026-10-23T18:00:00.000Z",
+    "url": "https://www.youtube.com/shorts/pWE7unkNZYM"
+   }
+  },
+  "gta5-r02": {
+   "tiktok": {
+    "id": "6ad5ef1161ffad979f09598b",
+    "status": "sent",
+    "dueAt": "2026-10-24T10:15:00.000Z",
+    "url": "https://tiktok.com/@usert4re69298394883925/video/7700175929091444001"
+   },
+   "youtube": {
+    "id": "6ad5f99c2720e98a091cad8e",
+    "status": "sent",
+    "dueAt": "2026-10-24T11:00:00.000Z",
+    "url": "https://www.youtube.com/shorts/lAZ74FS5nA0"
+   }
+  },
+  "poly-1": {
+   "tiktok": {
+    "id": "6ad68b61a177989f47e4777e",
+    "status": "sent",
+    "dueAt": "2026-10-24T17:30:00.000Z",
+    "url": "https://tiktok.com/@usert4re69298394883925/video/7700288287625317664"
+   },
+   "youtube": {
+    "id": "6ad68b620bce67c2fd3e8b53",
+    "status": "sent",
+    "dueAt": "2026-10-24T18:00:00.000Z",
+    "url": "https://www.youtube.com/shorts/Y8JlKsxdwj4"
+   }
+  },
+  "paradox-01": {
+   "tiktok": {
+    "id": "6ad76824029e8e5ef991560f",
+    "status": "sent",
+    "dueAt": "2026-10-25T11:15:00.000Z",
+    "url": "https://tiktok.com/@usert4re69298394883925/video/7700562504467975456"
+   },
+   "youtube": {
+    "id": "6ad88bbf7143aca6ab091025",
+    "status": "sent",
+    "dueAt": "2026-10-25T19:00:00.000Z",
+    "url": "https://www.youtube.com/shorts/TbuBEgJ8kkA"
+   }
+  },
+  "poly-3": {
+   "youtube": {
+    "id": "6ad768a2cf1d4d5c5e5f9f8d",
+    "status": "sent",
+    "dueAt": "2026-10-25T12:00:00.000Z",
+    "url": "https://www.youtube.com/shorts/XBQIdbdpNoI"
+   },
+   "tiktok": {
+    "id": "6ad88b5a72c27851146bbf16",
+    "status": "sent",
+    "dueAt": "2026-10-25T18:30:00.000Z",
+    "url": "https://tiktok.com/@usert4re69298394883925/video/7700674778373360929"
+   }
+  },
+  "deeptalk-r03": {
+   "tiktok": {
+    "id": "6ad898d1dd065d61589050cb",
+    "status": "sent",
+    "dueAt": "2026-10-26T11:15:00.000Z",
+    "url": "https://tiktok.com/@usert4re69298394883925/video/7700933652296830241"
+   },
+   "youtube": {
+    "id": "6ada0f0a1cc831fdc3bd6c82",
+    "status": "sent",
+    "dueAt": "2026-10-26T12:00:00.000Z",
+    "url": "https://www.youtube.com/shorts/5cTYQzI92fE"
+   }
+  },
+  "fc27-r02": {
+   "tiktok": {
+    "id": "6ad9f16fe0831046db0cf019",
+    "status": "sent",
+    "dueAt": "2026-10-26T18:30:00.000Z",
+    "url": "https://tiktok.com/@usert4re69298394883925/video/7701046035002428705"
+   },
+   "youtube": {
+    "id": "6ada0fadf09f431dcadedfa2",
+    "status": "sent",
+    "dueAt": "2026-10-26T19:00:00.000Z",
+    "url": "https://www.youtube.com/shorts/98WnIn5EQSI"
+   }
+  },
+  "smoking-01": {
+   "tiktok": {
+    "id": "6ada0eb61cc831fdc3bd5be3",
+    "status": "sent",
+    "dueAt": "2026-10-27T11:15:00.000Z",
+    "url": "https://www.tiktok.com/@usert4re69298394883925/video/7701304687420509473?utm_campaign=tt4d_open_api&utm_source=7103819247981182978"
+   },
+   "youtube": {
+    "id": "6ada0fafbf6d801ac6ed495e",
+    "status": "sent",
+    "dueAt": "2026-10-27T12:00:00.000Z",
+    "url": "https://www.youtube.com/shorts/Yv0GtHHxeRE"
+   }
+  },
+  "nerlich-r03": {
+   "tiktok": {
+    "id": "6adb13f9965e70f0b5f9e286",
+    "status": "sent",
+    "dueAt": "2026-10-27T18:30:00.000Z",
+    "url": "https://tiktok.com/@usert4re69298394883925/video/7701417106469932321"
+   },
+   "youtube": {
+    "id": "6adb14a3965e70f0b5fa36c6",
+    "status": "sent",
+    "dueAt": "2026-10-27T19:00:00.000Z",
+    "url": "https://www.youtube.com/shorts/zB4X9Nvpy8w"
+   }
+  },
+  "paradox-02": {
+   "tiktok": {
+    "id": "6adb35f7e4169c55aabf4995",
+    "status": "sent",
+    "dueAt": "2026-10-28T11:15:00.000Z",
+    "url": "https://tiktok.com/@usert4re69298394883925/video/7701678244201778464"
+   },
+   "youtube": {
+    "id": "6ade3b143d5b27036be3de2a",
+    "status": "sent",
+    "dueAt": "2026-10-29T12:00:00.000Z",
+    "url": "https://www.youtube.com/shorts/ujeuVvz4fB8"
+   }
+  },
+  "poly-2": {
+   "youtube": {
+    "id": "6adb3fdac3741d7d48c73be5",
+    "status": "sent",
+    "dueAt": "2026-10-28T12:00:00.000Z",
+    "url": "https://www.youtube.com/shorts/VIPghnSgBOA"
+   },
+   "tiktok": {
+    "id": "6ade3a823d5b27036be3c53a",
+    "status": "sent",
+    "dueAt": "2026-10-28T18:30:00.000Z",
+    "url": "https://tiktok.com/@usert4re69298394883925/video/7701788038417878305"
+   }
+  },
+  "simply-01": {
+   "tiktok": {
+    "id": "6ade3ac46887a2efc117804f",
+    "status": "sent",
+    "dueAt": "2026-10-29T11:15:00.000Z",
+    "url": "https://tiktok.com/@usert4re69298394883925/video/7702046913557712160"
+   },
+   "youtube": {
+    "id": "6ade3b11bd33ce99c381e8f5",
+    "status": "sent",
+    "dueAt": "2026-10-28T19:00:00.000Z",
+    "url": "https://www.youtube.com/shorts/uqi8JTsbX-w"
+   }
+  },
+  "oliver-r01": {
+   "tiktok": {
+    "id": "6ade3ac68b3d437ddc1b9a35",
+    "status": "sent",
+    "dueAt": "2026-10-29T18:30:00.000Z",
+    "url": "https://tiktok.com/@usert4re69298394883925/video/7702159286192966944"
+   },
+   "youtube": {
+    "id": "6ade3b178b3d437ddc1ba595",
+    "status": "sent",
+    "dueAt": "2026-10-29T19:00:00.000Z",
+    "url": "https://www.youtube.com/shorts/lDix5pQXtpo"
+   }
+  },
+  "gta-bigsosa-clip03": {
+   "tiktok": {
+    "id": "6ade3b100b5343d070e2abf7",
+    "status": "sent",
+    "dueAt": "2026-10-30T11:15:00.000Z",
+    "url": "https://tiktok.com/@usert4re69298394883925/video/7702417909368245537"
+   },
+   "youtube": {
+    "id": "6adefd1fba65356abc968781",
+    "status": "sent",
+    "dueAt": "2026-10-30T19:00:00.000Z",
+    "url": "https://www.youtube.com/shorts/q0v2IMgfuHk"
+   }
+  },
+  "simply-02": {
+   "youtube": {
+    "id": "6ade3b5be4be8a4d86bac8ad",
+    "status": "sent",
+    "dueAt": "2026-10-30T12:00:00.000Z",
+    "url": "https://www.youtube.com/shorts/XF-vDXmYlSk"
+   },
+   "tiktok": {
+    "id": "6adefd1e7333971c1eba6636",
+    "status": "sent",
+    "dueAt": "2026-10-30T18:30:00.000Z",
+    "url": "https://www.tiktok.com/@usert4re69298394883925/video/7702530337514999072?utm_campaign=tt4d_open_api&utm_source=7103819247981182978"
+   }
+  },
+  "gta5-r06": {
+   "tiktok": {
+    "id": "6adf41df3759e6ed6e7b33b7",
+    "status": "sent",
+    "dueAt": "2026-10-31T11:15:00.000Z",
+    "url": "https://www.tiktok.com/@usert4re69298394883925/video/7702789041439247648?utm_campaign=tt4d_open_api&utm_source=7103819247981182978"
+   },
+   "youtube": {
+    "id": "6adf42a412840f969dc44984",
+    "status": "sent",
+    "dueAt": "2026-10-31T12:00:00.000Z",
+    "url": "https://www.youtube.com/watch?v=oFSivFuzGYQ"
+   }
+  },
+  "smoking-02": {
+   "tiktok": {
+    "id": "6adfbd0d199ea81527942d86",
+    "status": "sent",
+    "dueAt": "2026-10-31T18:30:00.000Z",
+    "url": "https://tiktok.com/@usert4re69298394883925/video/7702901216350637345"
+   },
+   "youtube": {
+    "id": "6adfbd113ffda7dd05902fed",
+    "status": "sent",
+    "dueAt": "2026-10-31T19:00:00.000Z",
+    "url": "https://www.youtube.com/shorts/br1msmbIUtw"
+   }
+  },
+  "paradox-03": {
+   "tiktok": {
+    "id": "6ae0b844cbba2af26a99f758",
+    "status": "sent",
+    "dueAt": "2026-11-01T11:15:00.000Z",
+    "url": "https://tiktok.com/@usert4re69298394883925/video/7703160112856239393"
+   },
+   "youtube": {
+    "id": "6ae0b84501a7b9ebe43cf1f4",
+    "status": "sent",
+    "dueAt": "2026-11-01T12:00:00.000Z",
+    "url": "https://www.youtube.com/shorts/YjZEM5tSp5w"
+   }
+  },
+  "deeptalk-r08": {
+   "tiktok": {
+    "id": "6ae132afed0a3f2cb40f0cb1",
+    "status": "sent",
+    "dueAt": "2026-11-01T18:30:00.000Z",
+    "url": "https://tiktok.com/@usert4re69298394883925/video/7703272340049775905"
+   },
+   "youtube": {
+    "id": "6ae132b18bc396ba2f103df8",
+    "status": "sent",
+    "dueAt": "2026-11-01T19:00:00.000Z",
+    "url": "https://www.youtube.com/shorts/FrDe4VjIG-U"
+   }
+  },
+  "simply-03": {
+   "tiktok": {
+    "id": "6ae1de62f8d0c164b1617978",
+    "status": "sent",
+    "dueAt": "2026-11-02T11:15:00.000Z",
+    "url": "https://tiktok.com/@usert4re69298394883925/video/7703531202564640032"
+   },
+   "youtube": {
+    "id": "6ae1e8b0f8d0c164b165212d",
+    "status": "sent",
+    "dueAt": "2026-11-02T12:00:00.000Z",
+    "url": "https://www.youtube.com/shorts/G57TGvoh05U"
+   }
+  },
+  "fc27-r03": {
+   "tiktok": {
+    "id": "6ae44d72ba1ca51fd300fb58",
+    "status": "sent",
+    "dueAt": "2026-11-02T18:30:00.000Z",
+    "url": "https://tiktok.com/@usert4re69298394883925/video/7703643706712263968"
+   },
+   "youtube": {
+    "id": "6ae44e8c58a62337fb72b099",
+    "status": "sent",
+    "dueAt": "2026-11-02T19:00:00.000Z",
+    "url": "https://www.youtube.com/shorts/4YXbhRaPMQ4"
+   }
+  },
+  "nerlich-r05": {
+   "tiktok": {
+    "id": "6ae44e4bd518fcaf80a4867e",
+    "status": "sent",
+    "dueAt": "2026-11-03T11:15:00.000Z",
+    "url": "https://tiktok.com/@usert4re69298394883925/video/7703902249822489888"
+   },
+   "youtube": {
+    "id": "6ae44f27d518fcaf80a4f236",
+    "status": "sent",
+    "dueAt": "2026-11-03T12:00:00.000Z",
+    "url": "https://www.youtube.com/shorts/IxvRkj-YIAQ"
+   }
+  },
+  "paradox-04": {
+   "tiktok": {
+    "id": "6ae44e8bfce1c9356fce6d73",
+    "status": "sent",
+    "dueAt": "2026-11-03T18:30:00.000Z",
+    "url": "https://tiktok.com/@usert4re69298394883925/video/7704014782378151201"
+   },
+   "youtube": {
+    "id": "6ae44f2836e83ed16363b996",
+    "status": "sent",
+    "dueAt": "2026-11-03T19:00:00.000Z",
+    "url": "https://www.youtube.com/shorts/ysIi6hCKWic"
+   }
+  },
+  "oliver-r04": {
+   "tiktok": {
+    "id": "6ae496b3f522e615d3a5fa77",
+    "status": "sent",
+    "dueAt": "2026-11-04T11:15:00.000Z",
+    "url": "https://tiktok.com/@usert4re69298394883925/video/7704273366319893792"
+   },
+   "youtube": {
+    "id": "6ae4973e3dc61ec0c2027693",
+    "status": "sent",
+    "dueAt": "2026-11-04T12:00:00.000Z",
+    "url": "https://www.youtube.com/shorts/_hBsK6ySx1Y"
+   }
+  },
+  "gta-bigsosa-clip04": {
+   "tiktok": {
+    "id": "6ae842a776279ec7eb9dcf0b",
+    "status": "sent",
+    "dueAt": "2026-11-04T18:30:00.000Z",
+    "url": "https://tiktok.com/@usert4re69298394883925/video/7704385802897296672"
+   },
+   "youtube": {
+    "id": "6ae844971a965d64fbf94202",
+    "status": "sent",
+    "dueAt": "2026-11-04T19:00:00.000Z",
+    "url": "https://www.youtube.com/watch?v=AKFHq0XB8tc"
+   }
+  },
+  "smoking-04": {
+   "tiktok": {
+    "id": "6ae842e764604db3144a7923",
+    "status": "sent",
+    "dueAt": "2026-11-05T11:15:00.000Z",
+    "url": "https://tiktok.com/@usert4re69298394883925/video/7704644403297652000"
+   },
+   "youtube": {
+    "id": "6ae844981a965d64fbf94283",
+    "status": "sent",
+    "dueAt": "2026-11-05T12:00:00.000Z",
+    "url": "https://www.youtube.com/shorts/2BTIuctU65s"
+   }
+  },
+  "gta5-r08": {
+   "tiktok": {
+    "id": "6ae842e81a965d64fbf8568d",
+    "status": "sent",
+    "dueAt": "2026-11-05T18:30:00.000Z",
+    "url": "https://tiktok.com/@usert4re69298394883925/video/7704756986222578977"
+   },
+   "youtube": {
+    "id": "6ae8449976279ec7eb9eb5aa",
+    "status": "sent",
+    "dueAt": "2026-11-05T19:00:00.000Z",
+    "url": "https://www.youtube.com/shorts/sViCR7LRa1I"
+   }
+  },
+  "paradox-05": {
+   "tiktok": {
+    "id": "6ae8432a1a965d64fbf89685",
+    "status": "sent",
+    "dueAt": "2026-11-06T11:15:00.000Z",
+    "url": "https://tiktok.com/@usert4re69298394883925/video/7705015560811121953"
+   },
+   "youtube": {
+    "id": "6ae8449a64604db3144b824d",
+    "status": "sent",
+    "dueAt": "2026-11-06T12:00:00.000Z",
+    "url": "https://www.youtube.com/watch?v=UjCqlRFhXnA"
+   }
+  },
+  "fc27-r19": {
+   "tiktok": {
+    "id": "6ae8433076279ec7eb9e17c8",
+    "status": "sent",
+    "dueAt": "2026-11-06T18:30:00.000Z",
+    "url": "https://www.tiktok.com/@usert4re69298394883925/video/7705128029890039072?utm_campaign=tt4d_open_api&utm_source=7103819247981182978"
+   },
+   "youtube": {
+    "id": "6ae8449bc60bdbcc33e315e4",
+    "status": "sent",
+    "dueAt": "2026-11-06T19:00:00.000Z",
+    "url": "https://www.youtube.com/shorts/KNE7rQJhZ7w"
+   }
+  },
+  "smoking-03": {
+   "tiktok": {
+    "id": "6ae872585b555ff1cf020416",
+    "status": "sent",
+    "dueAt": "2026-11-07T11:15:00.000Z",
+    "url": "https://www.tiktok.com/@usert4re69298394883925/video/7705386603702783264?utm_campaign=tt4d_open_api&utm_source=7103819247981182978"
+   },
+   "youtube": {
+    "id": "6ae87ca73ac2985de1cc6c89",
+    "status": "sent",
+    "dueAt": "2026-11-07T12:00:00.000Z",
+    "url": "https://www.youtube.com/shorts/yZtfcDq7Nvc"
+   }
+  },
+  "simply-04": {
+   "tiktok": {
+    "id": "6aeb40e2bef027e187d0cbe2",
+    "status": "sent",
+    "dueAt": "2026-11-07T18:30:00.000Z",
+    "url": "https://www.tiktok.com/@usert4re69298394883925/video/7705499094231289120?utm_campaign=tt4d_open_api&utm_source=7103819247981182978"
+   },
+   "youtube": {
+    "id": "6aeb41644a32c52d4d26c76a",
+    "status": "sent",
+    "dueAt": "2026-11-07T19:00:00.000Z",
+    "url": "https://www.youtube.com/shorts/JC91BH4XY68"
+   }
+  },
+  "simply-05": {
+   "tiktok": {
+    "id": "6aeb4121bf0b7294966a2e05",
+    "status": "sent",
+    "dueAt": "2026-11-08T11:15:00.000Z",
+    "url": "https://tiktok.com/@usert4re69298394883925/video/7705757731478687009"
+   },
+   "youtube": {
+    "id": "6aeb41653eb1753cae1a2953",
+    "status": "sent",
+    "dueAt": "2026-11-08T12:00:00.000Z",
+    "url": "https://www.youtube.com/shorts/DjPTiE0TCY8"
+   }
+  },
+  "nerlich-r08": {
+   "tiktok": {
+    "id": "6aeb4122bef027e187d0dd26",
+    "status": "sent",
+    "dueAt": "2026-11-08T18:30:00.000Z",
+    "url": "https://tiktok.com/@usert4re69298394883925/video/7705870004104842528"
+   },
+   "youtube": {
+    "id": "6aeb4166bef027e187d0ef59",
+    "status": "sent",
+    "dueAt": "2026-11-08T19:00:00.000Z",
+    "url": "https://www.youtube.com/shorts/k4NCoDQ0FZg"
+   }
+  },
+  "smoking-05": {
+   "tiktok": {
+    "id": "6aeb4164bf0b7294966a45d1",
+    "status": "sent",
+    "dueAt": "2026-11-09T11:15:00.000Z",
+    "url": "https://tiktok.com/@usert4re69298394883925/video/7706128745261714720"
+   },
+   "youtube": {
+    "id": "6aeb41671dd5b1fe45e51ce6",
+    "status": "sent",
+    "dueAt": "2026-11-09T12:00:00.000Z",
+    "url": "https://www.youtube.com/shorts/caOaVJ262pg"
+   }
+  },
+  "oliver-r13": {
+   "tiktok": {
+    "id": "6aeb7b1009e5f61702c20df8",
+    "status": "sent",
+    "dueAt": "2026-11-09T18:30:00.000Z",
+    "url": "https://tiktok.com/@usert4re69298394883925/video/7706241302144240928"
+   },
+   "youtube": {
+    "id": "6aeb8215ed27fe14cf9fc2c0",
+    "status": "sent",
+    "dueAt": "2026-11-09T19:00:00.000Z",
+    "url": "https://www.youtube.com/shorts/Y82zsy39I7o"
+   }
+  },
+  "paradox-06": {
+   "tiktok": {
+    "id": "6aed84e57b7e47e8f415f260",
+    "status": "sent",
+    "dueAt": "2026-11-10T11:15:00.000Z",
+    "url": "https://tiktok.com/@usert4re69298394883925/video/7706499841567821089"
+   },
+   "youtube": {
+    "id": "6aed84e77b7e47e8f415f28e",
+    "status": "sent",
+    "dueAt": "2026-11-10T12:00:00.000Z",
+    "url": "https://www.youtube.com/shorts/mcHCzX9A78k"
+   }
+  },
+  "gta-bigsosa-clip05": {
+   "tiktok": {
+    "id": "6aed84e6c1e74b84e5d459da",
+    "status": "sent",
+    "dueAt": "2026-11-10T18:30:00.000Z",
+    "url": "https://tiktok.com/@usert4re69298394883925/video/7706612227536588064"
+   },
+   "youtube": {
+    "id": "6aed84e7f3498efda77976da",
+    "status": "sent",
+    "dueAt": "2026-11-10T19:00:00.000Z",
+    "url": "https://www.youtube.com/shorts/1FaaYi5ccvc"
+   }
+  },
+  "simply-06": {
+   "tiktok": {
+    "id": "6aedb8600e3fecafb291eaa2",
+    "status": "sent",
+    "dueAt": "2026-11-11T11:15:00.000Z",
+    "url": "https://tiktok.com/@usert4re69298394883925/video/7706870954093284640"
+   },
+   "youtube": {
+    "id": "6aedc2ad1fcdcefa468aab97",
+    "status": "sent",
+    "dueAt": "2026-11-11T12:00:00.000Z",
+    "url": "https://www.youtube.com/shorts/6WEcuzzjSoY"
+   }
+  },
+  "gta5-r11": {
+   "tiktok": {
+    "id": "6af17bc37522f65ac0cb2cd5",
+    "status": "sent",
+    "dueAt": "2026-11-11T18:30:00.000Z",
+    "url": "https://tiktok.com/@usert4re69298394883925/video/7706983435616734496"
+   },
+   "youtube": {
+    "id": "6af17c51cac9d7525f796b47",
+    "status": "sent",
+    "dueAt": "2026-11-11T19:00:00.000Z",
+    "url": "https://www.youtube.com/shorts/pAkxp_CQ93s"
+   }
+  },
+  "smoking-06": {
+   "tiktok": {
+    "id": "6af17c012f1ff83d452534f8",
+    "status": "sent",
+    "dueAt": "2026-11-12T11:15:00.000Z",
+    "url": "https://tiktok.com/@usert4re69298394883925/video/7707242108066876705"
+   },
+   "youtube": {
+    "id": "6af17c547522f65ac0cb6f9f",
+    "status": "sent",
+    "dueAt": "2026-11-12T12:00:00.000Z",
+    "url": "https://www.youtube.com/shorts/bux-PZDf8jY"
+   }
+  },
+  "fc27-r35": {
+   "tiktok": {
+    "id": "6af17c09cac9d7525f7941bb",
+    "status": "sent",
+    "dueAt": "2026-11-12T18:30:00.000Z",
+    "url": "https://tiktok.com/@usert4re69298394883925/video/7707354551443066144"
+   },
+   "youtube": {
+    "id": "6af17c55796ccae26692951a",
+    "status": "sent",
+    "dueAt": "2026-11-12T19:00:00.000Z",
+    "url": "https://www.youtube.com/shorts/R2WWVuv_gYQ"
+   }
+  },
+  "paradox-07": {
+   "tiktok": {
+    "id": "6af17c4ce29b1359f0db0033",
+    "status": "sent",
+    "dueAt": "2026-11-13T11:15:00.000Z",
+    "url": "https://tiktok.com/@usert4re69298394883925/video/7707613173825735968"
+   },
+   "youtube": {
+    "id": "6af17c597522f65ac0cb70e2",
+    "status": "sent",
+    "dueAt": "2026-11-13T12:00:00.000Z",
+    "url": "https://www.youtube.com/shorts/WnZtTTMVFuc"
+   }
+  },
+  "oliver-r18": {
+   "tiktok": {
+    "id": "6af17c4ee29b1359f0db00ad",
+    "status": "sent",
+    "dueAt": "2026-11-13T18:30:00.000Z",
+    "url": "https://www.tiktok.com/@usert4re69298394883925/video/7707725517725781281?utm_campaign=tt4d_open_api&utm_source=7103819247981182978"
+   },
+   "youtube": {
+    "id": "6af17c5ecac9d7525f797110",
+    "status": "sent",
+    "dueAt": "2026-11-13T19:00:00.000Z",
+    "url": "https://www.youtube.com/shorts/MBcg002Rw0M"
+   }
+  },
+  "gta-bigsosa-clip07": {
+   "tiktok": {
+    "id": "6af1ace0c7aab911b35fcc81",
+    "status": "sent",
+    "dueAt": "2026-11-14T11:15:00.000Z",
+    "url": "https://www.tiktok.com/@usert4re69298394883925/video/7707984219351321888?utm_campaign=tt4d_open_api&utm_source=7103819247981182978"
+   },
+   "youtube": {
+    "id": "6af1b79322176b6b8910ccea",
+    "status": "sent",
+    "dueAt": "2026-11-14T12:00:00.000Z",
+    "url": "https://www.youtube.com/shorts/BrG0CvgTW9g"
+   }
+  },
+  "simply-07": {
+   "tiktok": {
+    "id": "6af2cab1223aa16048f853b5",
+    "status": "sent",
+    "dueAt": "2026-11-14T18:30:00.000Z",
+    "url": "https://www.tiktok.com/@usert4re69298394883925/video/7708096684168957216?utm_campaign=tt4d_open_api&utm_source=7103819247981182978"
+   },
+   "youtube": {
+    "id": "6af2cab2d35dff5701e832f7",
+    "status": "sent",
+    "dueAt": "2026-11-14T19:00:00.000Z",
+    "url": "https://www.youtube.com/shorts/bbwvDj8uf0g"
+   }
+  },
+  "smoking-07": {
+   "tiktok": {
+    "id": "6af3c70d61555afe9eedd7a1",
+    "status": "sent",
+    "dueAt": "2026-11-15T11:15:00.000Z",
+    "url": "https://tiktok.com/@usert4re69298394883925/video/7708355289896127777"
+   },
+   "youtube": {
+    "id": "6af3c7106a689e197d18364f",
+    "status": "sent",
+    "dueAt": "2026-11-15T12:00:00.000Z",
+    "url": "https://www.youtube.com/shorts/gl87jJsPMIk"
+   }
+  },
+  "gta5-r16": {
+   "tiktok": {
+    "id": "6af3c70f61555afe9eedd7d4",
+    "status": "sent",
+    "dueAt": "2026-11-15T18:30:00.000Z",
+    "url": "https://tiktok.com/@usert4re69298394883925/video/7708467742944382241"
+   },
+   "youtube": {
+    "id": "6af3c71161555afe9eeddafb",
+    "status": "sent",
+    "dueAt": "2026-11-15T19:00:00.000Z",
+    "url": "https://www.youtube.com/shorts/bMsF_PcmgJg"
+   }
+  },
+  "paradox-08": {
+   "tiktok": {
+    "id": "6af44fe06a8034856eac600c",
+    "status": "sent",
+    "dueAt": "2026-11-16T11:15:00.000Z",
+    "url": "https://tiktok.com/@usert4re69298394883925/video/7708726395127762209"
+   },
+   "youtube": {
+    "id": "6af45a2c42a5c8fca245b135",
+    "status": "sent",
+    "dueAt": "2026-11-16T12:00:00.000Z",
+    "url": "https://www.youtube.com/shorts/cFquMoC4J9o"
+   }
+  },
+  "oliver-r20": {
+   "tiktok": {
+    "id": "6af4dfbc3f78b0223bcb2291",
+    "status": "sent",
+    "dueAt": "2026-11-16T18:30:00.000Z",
+    "url": "https://tiktok.com/@usert4re69298394883925/video/7708838928987540768"
+   },
+   "youtube": {
+    "id": "6af4dfbc38da815779d6b99e",
+    "status": "sent",
+    "dueAt": "2026-11-16T19:00:00.000Z",
+    "url": "https://www.youtube.com/watch?v=1XqCUgqWe70"
+   }
+  },
+  "simply-08": {
+   "tiktok": {
+    "id": "6af5fba7b07ca0ca16f15d0e",
+    "status": "sent",
+    "dueAt": "2026-11-17T11:15:00.000Z",
+    "url": "https://tiktok.com/@usert4re69298394883925/video/7709097435028622624"
+   },
+   "youtube": {
+    "id": "6af5fba8b07ca0ca16f15d76",
+    "status": "sent",
+    "dueAt": "2026-11-17T12:00:00.000Z",
+    "url": "https://www.youtube.com/shorts/UWIkcnrlqtY"
+   }
+  },
+  "gta-bigsosa-clip08": {
+   "tiktok": {
+    "id": "6af6c225e1d8eff610ac08f2",
+    "status": "sent",
+    "dueAt": "2026-11-17T18:30:00.000Z",
+    "url": "https://tiktok.com/@usert4re69298394883925/video/7709210095162346785"
+   },
+   "youtube": {
+    "id": "6af6c226fb90ccefdd28cf95",
+    "status": "sent",
+    "dueAt": "2026-11-17T19:00:00.000Z",
+    "url": "https://www.youtube.com/shorts/vM8HCYAUJVA"
+   }
+  },
+  "smoking-08": {
+   "tiktok": {
+    "id": "6af7032dd414da1f7da55df9",
+    "status": "sent",
+    "dueAt": "2026-11-18T11:15:00.000Z",
+    "url": "https://tiktok.com/@usert4re69298394883925/video/7709468544043453728"
+   },
+   "youtube": {
+    "id": "6af70330d414da1f7da55e82",
+    "status": "sent",
+    "dueAt": "2026-11-18T12:00:00.000Z",
+    "url": "https://www.youtube.com/shorts/4MUZeeDNUYA"
+   }
+  },
+  "gta5-r19": {
+   "tiktok": {
+    "id": "6af9e102b9a106584cbebe4f",
+    "status": "sent",
+    "dueAt": "2026-11-18T18:30:00.000Z",
+    "url": "https://tiktok.com/@usert4re69298394883925/video/7709581150238330145"
+   },
+   "youtube": {
+    "id": "6af9e1824f0276ab944cc147",
+    "status": "sent",
+    "dueAt": "2026-11-18T19:00:00.000Z",
+    "url": "https://www.youtube.com/shorts/VQHgmYFtL8E"
+   }
+  },
+  "paradox-09": {
+   "tiktok": {
+    "id": "6af9e143ee359588b53c144f",
+    "status": "sent",
+    "dueAt": "2026-11-19T11:15:00.000Z",
+    "url": "https://tiktok.com/@usert4re69298394883925/video/7709839631830928672"
+   },
+   "youtube": {
+    "id": "6af9e183c5b364e0626af327",
+    "status": "error",
+    "dueAt": "2026-11-19T12:00:00.000Z"
+   }
+  },
+  "gta-bigsosa-clip09": {
+   "tiktok": {
+    "id": "6af9e144ee359588b53c14d9",
+    "status": "sent",
+    "dueAt": "2026-11-19T18:30:00.000Z",
+    "url": "https://tiktok.com/@usert4re69298394883925/video/7709952295076760864"
+   },
+   "youtube": {
+    "id": "6af9e18455ad64be50447d05",
+    "status": "sent",
+    "dueAt": "2026-11-19T19:00:00.000Z",
+    "url": "https://www.youtube.com/shorts/I4aS9sc-c8A"
+   }
+  },
+  "smoking-09": {
+   "tiktok": {
+    "id": "6af9e182ee359588b53c237e",
+    "status": "sent",
+    "dueAt": "2026-11-20T11:15:00.000Z",
+    "url": "https://tiktok.com/@usert4re69298394883925/video/7710210710818557216"
+   },
+   "youtube": {
+    "id": "6af9e185e5a113497afd1ead",
+    "status": "sent",
+    "dueAt": "2026-11-20T12:00:00.000Z",
+    "url": "https://www.youtube.com/shorts/Y3Q9oooCUbI"
+   }
+  },
+  "gta-bigsosa-clip11": {
+   "tiktok": {
+    "id": "6af9fb91b9a106584cc956c2",
+    "status": "sent",
+    "dueAt": "2026-11-20T18:30:00.000Z",
+    "url": "https://www.tiktok.com/@usert4re69298394883925/video/7710323246633143585?utm_campaign=tt4d_open_api&utm_source=7103819247981182978"
+   },
+   "youtube": {
+    "id": "6afa0299ee359588b5489713",
+    "status": "error",
+    "dueAt": "2026-11-20T19:00:00.000Z"
+   }
+  },
+  "paradox-10": {
+   "tiktok": {
+    "id": "6afae75dd2a6b9d4fcb075e1",
+    "status": "sent",
+    "dueAt": "2026-11-21T11:15:00.000Z",
+    "url": "https://www.tiktok.com/@usert4re69298394883925/video/7710581835054484768?utm_campaign=tt4d_open_api&utm_source=7103819247981182978"
+   },
+   "youtube": {
+    "id": "6afaf1ab08eb28e26b012fe6",
+    "status": "sent",
+    "dueAt": "2026-11-21T12:00:00.000Z",
+    "url": "https://www.youtube.com/shorts/xA1izG879Sc"
+   }
+  },
+  "marli-20": {
+   "tiktok": {
+    "id": "6afb4d139251db550b879adb",
+    "status": "sent",
+    "dueAt": "2026-11-21T18:30:00.000Z",
+    "url": "https://www.tiktok.com/@usert4re69298394883925/video/7710694220897537312?utm_campaign=tt4d_open_api&utm_source=7103819247981182978"
+   },
+   "youtube": {
+    "id": "6afb541c23d030fd36c2f98b",
+    "status": "sent",
+    "dueAt": "2026-11-21T19:00:00.000Z",
+    "url": "https://www.youtube.com/shorts/gQGkUC3TQjI"
+   }
+  },
+  "smoking-10": {
+   "tiktok": {
+    "id": "6afc56e136ec401176a7d832",
+    "status": "sent",
+    "dueAt": "2026-11-22T11:15:00.000Z",
+    "url": "https://tiktok.com/@usert4re69298394883925/video/7710952919188671776"
+   },
+   "youtube": {
+    "id": "6afc56e3685aa7614ba459bd",
+    "status": "error",
+    "dueAt": "2026-11-22T12:00:00.000Z"
+   }
+  },
+  "marli-21": {
+   "tiktok": {
+    "id": "6afcb1f341283412cdce223d",
+    "status": "sent",
+    "dueAt": "2026-11-22T18:30:00.000Z",
+    "url": "https://tiktok.com/@usert4re69298394883925/video/7711065323482484001"
+   },
+   "youtube": {
+    "id": "6afcb1f541283412cdce22a8",
+    "status": "sent",
+    "dueAt": "2026-11-22T19:00:00.000Z",
+    "url": "https://www.youtube.com/shorts/QZR4XymPnqA"
+   }
+  },
+  "paradox-11": {
+   "tiktok": {
+    "id": "6afd986d3cc95fb47ceda154",
+    "status": "sent",
+    "dueAt": "2026-11-23T11:15:00.000Z",
+    "url": "https://tiktok.com/@usert4re69298394883925/video/7711323969021824288"
+   },
+   "youtube": {
+    "id": "6afd986e3cc95fb47ceda1db",
+    "status": "sent",
+    "dueAt": "2026-11-23T12:00:00.000Z",
+    "url": "https://www.youtube.com/shorts/mzgVq4jgfMU"
+   }
+  },
+  "marli-37": {
+   "tiktok": {
+    "id": "6b005e5877e195b7220e441d",
+    "status": "sent",
+    "dueAt": "2026-11-23T18:30:00.000Z",
+    "url": "https://tiktok.com/@usert4re69298394883925/video/7711436543180819744"
+   },
+   "youtube": {
+    "id": "6b005edc77e195b7220e7d8b",
+    "status": "sent",
+    "dueAt": "2026-11-23T19:00:00.000Z",
+    "url": "https://www.youtube.com/shorts/3xu7Xw03WlY"
+   }
+  },
+  "smoking-11": {
+   "tiktok": {
+    "id": "6b005e9a234b6bb6eea4ea98",
+    "status": "sent",
+    "dueAt": "2026-11-24T11:15:00.000Z",
+    "url": "https://tiktok.com/@usert4re69298394883925/video/7711695060215156007"
+   },
+   "youtube": {
+    "id": "6b005edd44831c50e4d31dc5",
+    "status": "error",
+    "dueAt": "2026-11-24T12:00:00.000Z"
+   }
+  },
+  "marli-38": {
+   "tiktok": {
+    "id": "6b005e9b7efc64d5e42a4c96",
+    "status": "sent",
+    "dueAt": "2026-11-24T18:30:00.000Z",
+    "url": "https://tiktok.com/@usert4re69298394883925/video/7711807635359665441"
+   },
+   "youtube": {
+    "id": "6b005ede7efc64d5e42a6252",
+    "status": "sent",
+    "dueAt": "2026-11-24T19:00:00.000Z",
+    "url": "https://www.youtube.com/shorts/_N4GMQeEIJU"
+   }
+  },
+  "paradox-12": {
+   "tiktok": {
+    "id": "6b005edc44831c50e4d31d2e",
+    "status": "sent",
+    "dueAt": "2026-11-25T11:15:00.000Z",
+    "url": "https://tiktok.com/@usert4re69298394883925/video/7712066215782436135"
+   },
+   "youtube": {
+    "id": "6b005edf77e195b7220e7ed1",
+    "status": "sent",
+    "dueAt": "2026-11-25T12:00:00.000Z",
+    "url": "https://www.youtube.com/shorts/Tqhr1ue5oeM"
+   }
+  },
+  "smoking-12": {
+   "tiktok": {
+    "id": "6b04088e00ec56c26ff2390b",
+    "status": "sent",
+    "dueAt": "2026-11-25T18:30:00.000Z",
+    "url": "https://tiktok.com/@usert4re69298394883925/video/7712178594318945569"
+   },
+   "youtube": {
+    "id": "6b0409899c1a68014f643d58",
+    "status": "error",
+    "dueAt": "2026-11-25T19:00:00.000Z"
+   }
+  },
+  "paradox-13": {
+   "tiktok": {
+    "id": "6b0408cc4d584ce268397ed7",
+    "status": "sent",
+    "dueAt": "2026-11-26T11:15:00.000Z",
+    "url": "https://tiktok.com/@usert4re69298394883925/video/7712437233206201633"
+   },
+   "youtube": {
+    "id": "6b04098951038c931bacbc03",
+    "status": "sent",
+    "dueAt": "2026-11-26T12:00:00.000Z",
+    "url": "https://www.youtube.com/shorts/2GObKqNJKnY"
+   }
+  },
+  "smoking-13": {
+   "tiktok": {
+    "id": "6b04090c9c1a68014f6414ab",
+    "status": "sent",
+    "dueAt": "2026-11-26T18:30:00.000Z",
+    "url": "https://tiktok.com/@usert4re69298394883925/video/7712549806488554785"
+   },
+   "youtube": {
+    "id": "6b04098a4d584ce26839c64c",
+    "status": "sent",
+    "dueAt": "2026-11-26T19:00:00.000Z",
+    "url": "https://www.youtube.com/shorts/IdQnqh4E4wo"
+   }
+  },
+  "paradox-14": {
+   "tiktok": {
+    "id": "6b04094bbeaafcdbe0deb5bc",
+    "status": "sent",
+    "dueAt": "2026-11-27T11:15:00.000Z",
+    "url": "https://www.tiktok.com/@usert4re69298394883925/video/7712808366736788775?utm_campaign=tt4d_open_api&utm_source=7103819247981182978"
+   },
+   "youtube": {
+    "id": "6b04098b4d584ce26839c677",
+    "status": "error",
+    "dueAt": "2026-11-27T12:00:00.000Z"
+   }
+  },
+  "smoking-14": {
+   "tiktok": {
+    "id": "6b04098851038c931bacbba1",
+    "status": "sent",
+    "dueAt": "2026-11-27T18:30:00.000Z",
+    "url": "https://www.tiktok.com/@usert4re69298394883925/video/7712920846754385185?utm_campaign=tt4d_open_api&utm_source=7103819247981182978"
+   },
+   "youtube": {
+    "id": "6b04098b9c1a68014f643dc1",
+    "status": "sent",
+    "dueAt": "2026-11-27T19:00:00.000Z",
+    "url": "https://www.youtube.com/shorts/agXRXY809Nw"
+   }
+  },
+  "paradox-15": {
+   "tiktok": {
+    "id": "6b0421dda8420aaa335593f5",
+    "status": "sent",
+    "dueAt": "2026-11-28T11:15:00.000Z",
+    "url": "https://www.tiktok.com/@usert4re69298394883925/video/7713179390917594407?utm_campaign=tt4d_open_api&utm_source=7103819247981182978"
+   },
+   "youtube": {
+    "id": "6b042c290d00264c1a3547a3",
+    "status": "sent",
+    "dueAt": "2026-11-28T12:00:00.000Z",
+    "url": "https://www.youtube.com/shorts/AHO5v4UDCOM"
+   }
+  },
+  "smoking-15": {
+   "tiktok": {
+    "id": "6b0567837021e47c5f42fc70",
+    "status": "sent",
+    "dueAt": "2026-11-28T18:30:00.000Z",
+    "url": "https://www.tiktok.com/@usert4re69298394883925/video/7713291848529317153?utm_campaign=tt4d_open_api&utm_source=7103819247981182978"
+   },
+   "youtube": {
+    "id": "6b056785ba8bf3939be5c926",
+    "status": "error",
+    "dueAt": "2026-11-28T19:00:00.000Z"
+   }
+  },
+  "paradox-16": {
+   "tiktok": {
+    "id": "6b0573602072674db90507ad",
+    "status": "sent",
+    "dueAt": "2026-11-29T11:15:00.000Z",
+    "url": "https://tiktok.com/@usert4re69298394883925/video/7713550512448081185"
+   },
+   "youtube": {
+    "id": "6b057dacbc0aa0829454d27d",
+    "status": "sent",
+    "dueAt": "2026-11-29T12:00:00.000Z",
+    "url": "https://www.youtube.com/shorts/T6o4YkIntUA"
+   }
+  },
+  "paradox-17": {
+   "tiktok": {
+    "id": "6b05d94fa1fe31a32b359cc9",
+    "status": "sent",
+    "dueAt": "2026-11-29T18:30:00.000Z",
+    "url": "https://tiktok.com/@usert4re69298394883925/video/7713662916557540641"
+   },
+   "youtube": {
+    "id": "6b05e01ad8711eba6d915300",
+    "status": "sent",
+    "dueAt": "2026-11-29T19:00:00.000Z",
+    "url": "https://www.youtube.com/shorts/FoZa81ZqRsw"
+   }
+  },
+  "paradox-18": {
+   "tiktok": {
+    "id": "6b06c4df84d9eccde03fbeb3",
+    "status": "sent",
+    "dueAt": "2026-11-30T11:15:00.000Z",
+    "url": "https://tiktok.com/@usert4re69298394883925/video/7713921604752805153"
+   },
+   "youtube": {
+    "id": "6b0825211f420506d1792d61",
+    "status": "sent",
+    "dueAt": "2026-11-30T12:00:00.000Z",
+    "url": "https://www.youtube.com/shorts/JyPuu7Zd86Y"
+   }
+  },
+  "paradox-19": {
+   "tiktok": {
+    "id": "6b0824e29bacd0ac3d24b181",
+    "status": "sent",
+    "dueAt": "2026-11-30T18:30:00.000Z",
+    "url": "https://tiktok.com/@usert4re69298394883925/video/7714034078231596321"
+   },
+   "youtube": {
+    "id": "6b08252259d0f124aa30234c",
+    "status": "sent",
+    "dueAt": "2026-11-30T19:00:00.000Z",
+    "url": "https://www.youtube.com/shorts/-THagWDmA8E"
+   }
+  },
+  "paradox-20": {
+   "tiktok": {
+    "id": "6b08251f1f2319fb54eba021",
+    "status": "sent",
+    "dueAt": "2026-12-01T11:15:00.000Z",
+    "url": "https://tiktok.com/@usert4re69298394883925/video/7714292680217333025"
+   },
+   "youtube": {
+    "id": "6b0825231f2319fb54eba212",
+    "status": "sent",
+    "dueAt": "2026-12-01T12:00:00.000Z",
+    "url": "https://www.youtube.com/shorts/vp8QGoEG_6s"
+   }
+  },
+  "paradox-21": {
+   "tiktok": {
+    "id": "6b093c1e1fd46e62e726d062",
+    "status": "sent",
+    "dueAt": "2026-12-01T18:30:00.000Z",
+    "url": "https://tiktok.com/@usert4re69298394883925/video/7714405162743352609"
+   },
+   "youtube": {
+    "id": "6b093c1f062ed764a8f83fad",
+    "status": "sent",
+    "dueAt": "2026-12-01T19:00:00.000Z",
+    "url": "https://www.youtube.com/shorts/08TBm5xLOr8"
+   }
+  },
+  "paradox-22": {
+   "tiktok": {
+    "id": "6b0c62003e3c740122d05ee0",
+    "status": "sent",
+    "dueAt": "2026-12-02T11:15:00.000Z",
+    "url": "https://tiktok.com/@usert4re69298394883925/video/7714663754864053543"
+   },
+   "youtube": {
+    "id": "6b0c63043e3c740122d0ea5c",
+    "status": "sent",
+    "dueAt": "2026-12-02T12:00:00.000Z",
+    "url": "https://www.youtube.com/watch?v=i_PArkV2ECA"
+   }
+  },
+  "paradox-23": {
+   "tiktok": {
+    "id": "6b0c6241ccd886702815ead5",
+    "status": "sent",
+    "dueAt": "2026-12-02T18:30:00.000Z",
+    "url": "https://tiktok.com/@usert4re69298394883925/video/7714776426066529569"
+   },
+   "youtube": {
+    "id": "6b0c63057409e3e86299c72a",
+    "status": "sent",
+    "dueAt": "2026-12-02T19:00:00.000Z",
+    "url": "https://www.youtube.com/watch?v=-dnNr5xDA0U"
+   }
+  },
+  "paradox-24": {
+   "tiktok": {
+    "id": "6b0c628229c771e720c23b6b",
+    "status": "sent",
+    "dueAt": "2026-12-03T11:15:00.000Z",
+    "url": "https://tiktok.com/@usert4re69298394883925/video/7715034821050846503"
+   },
+   "youtube": {
+    "id": "6b0c6306ccd8867028164400",
+    "status": "sent",
+    "dueAt": "2026-12-03T12:00:00.000Z",
+    "url": "https://www.youtube.com/shorts/DQFcBGRlyAA"
+   }
+  },
+  "paradox-25": {
+   "tiktok": {
+    "id": "6b0c62c3fdca5b4894ebbea7",
+    "status": "sent",
+    "dueAt": "2026-12-03T18:30:00.000Z",
+    "url": "https://tiktok.com/@usert4re69298394883925/video/7715147381435600161"
+   },
+   "youtube": {
+    "id": "6b0c63073e3c740122d0eb3c",
+    "status": "sent",
+    "dueAt": "2026-12-03T19:00:00.000Z",
+    "url": "https://www.youtube.com/shorts/2x1YosAFc0s"
+   }
+  },
+  "paradox-26": {
+   "tiktok": {
+    "id": "6b0c6303fdca5b4894ebd97f",
+    "status": "scheduled",
+    "dueAt": "2026-12-04T11:15:00.000Z"
+   },
+   "youtube": {
+    "id": "6b0c63097409e3e86299c7f5",
+    "status": "scheduled",
+    "dueAt": "2026-12-04T12:00:00.000Z"
+   }
+  },
+  "paradox-27": {
+   "tiktok": {
+    "id": "6b0c70cf3e3c740122d771c4",
+    "status": "scheduled",
+    "dueAt": "2026-12-04T18:30:00.000Z"
+   },
+   "youtube": {
+    "id": "6b0c77977409e3e862a3a3ee",
+    "status": "scheduled",
+    "dueAt": "2026-12-04T19:00:00.000Z"
+   }
+  },
+  "paradox-28": {
+   "tiktok": {
+    "id": "6b0d5c5da16467d3bf9862fe",
+    "status": "scheduled",
+    "dueAt": "2026-12-05T11:15:00.000Z"
+   },
+   "youtube": {
+    "id": "6b0d7fce3c659e6be2ac62ff",
+    "status": "scheduled",
+    "dueAt": "2026-12-05T12:00:00.000Z"
+   }
+  },
+  "paradox-29": {
+   "tiktok": {
+    "id": "6b0e086356eae3eece4e0e79",
+    "status": "scheduled",
+    "dueAt": "2026-12-05T18:30:00.000Z"
+   },
+   "youtube": {
+    "id": "6b0e086472c127ea56fde18c",
+    "status": "scheduled",
+    "dueAt": "2026-12-05T19:00:00.000Z"
+   }
+  },
+  "paradox-30": {
+   "tiktok": {
+    "id": "6b0ebd0a60a475d574d0be59",
+    "status": "scheduled",
+    "dueAt": "2026-12-06T11:15:00.000Z"
+   },
+   "youtube": {
+    "id": "6b0ebd0cae63d4b0f7cdfd54",
+    "status": "scheduled",
+    "dueAt": "2026-12-06T12:00:00.000Z"
+   }
+  },
+  "paradox-31": {
+   "tiktok": {
+    "id": "6b0f1ccca411b89602e5c87c",
+    "status": "scheduled",
+    "dueAt": "2026-12-06T18:30:00.000Z"
+   },
+   "youtube": {
+    "id": "6b0f1ccddfc081cb313a28a8",
+    "status": "scheduled",
+    "dueAt": "2026-12-06T19:00:00.000Z"
+   }
+  },
+  "crim-01": {
+   "tiktok": {
+    "id": "6b0fff5b36ff560ac7a4eb04",
+    "status": "scheduled",
+    "dueAt": "2026-12-07T11:15:00.000Z"
+   },
+   "youtube": {
+    "id": "6b1009aac8fd4a300f38f199",
+    "status": "scheduled",
+    "dueAt": "2026-12-07T12:00:00.000Z"
+   }
+  },
+  "fnstory-01": {
+   "tiktok": {
+    "id": "6b10ae9c5a3ee983ae28e106",
+    "status": "scheduled",
+    "dueAt": "2026-12-07T18:30:00.000Z"
+   },
+   "youtube": {
+    "id": "6b10ae9d6842936700b2202c",
+    "status": "scheduled",
+    "dueAt": "2026-12-07T19:00:00.000Z"
+   }
+  },
+  "fnstory-02": {
+   "tiktok": {
+    "id": "6b1272cdd3e9383dde5c06de",
+    "status": "scheduled",
+    "dueAt": "2026-12-08T11:15:00.000Z"
+   },
+   "youtube": {
+    "id": "6b127317d3e9383dde5c5be3",
+    "status": "scheduled",
+    "dueAt": "2026-12-08T12:00:00.000Z"
+   }
+  },
+  "fnstory-03": {
+   "tiktok": {
+    "id": "6b127316bfab66921bd4db95",
+    "status": "scheduled",
+    "dueAt": "2026-12-08T18:30:00.000Z"
+   },
+   "youtube": {
+    "id": "6b12731cd6295805229bd27b",
+    "status": "scheduled",
+    "dueAt": "2026-12-08T19:00:00.000Z"
+   }
+  }
+ },
+ "meta": {
+  "version": 2,
+  "zeit": "2026-12-04 09:00",
+  "herkunft": "Umzug vom PC-Script am 04.12.2026"
+ }
+}

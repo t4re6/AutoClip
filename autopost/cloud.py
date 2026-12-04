@@ -1,0 +1,756 @@
+#!/usr/bin/env python3
+"""AutoVideo Cloud-Autopost — laeuft als GitHub-Action im Repo t4re6/AutoClip, unabhaengig vom PC.
+
+Buffer nimmt im Gratis-Plan nur 10 geplante Posts pro Kanal an. Dieses Script haelt den Vorrat voll:
+Sobald Buffer etwas veröffentlicht hat, plant es den naechsten Clip aus dem Plan auf den naechsten
+freien Slot ein.
+
+Dateien im Repo:
+  autopost/postplan.json   Reihenfolge und Texte (kommt vom PC, wird hier nur gelesen)
+  autopost/config.json     Kanaele, Slots, Vorrat (kommt vom PC, wird hier nur gelesen)
+  autopost/state.json      Stand: welcher Clip wo eingeplant oder veröffentlicht ist (schreibt nur dieses Script)
+  autopost/STATUS.md       derselbe Stand zum Lesen, mit den letzten Meldungen
+  autopost/lauf.log        Abbrueche (Key ungueltig, GitHub oder Buffer nicht erreichbar)
+  clips/<name>.mp4         die Videos, Buffer holt sie ueber die oeffentliche Adresse
+
+Regeln:
+  - Plan-Reihenfolge. Teile mit gleichem "serie"-Feld werden nie uebersprungen: Laesst sich ein Teil nicht
+    einplanen, wartet der Kanal, damit kein anderes Video dazwischen rutscht.
+  - Nie doppelt: Ein Clip wird pro Kanal genau einmal eingeplant. Der Stand wird nach jedem neuen Post
+    sofort gespeichert. Geht das Speichern schief, erkennt der naechste Lauf den Post am Slot und uebernimmt ihn.
+  - Schlaegt etwas fehl, das Aufmerksamkeit braucht (Key ungueltig, Kanal getrennt, Post abgelehnt,
+    Vorrat fast leer), endet der Lauf mit Fehler. GitHub schickt dann eine Mail. Pro Ursache hoechstens einmal am Tag.
+
+MODUS (Umgebungsvariable): normal | probe (liest Buffer, plant nichts ein, schreibt autopost/probe.txt)
+"""
+import base64
+import datetime as dt
+import json
+import os
+import sys
+import time
+import traceback
+import urllib.error
+import urllib.parse
+import urllib.request
+
+VERSION = "2.0"
+REPO = os.environ.get("GITHUB_REPOSITORY", "t4re6/AutoClip")
+BRANCH = os.environ.get("AUTOPOST_BRANCH", "main")
+GH_API = os.environ.get("AUTOPOST_API") or os.environ.get("GITHUB_API_URL", "https://api.github.com")
+BUFFER_API = os.environ.get("AUTOPOST_BUFFER", "https://api.buffer.com")
+RAW = os.environ.get("AUTOPOST_RAW", f"https://raw.githubusercontent.com/{REPO}/{BRANCH}/") + "clips/"
+MODUS = (os.environ.get("MODUS") or "normal").strip().lower()
+DIR = "autopost"
+OFFEN = ("scheduled", "sending")
+TAGE = ["Mo", "Di", "Mi", "Do", "Fr", "Sa", "So"]
+
+DEFAULT = {
+    "vorrat": 10, "vorlauf_min": 20, "zeitzone": "Europe/Zurich", "aktiv": True, "alarm_unter": 4,
+    "youtube_kategorie": {"*": "20"},
+}
+
+CREATE = """mutation($input: CreatePostInput!){ createPost(input:$input){ __typename
+ ... on PostActionSuccess { post { id status dueAt } }
+ ... on InvalidInputError { message } ... on LimitReachedError { message }
+ ... on UnexpectedError { message } ... on RestProxyError { message }
+ ... on NotFoundError { message } ... on UnauthorizedError { message } } }"""
+
+# Abfragen von neu nach alt. Die letzte ist die des alten PC-Scripts und hat nachweislich funktioniert.
+POSTS = [
+    ("seiten+text", """query($after: String){ posts(input:{organizationId:"%(org)s", filter:{channelIds:%(ids)s}}, first:100, after:$after) {
+  edges { node { id status dueAt channelId externalLink text } } pageInfo { hasNextPage endCursor } } }"""),
+    ("seiten", """query($after: String){ posts(input:{organizationId:"%(org)s", filter:{channelIds:%(ids)s}}, first:100, after:$after) {
+  edges { node { id status dueAt channelId externalLink } } pageInfo { hasNextPage endCursor } } }"""),
+    ("einfach", """query { posts(input:{organizationId:"%(org)s", filter:{channelIds:%(ids)s}}, first:100) {
+  edges { node { id status dueAt channelId externalLink } } } }"""),
+    ("ohne-filter", """query { posts(input:{organizationId:"%(org)s"}, first:100) {
+  edges { node { id status dueAt channelId externalLink } } } }"""),
+]
+
+CHANNELS = 'query { channels(input:{organizationId:"%s"}) { id service name isDisconnected } }'
+
+
+class Schluss(RuntimeError):
+    """Lauf abbrechen, Ursache melden (Key, Netzwerk, kaputte Dateien)."""
+
+
+class BufferFehler(RuntimeError):
+    pass
+
+
+class Limit(BufferFehler):
+    pass
+
+
+ZEILEN = []          # alles, was der Lauf meldet
+WICHTIG = []         # davon das, was ins Protokoll in STATUS.md gehoert
+
+
+def log(msg, leise=False):
+    line = f"{lokal(jetzt()):%d.%m. %H:%M}  {msg}"
+    ZEILEN.append(line)
+    if not leise:
+        WICHTIG.append(line)
+    print(line, flush=True)
+
+
+# ---------------------------------------------------------------- Zeit
+
+def jetzt():
+    s = os.environ.get("AUTOPOST_JETZT")
+    if s:
+        return dt.datetime.fromisoformat(s.replace("Z", "+00:00")).astimezone(dt.timezone.utc)
+    return dt.datetime.now(dt.timezone.utc)
+
+
+_ZONE = [None, "Europe/Zurich"]
+
+
+def _sommerzeit(u):
+    """EU-Regel als Reserve, falls keine Zeitzonendaten da sind: letzter Sonntag Maerz bis Oktober, 01:00 UTC."""
+    def letzter_sonntag(jahr, monat):
+        d = dt.datetime(jahr, monat, 31, 1, tzinfo=dt.timezone.utc)
+        return d - dt.timedelta(days=(d.weekday() + 1) % 7)
+    return letzter_sonntag(u.year, 3) <= u < letzter_sonntag(u.year, 10)
+
+
+def lokal(u):
+    """UTC (mit tzinfo) -> lokale Zeit ohne tzinfo."""
+    if _ZONE[0] is None:
+        try:
+            from zoneinfo import ZoneInfo
+            _ZONE[0] = ZoneInfo(_ZONE[1])
+        except Exception:
+            _ZONE[0] = False
+    if _ZONE[0]:
+        return u.astimezone(_ZONE[0]).replace(tzinfo=None)
+    return (u + dt.timedelta(hours=2 if _sommerzeit(u) else 1)).replace(tzinfo=None)
+
+
+def nach_utc(l):
+    """Lokale Zeit ohne tzinfo -> UTC mit tzinfo."""
+    if _ZONE[0] is None:
+        lokal(jetzt())
+    if _ZONE[0]:
+        return l.replace(tzinfo=_ZONE[0]).astimezone(dt.timezone.utc)
+    u = (l - dt.timedelta(hours=1)).replace(tzinfo=dt.timezone.utc)
+    return u - dt.timedelta(hours=1) if _sommerzeit(u - dt.timedelta(hours=1)) else u
+
+
+def iso(u):
+    return u.strftime("%Y-%m-%dT%H:%M:%S.000Z")
+
+
+def von_iso(s):
+    return dt.datetime.fromisoformat(s.replace("Z", "+00:00")).astimezone(dt.timezone.utc)
+
+
+def tag(l):
+    return f"{TAGE[l.weekday()]} {l:%d.%m. %H:%M}"
+
+
+def next_slot(slots, nach):
+    day = nach.date()
+    for _ in range(400):
+        for s in sorted(slots):
+            h, m = map(int, s.split(":"))
+            t = dt.datetime.combine(day, dt.time(h, m))
+            if t > nach:
+                return t
+        day += dt.timedelta(days=1)
+    raise Schluss("kein Slot gefunden")
+
+
+# ---------------------------------------------------------------- HTTP
+
+def http(req, timeout=60, tries=3):
+    last = None
+    for n in range(tries):
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as r:
+                return r.status, r.read()
+        except urllib.error.HTTPError as e:
+            code, body = e.code, e.read()
+            if code < 500 and code != 429:
+                return code, body
+            last = f"HTTP {code}"
+        except (urllib.error.URLError, TimeoutError, ConnectionError, OSError) as e:
+            last = f"Netzwerk: {getattr(e, 'reason', e)}"
+        if n + 1 < tries:
+            time.sleep(float(os.environ.get("AUTOPOST_PAUSE", "4")) * (n + 1))
+    raise Schluss(f"{urllib.parse.urlparse(req.full_url).netloc} nicht erreichbar ({last})")
+
+
+def gh(method, path, body=None):
+    token = os.environ.get("GITHUB_TOKEN", "")
+    req = urllib.request.Request(GH_API + path, method=method,
+                                 data=json.dumps(body).encode() if body is not None else None,
+                                 headers={"Authorization": f"Bearer {token}", "Accept": "application/vnd.github+json",
+                                          "X-GitHub-Api-Version": "2022-11-28", "User-Agent": "AutoVideo-Cloud"})
+    return http(req)
+
+
+def qpath(p):
+    return "/".join(urllib.parse.quote(x) for x in p.split("/"))
+
+
+def gh_get(path):
+    """Liefert (bytes, sha) oder (None, None)."""
+    code, body = gh("GET", f"/repos/{REPO}/contents/{qpath(path)}?ref={BRANCH}")
+    if code == 404:
+        return None, None
+    if code != 200:
+        raise Schluss(f"{path} nicht lesbar (HTTP {code})")
+    j = json.loads(body)
+    if j.get("content"):
+        return base64.b64decode(j["content"]), j["sha"]
+    if not j.get("size"):
+        return b"", j["sha"]
+    code, body = gh("GET", f"/repos/{REPO}/git/blobs/{j['sha']}")       # Dateien ueber 1 MB
+    if code != 200:
+        raise Schluss(f"{path} nicht lesbar (HTTP {code})")
+    return base64.b64decode(json.loads(body)["content"]), j["sha"]
+
+
+def gh_put(path, data, message, sha):
+    body = {"message": message, "content": base64.b64encode(data).decode(), "branch": BRANCH}
+    if sha:
+        body["sha"] = sha
+    code, text = gh("PUT", f"/repos/{REPO}/contents/{qpath(path)}", body)
+    if code not in (200, 201):
+        raise Schluss(f"{path} nicht schreibbar (HTTP {code}): {text[:150]!r}")
+    return json.loads(text)["content"]["sha"]
+
+
+def clips_im_repo():
+    code, body = gh("GET", f"/repos/{REPO}/git/trees/{BRANCH}?recursive=1")
+    if code != 200:
+        raise Schluss(f"Repo-Inhalt nicht lesbar (HTTP {code})")
+    j = json.loads(body)
+    if j.get("truncated"):
+        return None                                   # dann einzeln ueber die Adresse pruefen
+    return {x["path"][6:] for x in j["tree"] if x["type"] == "blob" and x["path"].startswith("clips/")}
+
+
+def clip_erreichbar(name):
+    req = urllib.request.Request(RAW + urllib.parse.quote(name), method="HEAD", headers={"User-Agent": "AutoVideo-Cloud"})
+    try:
+        return http(req, timeout=30, tries=2)[0] == 200
+    except Schluss:
+        return False
+
+
+# ---------------------------------------------------------------- Buffer
+
+def buffer(query, variables=None):
+    key = (os.environ.get("BUFFER_KEY") or "").strip()
+    if not key:
+        raise Schluss("Secret BUFFER_KEY fehlt (Repo > Settings > Secrets and variables > Actions)")
+    req = urllib.request.Request(BUFFER_API, method="POST",
+                                 data=json.dumps({"query": query, "variables": variables or {}}).encode(),
+                                 headers={"Authorization": f"Bearer {key}", "Content-Type": "application/json",
+                                          "User-Agent": "AutoVideo/2.0"})
+    code, body = http(req, timeout=120)
+    if code in (401, 403):
+        raise Schluss(f"Buffer lehnt den Key ab (HTTP {code})")
+    try:
+        j = json.loads(body)
+    except ValueError:
+        raise BufferFehler(f"Buffer HTTP {code}: {body[:160]!r}")
+    if j.get("errors"):
+        raise BufferFehler(f"Buffer: {j['errors'][0].get('message')}")
+    if not isinstance(j.get("data"), dict):
+        raise BufferFehler(f"Buffer HTTP {code}: keine Daten")
+    return j["data"]
+
+
+def hole_posts(cfg, state, gesucht):
+    """Posts der eigenen Kanaele. Liefert (liste, vollstaendig, hat_text).
+    Blaettert, bis alle gesuchten IDs gefunden sind oder Buffer nichts mehr hat."""
+    arg = {"org": cfg["organization_id"], "ids": json.dumps([k["id"] for k in cfg["kanaele"].values()])}
+    start = state.setdefault("meta", {}).get("abfrage", 0)
+    fehler = None
+    for i in list(range(start, len(POSTS))) + list(range(0, start)):
+        name, q = POSTS[i]
+        try:
+            posts, after, voll = [], None, False
+            for seite in range(12):
+                data = buffer(q % arg, {"after": after} if "$after" in q else None)["posts"]
+                posts += [e["node"] for e in data.get("edges", [])]
+                info = data.get("pageInfo")
+                if not info:
+                    voll = len(data.get("edges", [])) < 100 and seite == 0
+                    break
+                if not info.get("hasNextPage"):
+                    voll = True
+                    break
+                if gesucht <= {p["id"] for p in posts}:
+                    break                             # alles Offene gefunden, aeltere Seiten braucht es nicht
+                after = info.get("endCursor")
+            if state["meta"].get("abfrage") != i:
+                state["meta"]["abfrage"] = i
+                log(f"Buffer-Abfrage: Variante «{name}»")
+            mine = {k["id"] for k in cfg["kanaele"].values()}
+            return [p for p in posts if p.get("channelId") in mine], voll, "text" in q
+        except BufferFehler as e:
+            fehler = e
+    raise Schluss(f"Buffer-Posts nicht abfragbar: {fehler}")
+
+
+def create_post(channel_id, text, due_utc, video_url, metadata=None):
+    inp = {"channelId": channel_id, "text": text, "mode": "customScheduled",
+           "schedulingType": "automatic", "dueAt": due_utc, "assets": [{"video": {"url": video_url}}]}
+    if metadata:
+        inp["metadata"] = metadata
+    res = buffer(CREATE, {"input": inp})["createPost"]
+    typ = res.get("__typename")
+    if typ == "PostActionSuccess":
+        return res["post"]
+    if typ == "LimitReachedError":
+        raise Limit(res.get("message") or "Limit erreicht")
+    if typ == "UnauthorizedError":
+        raise Schluss(f"Buffer lehnt den Key ab ({res.get('message')})")
+    raise BufferFehler(f"{typ}: {res.get('message')}")
+
+
+# ---------------------------------------------------------------- Plan und Stand
+
+def repo_name(item):
+    return item.get("repo") or f"{item['kurz']}.mp4"
+
+
+def kategorie(cfg, kurz):
+    for prefix, cat in cfg["youtube_kategorie"].items():
+        if prefix != "*" and kurz.startswith(prefix):
+            return cat
+    return cfg["youtube_kategorie"].get("*", "24")
+
+
+def payload(cfg, item, kanal):
+    if kanal == "tiktok":
+        return item["tiktok"], None
+    title = item["yt_titel"]
+    if "#shorts" not in title.lower():
+        title = f"{title} #shorts"
+    if len(title) > 100:
+        title = item["yt_titel"][:100]
+    desc = item.get("yt_beschreibung") or "#shorts"
+    return desc, {"youtube": {"title": title, "categoryId": kategorie(cfg, item["kurz"]),
+                              "privacy": "public", "madeForKids": False, "notifySubscribers": True}}
+
+
+def norm(s):
+    return " ".join((s or "").split())
+
+
+class Lauf:
+    def __init__(self):
+        self.alarme = []          # (schluessel, text)
+        self.fehlend = []         # Clips, die im Repo fehlen
+        self.geaendert = False
+        self.state_sha = None
+        self.state = None
+        self.probe = []           # in Probe und Pause nur gedachte Eintraege
+        self.im_repo = None       # Namen der Clips im Repo (None: unbekannt)
+
+    def alarm(self, key, text):
+        """Vormerken; gemeldet wird am Ende des Laufs, pro Ursache hoechstens einmal am Tag."""
+        if key not in [k for k, _ in self.alarme]:
+            self.alarme.append((key, text))
+
+    def speichern(self, grund):
+        if MODUS != "normal":
+            return
+        self.state.setdefault("meta", {})["zeit"] = f"{lokal(jetzt()):%Y-%m-%d %H:%M}"
+        data = json.dumps(self.state, ensure_ascii=False, indent=1).encode("utf-8")
+        self.state_sha = gh_put(f"{DIR}/state.json", data, f"stand: {grund}", self.state_sha)
+        self.geaendert = False
+
+
+def sync(L, cfg, posts, voll):
+    """Status der eigenen Posts aus Buffer nachziehen."""
+    by_id = {p["id"]: p for p in posts}
+    for kurz, entry in L.state["clips"].items():
+        for kanal, p in entry.items():
+            n = by_id.get(p.get("id"))
+            if n is None:
+                if voll and p.get("status") in OFFEN:
+                    p["status"] = "fehlt"
+                    L.geaendert = True
+                    L.alarm(f"fehlt:{kurz}:{kanal}", f"{kurz} ist bei Buffer auf {kanal} nicht mehr zu finden (gelöscht?)")
+                continue
+            if n.get("dueAt") and n["dueAt"] != p.get("dueAt") and n["status"] in OFFEN:
+                p["dueAt"] = n["dueAt"]
+                L.geaendert = True
+                log(f"{kanal}: {kurz} wurde in Buffer verschoben auf {tag(lokal(von_iso(n['dueAt'])))}")
+            if n["status"] != p.get("status"):
+                p["status"] = n["status"]
+                L.geaendert = True
+                if n.get("externalLink"):
+                    p["url"] = n["externalLink"]
+                if n["status"] == "error":
+                    L.alarm(f"error:{kurz}:{kanal}", f"{kanal} hat {kurz} abgelehnt, in Buffer nachsehen")
+                elif n["status"] == "sent":
+                    log(f"{kanal}: veröffentlicht — {kurz}  {p.get('url', '')}")
+                else:
+                    log(f"{kanal}: {kurz} ist jetzt «{n['status']}»")
+            elif n["status"] == "sent" and n.get("externalLink") and not p.get("url"):
+                p["url"] = n["externalLink"]
+                L.geaendert = True
+
+
+def naechster(L, plan, kanal, skip, im_repo):
+    """Der Clip, der auf diesem Kanal als Naechstes dran ist: (item, laufende_serie) oder (None, None).
+    Eine angefangene Serie wird zuerst zu Ende gebracht, davor kommt kein anderer Clip.
+    Eine neue Serie beginnt erst, wenn alle ihre Teile im Repo liegen."""
+    clips = L.state["clips"]
+    index = {x["kurz"]: i for i, x in enumerate(plan)}
+    letzter = None
+    for kurz, e in clips.items():
+        p = e.get(kanal)
+        if p and p.get("dueAt") and kurz in index:
+            d = von_iso(p["dueAt"])
+            if letzter is None or d > letzter[0]:
+                letzter = (d, kurz)
+    if letzter:
+        s = plan[index[letzter[1]]].get("serie")
+        if s:
+            for x in plan:
+                if x.get("serie") == s and kanal not in clips.get(x["kurz"], {}):
+                    return x, s
+    for x in plan:
+        if kanal in clips.get(x["kurz"], {}) or x["kurz"] in skip:
+            continue
+        s = x.get("serie")
+        if s and im_repo is not None:
+            teile = [y for y in plan if y.get("serie") == s and kanal not in clips.get(y["kurz"], {})]
+            fehl = [y["kurz"] for y in teile if repo_name(y) not in im_repo]
+            if fehl:
+                L.fehlend += fehl
+                skip.update(y["kurz"] for y in teile)
+                continue
+        return x, None
+    return None, None
+
+
+def fuellen(L, cfg, plan, posts, voll, hat_text, im_repo):
+    """Freie Plaetze pro Kanal fuellen. Liefert die Zahl neuer Posts."""
+    now = lokal(jetzt())
+    heute = f"{now:%Y-%m-%d}"
+    neu = 0
+    eigene = {p.get("id") for e in L.state["clips"].values() for p in e.values()}
+    versuche = L.state["meta"].setdefault("fehlversuche", {})
+    for kanal, kc in cfg["kanaele"].items():
+        mine = [p for e in L.state["clips"].values() for k, p in e.items() if k == kanal]
+        bei_buffer = [p for p in posts if p.get("channelId") == kc["id"] and p.get("status") in OFFEN]
+        n_offen = len(bei_buffer) if voll else max(len(bei_buffer), sum(1 for p in mine if p.get("status") in OFFEN))
+        frei = cfg["vorrat"] - n_offen
+        # geplante Posts, die Buffer kennt, der Stand aber nicht: Slot -> Post
+        fremd = {von_iso(p["dueAt"]): p for p in bei_buffer if p["id"] not in eigene and p.get("dueAt")}
+        letzte = max([lokal(von_iso(p["dueAt"])) for p in mine if p.get("dueAt")] + [now])
+        blockiert, skip = None, set()
+
+        def aussetzen(item, serie, grund):
+            """Clip lässt sich gerade nicht einplanen. Liefert True, wenn der Kanal deshalb warten muss."""
+            if serie:                                 # mitten in einer Serie: nie ueberspringen
+                return (item["kurz"], grund)
+            skip.update(y["kurz"] for y in plan if item.get("serie") and y.get("serie") == item["serie"])
+            skip.add(item["kurz"])
+            return None
+
+        for _ in range(len(plan) + 5):
+            if frei <= 0 and not fremd:
+                break
+            item, serie = naechster(L, plan, kanal, skip, im_repo)
+            if item is None:
+                break
+            kurz, name = item["kurz"], repo_name(item)
+            if im_repo is not None and name not in im_repo:
+                L.fehlend.append(kurz)
+                blockiert = aussetzen(item, serie, f"{kurz} fehlt im Repo (Serie «{serie}»)")
+                if blockiert:
+                    break
+                continue
+            text, meta = payload(cfg, item, kanal)
+            # naechster Slot; liegt dort schon ein Post, den der Stand nicht kennt, wird er uebernommen oder umgangen
+            uebernommen = False
+            while True:
+                due = next_slot(kc["slots"], max(letzte, now + dt.timedelta(minutes=cfg["vorlauf_min"])))
+                f = fremd.get(nach_utc(due))
+                if f is None:
+                    break
+                letzte = due
+                if not hat_text or norm(f.get("text")) == norm(text):
+                    del fremd[nach_utc(due)]
+                    L.state["clips"].setdefault(kurz, {})[kanal] = {"id": f["id"], "status": f["status"], "dueAt": f["dueAt"]}
+                    eigene.add(f["id"])
+                    log(f"{kanal}: {kurz} lag schon bei Buffer ({tag(due)}), in den Stand übernommen")
+                    L.speichern(f"{kurz} uebernommen")
+                    uebernommen = True
+                    break
+            if uebernommen:
+                continue
+            if frei <= 0:
+                break
+            if not cfg["aktiv"] or MODUS != "normal":
+                log(f"[{'probe' if MODUS != 'normal' else 'pausiert'}] {kanal}: würde einplanen {tag(due)} — {kurz}", leise=True)
+                L.state["clips"].setdefault(kurz, {})[kanal] = {"id": None, "status": "probe", "dueAt": iso(nach_utc(due))}
+                L.probe.append((kurz, kanal))
+                letzte, frei = due, frei - 1
+                continue
+            key = f"{kurz}:{kanal}"
+            v = versuche.get(key) or {"n": 0, "tag": ""}
+            if v["n"] >= 5 and v["tag"] == heute:     # nach fuenf Ablehnungen nur noch ein Versuch pro Tag
+                blockiert = aussetzen(item, serie, f"{kurz} wurde {v['n']}-mal abgelehnt (Serie «{serie}»)")
+                if blockiert:
+                    break
+                continue
+            if not clip_erreichbar(name):
+                L.fehlend.append(kurz)
+                blockiert = aussetzen(item, serie, f"{kurz} ist unter der Clip-Adresse noch nicht abrufbar")
+                if blockiert:
+                    break
+                continue
+            try:
+                post = create_post(kc["id"], text, iso(nach_utc(due)), RAW + urllib.parse.quote(name), meta)
+            except Limit as e:
+                log(f"{kanal}: Buffer nimmt nichts mehr an ({e})")
+                break
+            except BufferFehler as e:
+                v = versuche[key] = {"n": v["n"] + 1, "tag": heute}
+                log(f"{kanal}: konnte {kurz} nicht einplanen ({v['n']}. Versuch): {e}")
+                if v["n"] == 5:
+                    L.alarm(f"abgelehnt:{key}", f"{kurz} lässt sich auf {kanal} nicht einplanen: {e}")
+                blockiert = aussetzen(item, serie, f"{kurz} liess sich nicht einplanen")
+                if blockiert:
+                    break
+                continue
+            versuche.pop(key, None)
+            L.state["clips"].setdefault(kurz, {})[kanal] = {"id": post["id"], "status": post.get("status", "scheduled"),
+                                                            "dueAt": post.get("dueAt") or iso(nach_utc(due))}
+            eigene.add(post["id"])
+            log(f"{kanal}: eingeplant {tag(due)} — {kurz}")
+            L.speichern(f"{kurz} auf {kanal} eingeplant")
+            letzte, frei, neu = due, frei - 1, neu + 1
+        # Vorrat pruefen
+        stand = sum(1 for e in L.state["clips"].values() for k, p in e.items() if k == kanal and p.get("status") in OFFEN)
+        rest = sum(1 for x in plan if kanal not in L.state["clips"].get(x["kurz"], {}))
+        if cfg["aktiv"] and MODUS == "normal" and stand < cfg["alarm_unter"]:
+            if blockiert:
+                L.alarm(f"blockiert:{blockiert[0]}", f"Nur noch {stand} Posts auf {kanal} geplant: {blockiert[1]}")
+            elif rest == 0:
+                if stand > 0:                         # solange noch etwas laeuft; danach steht es in STATUS.md
+                    L.alarm("leer", f"Nur noch {stand} Posts geplant und der Plan ist leer, neue Clips nötig")
+            elif frei > 0 and L.fehlend:
+                L.alarm("fehlend", f"Nur noch {stand} Posts auf {kanal} geplant, im Repo fehlen Clips: "
+                                   + ", ".join(sorted(set(L.fehlend))[:8]))
+            elif frei > 0:
+                L.alarm(f"vorrat:{kanal}", f"{kanal}: nur noch {stand} Posts geplant, Auffüllen klappt nicht")
+        elif blockiert:
+            log(f"{kanal}: wartet — {blockiert[1]}", leise=True)
+    # Probe-Eintraege wieder entfernen, sie gehoeren nicht in den Stand
+    for kurz, kanal in L.probe:
+        L.state["clips"][kurz].pop(kanal, None)
+        if not L.state["clips"][kurz]:
+            del L.state["clips"][kurz]
+    return neu
+
+
+# ---------------------------------------------------------------- Bericht
+
+NAME = {"tiktok": "TikTok", "youtube": "YouTube"}
+
+
+def status_md(L, cfg, plan, protokoll=()):
+    clips, thema = L.state["clips"], {x["kurz"]: x.get("thema") or x.get("yt_titel", "") for x in plan}
+    kan = list(cfg["kanaele"])
+    name = lambda k: NAME.get(k, k.capitalize())
+    now = lokal(jetzt())
+    gepl = {}
+    for kurz, e in clips.items():
+        for k, p in e.items():
+            if p.get("status") in OFFEN and p.get("dueAt"):
+                gepl.setdefault(kurz, {})[k] = lokal(von_iso(p["dueAt"]))
+    offen = [x for x in plan if any(k not in clips.get(x["kurz"], {}) for k in kan)]
+    slots = max(len(kc["slots"]) for kc in cfg["kanaele"].values())
+    n_gepl = {k: sum(1 for d in gepl.values() if k in d) for k in kan}
+    try:
+        z = dt.datetime.strptime(L.state["meta"].get("zeit", ""), "%Y-%m-%d %H:%M")
+    except ValueError:
+        z = now
+    ende = max([max(d.values()) for d in gepl.values()] + [z]) + dt.timedelta(days=len(offen) / slots)
+    kopf = (f"Stand: {TAGE[z.weekday()]} {z:%d.%m.%Y %H:%M} · bei Buffer eingeplant: "
+            + ", ".join(f"{name(k)} {n_gepl[k]}" for k in kan) + f" · im Plan warten {len(offen)} Clips")
+    if offen or gepl:
+        kopf += f" · reicht bis etwa {TAGE[ende.weekday()]} {ende:%d.%m.%Y}"
+    out = ["# AutoVideo: Stand", "", kopf, ""]
+    if not cfg["aktiv"]:
+        out += ["**PAUSIERT:** In der Konfiguration steht `aktiv` auf `false`, es wird nichts Neues eingeplant.", ""]
+    out += ["## Fix bei Buffer eingeplant", "", "| Clip | " + " | ".join(name(k) for k in kan) + " |", "|---|" + "---|" * len(kan)]
+    for kurz, d in sorted(gepl.items(), key=lambda x: min(x[1].values())):
+        out.append(f"| {kurz} — {thema.get(kurz, '')} | " + " | ".join(tag(d[k]) if k in d else "–" for k in kan) + " |")
+    if not gepl:
+        out.append("| nichts | " + " | ".join("–" for _ in kan) + " |")
+    out += ["", "## Wartet im Plan", ""]
+    if offen:
+        out.append(f"{len(offen)} Clips. Als Nächstes: " + ", ".join(x["kurz"] for x in offen[:8]) + (" …" if len(offen) > 8 else ""))
+        fehl = [x["kurz"] for x in offen if L.im_repo is not None and repo_name(x) not in L.im_repo]
+        if fehl:
+            out += ["", f"Noch nicht im Repo ({len(fehl)}): " + ", ".join(fehl[:12]) + (" …" if len(fehl) > 12 else "")]
+    else:
+        out.append("Der Plan ist leer. Neue Clips nötig.")
+    sent = []
+    for kurz, e in clips.items():
+        ds = [von_iso(p["dueAt"]) for p in e.values() if p.get("status") == "sent" and p.get("dueAt")]
+        if ds:
+            sent.append((max(ds), kurz, e))
+    sent.sort(key=lambda x: x[0], reverse=True)
+    out += ["", "## Zuletzt veröffentlicht", ""]
+    for d, kurz, e in sent[:12]:
+        links = " · ".join(f"[{name(k)}]({e[k]['url']})" if e.get(k, {}).get("url") else
+                           (name(k) if e.get(k, {}).get("status") == "sent" else f"{name(k)}: {e.get(k, {}).get('status', 'offen')}")
+                           for k in kan)
+        out.append(f"- {tag(lokal(d))} · {kurz} — {thema.get(kurz, '')} · {links}")
+    n = {k: sum(1 for e in clips.values() if e.get(k, {}).get("status") == "sent") for k in kan}
+    out += ["", "Insgesamt veröffentlicht: " + ", ".join(f"{name(k)} {v}" for k, v in n.items())]
+    prob = [f"- {text}" for _, text in L.alarme]
+    for key, v in L.state["meta"].get("fehlversuche", {}).items():
+        prob.append(f"- {key.replace(':', ' auf ')}: {v['n']} Fehlversuche beim Einplanen"
+                    + (", ab jetzt ein Versuch pro Tag" if v["n"] >= 5 else ""))
+    alt = []
+    for kurz, e in clips.items():
+        for k, p in e.items():
+            if p.get("status") in ("error", "fehlt"):
+                wann = f" ({lokal(von_iso(p['dueAt'])):%d.%m.})" if p.get("dueAt") else ""
+                alt.append((p.get("dueAt", ""), f"- {kurz} auf {name(k)}: {'von der Plattform abgelehnt' if p['status'] == 'error' else 'bei Buffer nicht mehr gefunden'}{wann}"))
+    prob += [x for _, x in sorted(alt, reverse=True)]
+    if prob:
+        out += ["", "## Probleme", ""] + prob
+    if protokoll:
+        out += ["", "## Protokoll", "", "```"] + list(protokoll) + ["```"]
+    out += ["", "---", f"Das Auffüllen läuft alle 30 Minuten als GitHub-Action (`autopost/cloud.py`, Version {VERSION}), auch wenn der PC aus ist.",
+            f"Zuletzt bestätigter Lauf: {tag(now)} <!-- puls {iso(jetzt())} -->", ""]
+    return "\n".join(out)
+
+
+def schreibe(path, text, grund):
+    alt, sha = gh_get(path)
+    data = text.encode("utf-8")
+    if alt != data:
+        gh_put(path, data, grund, sha)
+
+
+# ---------------------------------------------------------------- Lauf
+
+def lade(path, pflicht=True):
+    data, sha = gh_get(path)
+    if data is None:
+        if pflicht:
+            raise Schluss(f"{path} fehlt im Repo")
+        return None, None
+    try:
+        return json.loads(data), sha
+    except ValueError:
+        raise Schluss(f"{path} ist kein gültiges JSON")
+
+
+def run():
+    L = Lauf()
+    cfg0, _ = lade(f"{DIR}/config.json")
+    cfg = dict(DEFAULT)
+    cfg.update(cfg0)
+    _ZONE[1] = cfg["zeitzone"]
+    plan, _ = lade(f"{DIR}/postplan.json")
+    L.state, L.state_sha = lade(f"{DIR}/state.json")
+    if not isinstance(plan, list) or not isinstance(L.state.get("clips"), dict) or "kanaele" not in cfg:
+        raise Schluss("Plan, Stand oder Konfiguration haben nicht die erwartete Form")
+    kurz = [x.get("kurz") for x in plan]
+    if len(set(kurz)) != len(kurz):
+        raise Schluss("Der Plan enthält einen Clip doppelt")
+    meta = L.state.setdefault("meta", {})
+    vorher = json.dumps(L.state, sort_keys=True)
+    log(f"Lauf {VERSION}, Modus {MODUS}{'' if cfg['aktiv'] else ', pausiert'}: {len(plan)} Clips im Plan, {len(L.state['clips'])} im Stand", leise=True)
+
+    # Kanaele verbunden?
+    try:
+        ch = {c["id"]: c for c in buffer(CHANNELS % cfg["organization_id"])["channels"]}
+        for kanal, kc in cfg["kanaele"].items():
+            c = ch.get(kc["id"])
+            if not c or c.get("isDisconnected"):
+                L.alarm(f"kanal:{kanal}", f"{kanal} ist bei Buffer nicht mehr verbunden, dort neu verbinden")
+    except BufferFehler as e:
+        log(f"Kanal-Abfrage ging nicht: {e}")
+
+    offene_ids = {p["id"] for e in L.state["clips"].values() for p in e.values() if p.get("status") in OFFEN and p.get("id")}
+    posts, voll, hat_text = hole_posts(cfg, L.state, offene_ids)
+    gefunden = offene_ids & {p["id"] for p in posts}
+    log(f"Buffer: {len(posts)} Posts gelesen ({'alle' if voll else 'neueste'}), {len(gefunden)} von {len(offene_ids)} offenen wiedergefunden", leise=True)
+    if offene_ids and len(gefunden) < len(offene_ids) / 2:
+        raise Schluss("Buffer liefert die offenen Posts nicht zurück, Stand und Buffer passen nicht zusammen. Nichts eingeplant.")
+    sync(L, cfg, posts, voll)          # gespeichert wird mit dem naechsten neuen Post oder am Ende des Laufs
+    L.im_repo = im_repo = clips_im_repo()
+    neu = fuellen(L, cfg, plan, posts, voll, hat_text, im_repo)
+
+    # Alarme: pro Ursache hoechstens einmal am Tag als Fehler melden
+    heute = f"{lokal(jetzt()):%Y-%m-%d}"
+    gemeldet = meta.setdefault("alarme", {})
+    neu_alarm = [(k, t) for k, t in L.alarme if gemeldet.get(k) != heute]
+    for k, text in L.alarme:
+        log("ACHTUNG: " + text, leise=(k, text) not in neu_alarm)
+    for k, _ in neu_alarm:
+        gemeldet[k] = heute
+    for k in [k for k, d in gemeldet.items() if d < f"{lokal(jetzt()) - dt.timedelta(days=14):%Y-%m-%d}"]:
+        del gemeldet[k]
+
+    if json.dumps(L.state, sort_keys=True) != vorher and MODUS == "normal":
+        L.speichern("lauf")
+
+    if MODUS == "normal":
+        # STATUS.md schreiben, wenn sich etwas geaendert hat, sonst alle 6 Stunden als Lebenszeichen
+        alt, sha = gh_get(f"{DIR}/STATUS.md")
+        alt = (alt or b"").decode("utf-8", "replace")
+        frueher = alt.split("## Protokoll\n\n```\n", 1)[1].split("\n```", 1)[0].splitlines() if "## Protokoll\n\n```\n" in alt else []
+        bericht = status_md(L, cfg, plan, (frueher + WICHTIG)[-40:])
+        puls = alt.rsplit("<!-- puls ", 1)[1].split(" ")[0] if "<!-- puls " in alt else None
+        try:
+            alter = (jetzt() - von_iso(puls)).total_seconds() if puls else 1e9
+        except ValueError:
+            alter = 1e9
+        if alt.split("\nZuletzt bestätigter Lauf:")[0] != bericht.split("\nZuletzt bestätigter Lauf:")[0] or alter > 6 * 3600:
+            gh_put(f"{DIR}/STATUS.md", bericht.encode("utf-8"), "status", sha)
+    else:
+        schreibe(f"{DIR}/probe.txt", "\n".join(ZEILEN) + "\n\n" + status_md(L, cfg, plan), "probe")
+    return 1 if neu_alarm else 0
+
+
+def main():
+    try:
+        code = run()
+    except Schluss as e:
+        log(f"ABBRUCH: {e}")
+        code = melde_abbruch(str(e))
+    except Exception:
+        log("FEHLER: " + traceback.format_exc().strip().replace("\n", " | ")[-900:])
+        code = melde_abbruch("unerwarteter Fehler, siehe Protokoll der Action")
+    sys.exit(code)
+
+
+def melde_abbruch(text):
+    """Abbruch ins Log im Repo schreiben; als Fehler zaehlt er nur einmal am Tag pro Ursache."""
+    try:
+        alt, sha = gh_get(f"{DIR}/lauf.log")
+        zeilen = ((alt or b"").decode("utf-8", "replace").splitlines())
+        heute = f"{lokal(jetzt()):%d.%m.}"
+        schon = any(l.startswith(heute) and "ABBRUCH" in l and text[:40] in l for l in zeilen[-200:])
+        if MODUS == "normal" and not schon:
+            gh_put(f"{DIR}/lauf.log", ("\n".join((zeilen + ZEILEN)[-400:]) + "\n").encode("utf-8"), "log", sha)
+        elif MODUS != "normal":
+            schreibe(f"{DIR}/probe.txt", "\n".join(ZEILEN) + "\n", "probe")
+        return 0 if schon else 1
+    except Exception:
+        return 1
+
+
+if __name__ == "__main__":
+    main()
