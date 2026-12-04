@@ -21,8 +21,9 @@ und plant den nächsten Clip aus dem Plan auf den nächsten freien Termin ein.
 | `STATUS.md` | nur `cloud.py` | derselbe Stand zum Lesen, mit Protokoll |
 | `lauf.log` | nur `cloud.py` | Abbrüche (Key ungültig, Buffer oder GitHub nicht erreichbar) |
 | `probe.txt` | nur `cloud.py` | Ergebnis der letzten Probe |
+| `anstoss.txt` | wer einen Lauf auslösen will | Inhalt egal. Jede Änderung startet die Action sofort |
 | `cloud.py` | | das Script |
-| `../.github/workflows/autopost.yml` | | der Zeitplan der Action (Minute 11 und 41 jeder Stunde) |
+| `../.github/workflows/autopost.yml` | | wann die Action läuft: Minute 11 und 41 jeder Stunde, dazu sofort bei jeder Änderung an `postplan.json`, `config.json` oder `anstoss.txt` |
 
 Der Buffer-Key liegt als Secret `BUFFER_KEY` unter Settings → Secrets and variables → Actions. Er steht in keiner Datei.
 
@@ -88,7 +89,8 @@ am Tag): Key ungültig, Kanal bei Buffer getrennt, Post von der Plattform abgele
 
 - **Pausieren:** in `config.json` `"aktiv": false` setzen. Buffer veröffentlicht weiter, was schon eingeplant ist.
 - **Sofort laufen lassen:** Actions → Autopost → Run workflow. Mit `probe` wird nur nachgesehen, das Ergebnis steht
-  dann in `probe.txt`.
+  dann in `probe.txt`. Oder `anstoss.txt` ändern und speichern. Steht dabei `[probe]` in der Commit-Nachricht, wird
+  ebenfalls nur nachgesehen.
 - **Reihenfolge ändern:** Einträge in `postplan.json` umstellen. Was schon bei Buffer liegt, bleibt, wie es ist.
 - **Posting-Zeiten ändern:** `slots` in `config.json`. Gilt für alles, was ab dann eingeplant wird.
 - **Abgelehnten Post nachholen:** in `config.json` eintragen, zum Beispiel `"nachholen": {"youtube": ["paradox-09"]}`.
@@ -100,3 +102,7 @@ am Tag): Key ungültig, Kanal bei Buffer getrennt, Post von der Plattform abgele
 `autopost.py` im AutoVideo-Ordner gleicht Plan und Konfiguration mit diesem Verzeichnis ab, holt `STATUS.md` und
 verschiebt veröffentlichte Clips nach `gepostet/`. Es spricht nie mit Buffer. Lief die Action über 75 Minuten nicht,
 weil der Zeitplan von GitHub aussetzt, startet es sie von dort aus. Nötig ist der PC für das Posten nicht.
+
+Der Zeitplan von GitHub ist nicht auf die Minute verlässlich: Läufe kommen verspätet, einzelne fallen aus, und ein
+neu angelegter Zeitplan braucht manchmal Stunden, bis er anspringt. Für das Posten reicht ein Lauf alle paar Stunden,
+der Vorrat bei Buffer deckt fünf Tage.
