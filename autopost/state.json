@@ -895,12 +895,6 @@
     "dueAt": "2026-11-19T11:15:00.000Z",
     "url": "https://tiktok.com/@usert4re69298394883925/video/7709839631830928672",
     "sentAt": "2026-11-19T11:16:55.198Z"
-   },
-   "youtube": {
-    "id": "6af9e183c5b364e0626af327",
-    "status": "error",
-    "dueAt": "2026-11-19T12:00:00.000Z",
-    "fehler": "Tageslimit von Buffer erreicht (2 Posts in 24 Stunden)"
    }
   },
   "gta-bigsosa-clip09": {
@@ -942,12 +936,6 @@
     "dueAt": "2026-11-20T18:30:00.000Z",
     "url": "https://www.tiktok.com/@usert4re69298394883925/video/7710323246633143585?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
     "sentAt": "2026-11-20T18:33:46.668Z"
-   },
-   "youtube": {
-    "id": "6afa0299ee359588b5489713",
-    "status": "error",
-    "dueAt": "2026-11-20T19:00:00.000Z",
-    "fehler": "Tageslimit von Buffer erreicht (2 Posts in 24 Stunden)"
    }
   },
   "paradox-10": {
@@ -989,12 +977,6 @@
     "dueAt": "2026-11-22T11:15:00.000Z",
     "url": "https://tiktok.com/@usert4re69298394883925/video/7710952919188671776",
     "sentAt": "2026-11-22T11:16:59.304Z"
-   },
-   "youtube": {
-    "id": "6afc56e3685aa7614ba459bd",
-    "status": "error",
-    "dueAt": "2026-11-22T12:00:00.000Z",
-    "fehler": "Tageslimit von Buffer erreicht (2 Posts in 24 Stunden)"
    }
   },
   "marli-21": {
@@ -1052,12 +1034,6 @@
     "dueAt": "2026-11-24T11:15:00.000Z",
     "url": "https://tiktok.com/@usert4re69298394883925/video/7711695060215156007",
     "sentAt": "2026-11-24T11:17:06.493Z"
-   },
-   "youtube": {
-    "id": "6b005edd44831c50e4d31dc5",
-    "status": "error",
-    "dueAt": "2026-11-24T12:00:00.000Z",
-    "fehler": "Tageslimit von Buffer erreicht (2 Posts in 24 Stunden)"
    }
   },
   "marli-38": {
@@ -1099,12 +1075,6 @@
     "dueAt": "2026-11-25T18:30:00.000Z",
     "url": "https://tiktok.com/@usert4re69298394883925/video/7712178594318945569",
     "sentAt": "2026-11-25T18:33:30.859Z"
-   },
-   "youtube": {
-    "id": "6b0409899c1a68014f643d58",
-    "status": "error",
-    "dueAt": "2026-11-25T19:00:00.000Z",
-    "fehler": "Tageslimit von Buffer erreicht (2 Posts in 24 Stunden)"
    }
   },
   "paradox-13": {
@@ -1146,12 +1116,6 @@
     "dueAt": "2026-11-27T11:15:00.000Z",
     "url": "https://www.tiktok.com/@usert4re69298394883925/video/7712808366736788775?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
     "sentAt": "2026-11-27T11:16:10.914Z"
-   },
-   "youtube": {
-    "id": "6b04098b4d584ce26839c677",
-    "status": "error",
-    "dueAt": "2026-11-27T12:00:00.000Z",
-    "fehler": "Tageslimit von Buffer erreicht (2 Posts in 24 Stunden)"
    }
   },
   "smoking-14": {
@@ -1193,12 +1157,6 @@
     "dueAt": "2026-11-28T18:30:00.000Z",
     "url": "https://www.tiktok.com/@usert4re69298394883925/video/7713291848529317153?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
     "sentAt": "2026-11-28T18:33:16.484Z"
-   },
-   "youtube": {
-    "id": "6b056785ba8bf3939be5c926",
-    "status": "error",
-    "dueAt": "2026-11-28T19:00:00.000Z",
-    "fehler": "Tageslimit von Buffer erreicht (2 Posts in 24 Stunden)"
    }
   },
   "paradox-16": {
@@ -1493,7 +1451,7 @@
  },
  "meta": {
   "version": 2,
-  "zeit": "2026-12-04 12:31",
+  "zeit": "2026-12-04 12:37",
   "herkunft": "Umzug vom PC-Script am 04.12.2026",
   "abfrage": "seiten+text+fehler",
   "fehlversuche": {},
@@ -1503,6 +1461,64 @@
     "tag": "2026-12-04",
     "n": 1
    }
+  },
+  "nachgeholt": {
+   "paradox-09:youtube": [
+    {
+     "id": "6af9e183c5b364e0626af327",
+     "dueAt": "2026-11-19T12:00:00.000Z",
+     "status": "error",
+     "fehler": "Tageslimit von Buffer erreicht (2 Posts in 24 Stunden)"
+    }
+   ],
+   "gta-bigsosa-clip11:youtube": [
+    {
+     "id": "6afa0299ee359588b5489713",
+     "dueAt": "2026-11-20T19:00:00.000Z",
+     "status": "error",
+     "fehler": "Tageslimit von Buffer erreicht (2 Posts in 24 Stunden)"
+    }
+   ],
+   "smoking-10:youtube": [
+    {
+     "id": "6afc56e3685aa7614ba459bd",
+     "dueAt": "2026-11-22T12:00:00.000Z",
+     "status": "error",
+     "fehler": "Tageslimit von Buffer erreicht (2 Posts in 24 Stunden)"
+    }
+   ],
+   "smoking-11:youtube": [
+    {
+     "id": "6b005edd44831c50e4d31dc5",
+     "dueAt": "2026-11-24T12:00:00.000Z",
+     "status": "error",
+     "fehler": "Tageslimit von Buffer erreicht (2 Posts in 24 Stunden)"
+    }
+   ],
+   "smoking-12:youtube": [
+    {
+     "id": "6b0409899c1a68014f643d58",
+     "dueAt": "2026-11-25T19:00:00.000Z",
+     "status": "error",
+     "fehler": "Tageslimit von Buffer erreicht (2 Posts in 24 Stunden)"
+    }
+   ],
+   "paradox-14:youtube": [
+    {
+     "id": "6b04098b4d584ce26839c677",
+     "dueAt": "2026-11-27T12:00:00.000Z",
+     "status": "error",
+     "fehler": "Tageslimit von Buffer erreicht (2 Posts in 24 Stunden)"
+    }
+   ],
+   "smoking-15:youtube": [
+    {
+     "id": "6b056785ba8bf3939be5c926",
+     "dueAt": "2026-11-28T19:00:00.000Z",
+     "status": "error",
+     "fehler": "Tageslimit von Buffer erreicht (2 Posts in 24 Stunden)"
+    }
+   ]
   }
  }
 }
