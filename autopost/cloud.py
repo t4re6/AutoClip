@@ -34,7 +34,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 
-VERSION = "2.0"
+VERSION = "2.1"
 REPO = os.environ.get("GITHUB_REPOSITORY", "t4re6/AutoClip")
 BRANCH = os.environ.get("AUTOPOST_BRANCH", "main")
 GH_API = os.environ.get("AUTOPOST_API") or os.environ.get("GITHUB_API_URL", "https://api.github.com")
@@ -295,7 +295,57 @@ def hole_posts(cfg, state, gesucht):
             return [p for p in posts if p.get("channelId") in mine], voll, "text" in q
         except BufferFehler as e:
             fehler = e
+            log(f"Buffer-Abfrage «{name}» geht nicht: {str(e)[:300]}", leise=True)
     raise Schluss(f"Buffer-Posts nicht abfragbar: {fehler}")
+
+
+def diagnose(cfg, posts):
+    """Nur in der Probe: zeigt, was Buffer wirklich liefert (Reihenfolge, Felder, Filter). Aendert nichts."""
+    try:
+        kan = {k["id"]: n for n, k in cfg["kanaele"].items()}
+        zahl = {}
+        for p in posts:
+            key = (kan.get(p.get("channelId"), "?"), p.get("status"))
+            zahl[key] = zahl.get(key, 0) + 1
+        log("Diagnose: " + ", ".join(f"{k} {s}: {n}" for (k, s), n in sorted(zahl.items(), key=str)), leise=True)
+        if posts:
+            log(f"Diagnose: Reihenfolge der Antwort: erster {posts[0].get('dueAt')} ({posts[0].get('status')}), "
+                f"letzter {posts[-1].get('dueAt')} ({posts[-1].get('status')})", leise=True)
+        def typ(t):
+            s = ""
+            while t:
+                s += {"NON_NULL": "!", "LIST": "[]"}.get(t.get("kind"), t.get("name") or "")
+                t = t.get("ofType")
+            return s
+        T = "type { kind name ofType { kind name ofType { kind name ofType { kind name } } } }"
+        q = buffer("{ __schema { queryType { fields { name args { name %s } } } } }" % T)
+        f = [x for x in q["__schema"]["queryType"]["fields"] if x["name"] == "posts"]
+        log("Diagnose: posts(" + ", ".join(f"{a['name']}: {typ(a['type'])}" for a in (f[0]["args"] if f else [])) + ")", leise=True)
+        gesehen, offen = set(), ["PostsInput", "PostsFiltersInput", "Post", "PostSortInput", "PostStatus"]
+        for a in (f[0]["args"] if f else []):
+            n = typ(a["type"]).replace("!", "").replace("[]", "")
+            if n and n not in offen:
+                offen.insert(0, n)
+        while offen and len(gesehen) < 9:
+            name = offen.pop(0)
+            if name in gesehen:
+                continue
+            gesehen.add(name)
+            d = buffer('{ __type(name:"%s") { kind inputFields { name %s } fields { name } enumValues { name } } }' % (name, T)).get("__type")
+            if not d:
+                continue
+            if d.get("inputFields"):
+                log(f"Diagnose: {name} {{ " + ", ".join(f"{x['name']}: {typ(x['type'])}" for x in d["inputFields"]) + " }", leise=True)
+                for x in d["inputFields"]:
+                    n = typ(x["type"]).replace("!", "").replace("[]", "")
+                    if n and n not in gesehen and n not in ("String", "Int", "Boolean", "ID", "Float", "DateTime") and ("Post" in n or "Sort" in n or "Filter" in n or "Status" in n):
+                        offen.append(n)
+            elif d.get("enumValues"):
+                log(f"Diagnose: {name} = " + " | ".join(x["name"] for x in d["enumValues"]), leise=True)
+            elif d.get("fields"):
+                log(f"Diagnose: {name} hat Felder " + ", ".join(x["name"] for x in d["fields"]), leise=True)
+    except Exception as e:                                                    # Diagnose darf die Probe nie kippen
+        log(f"Diagnose unvollständig: {type(e).__name__}: {str(e)[:200]}", leise=True)
 
 
 def create_post(channel_id, text, due_utc, video_url, metadata=None):
@@ -688,6 +738,8 @@ def run():
     log(f"Buffer: {len(posts)} Posts gelesen ({'alle' if voll else 'neueste'}), {len(gefunden)} von {len(offene_ids)} offenen wiedergefunden", leise=True)
     if offene_ids and len(gefunden) < len(offene_ids) / 2:
         raise Schluss("Buffer liefert die offenen Posts nicht zurück, Stand und Buffer passen nicht zusammen. Nichts eingeplant.")
+    if MODUS != "normal":
+        diagnose(cfg, posts)
     sync(L, cfg, posts, voll)          # gespeichert wird mit dem naechsten neuen Post oder am Ende des Laufs
     L.im_repo = im_repo = clips_im_repo()
     neu = fuellen(L, cfg, plan, posts, voll, hat_text, im_repo)
