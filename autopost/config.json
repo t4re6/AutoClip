@@ -37,6 +37,11 @@
  },
  "repo": "t4re6/AutoClip",
  "zeitzone": "Europe/Zurich",
- "aktiv": false,
- "alarm_unter": 4
+ "aktiv": true,
+ "alarm_unter": 4,
+ "tageslimit": {
+  "youtube": 2
+ },
+ "limit_puffer_min": 15,
+ "slot_spielraum_min": 90
 }
