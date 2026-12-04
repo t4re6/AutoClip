@@ -36,7 +36,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 
-VERSION = "2.5"
+VERSION = "2.6"
 REPO = os.environ.get("GITHUB_REPOSITORY", "t4re6/AutoClip")
 BRANCH = os.environ.get("AUTOPOST_BRANCH", "main")
 GH_API = os.environ.get("AUTOPOST_API") or os.environ.get("GITHUB_API_URL", "https://api.github.com")
@@ -787,6 +787,27 @@ def naechster(L, plan, kanal, skip, im_repo):
     return None, None
 
 
+def kommende(L, plan, kanal, n):
+    """Die naechsten n Clips, die auf diesem Kanal eingeplant werden, in der Reihenfolge des Scripts
+    (Serien am Stueck, Nachzuegler danach). Liefert (namen, anzahl_offen). Aendert nichts."""
+    echt = L.state["clips"]
+    offen = sum(1 for x in plan if kanal not in echt.get(x["kurz"], {}))
+    L.state["clips"] = {k: dict(e) for k, e in echt.items()}
+    fehlend = list(L.fehlend)
+    try:
+        namen, spaet = [], dt.datetime(2999, 1, 1, tzinfo=dt.timezone.utc)
+        for i in range(n):
+            item, _ = naechster(L, plan, kanal, set(), L.im_repo)
+            if item is None:
+                break
+            namen.append(item["kurz"])
+            L.state["clips"].setdefault(item["kurz"], {})[kanal] = {"id": None, "status": "probe", "dueAt": iso(spaet + dt.timedelta(minutes=i))}
+        return namen, offen
+    finally:
+        L.state["clips"] = echt
+        L.fehlend[:] = fehlend
+
+
 def fuellen(L, cfg, plan, posts, voll, hat_text, im_repo):
     """Freie Plaetze pro Kanal fuellen. Liefert die Zahl neuer Posts."""
     now = lokal(jetzt())
@@ -964,7 +985,11 @@ def status_md(L, cfg, plan, protokoll=()):
         out.append("| nichts | " + " | ".join("–" for _ in kan) + " |")
     out += ["", "## Wartet im Plan", ""]
     if offen:
-        out.append(f"{len(offen)} Clips. Als Nächstes: " + ", ".join(x["kurz"] for x in offen[:8]) + (" …" if len(offen) > 8 else ""))
+        out.append(f"{len(offen)} Clips. Als Nächstes:")
+        out.append("")
+        for k in kan:
+            folge, rest = kommende(L, plan, k, 8)
+            out.append(f"- {name(k)}: " + (", ".join(folge) + (" …" if rest > len(folge) else "") if folge else "nichts mehr"))
         fehl = [x["kurz"] for x in offen if L.im_repo is not None and repo_name(x) not in L.im_repo]
         if fehl:
             out += ["", f"Noch nicht im Repo ({len(fehl)}): " + ", ".join(fehl[:12]) + (" …" if len(fehl) > 12 else "")]

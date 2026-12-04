@@ -43,5 +43,17 @@
   "youtube": 2
  },
  "limit_puffer_min": 15,
- "slot_spielraum_min": 90
+ "slot_spielraum_min": 90,
+ "umplanen": true,
+ "nachholen": {
+  "youtube": [
+   "paradox-09",
+   "gta-bigsosa-clip11",
+   "smoking-10",
+   "smoking-11",
+   "smoking-12",
+   "paradox-14",
+   "smoking-15"
+  ]
+ }
 }

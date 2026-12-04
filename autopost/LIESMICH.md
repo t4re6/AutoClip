@@ -35,8 +35,12 @@ Der Buffer-Key liegt als Secret `BUFFER_KEY` unter Settings → Secrets and vari
   anderen Clip dazwischenzuschieben.
 - **Nichts doppelt.** Jeder Clip wird pro Kanal genau einmal eingeplant. Der Stand wird nach jedem neuen Post sofort
   gespeichert.
-- **Fehlgeschlagene Posts werden nicht von selbst wiederholt.** Sie stehen mit dem Grund in `STATUS.md` unter «Probleme».
-  Nachholen lassen sie sich über `nachholen` in `config.json`, siehe unten.
+- **Fällt ein Serienteil aus,** löscht das Script die späteren, noch nicht veröffentlichten Posts des Kanals und plant
+  ab dem ausgefallenen Teil neu ein. So bleibt die Reihenfolge. Das geschieht einmal pro Clip und Kanal. Scheitert
+  derselbe Teil nochmals, läuft die Serie ohne ihn weiter und der Teil steht in `STATUS.md` unter «Probleme».
+- **Ein Einzelclip, der am Tageslimit von Buffer scheitert,** wird einmal hinten nachgeholt. Alle anderen abgelehnten
+  Posts stehen mit dem Grund in `STATUS.md` unter «Probleme» und lassen sich über `nachholen` in `config.json`
+  nochmals einplanen, siehe unten.
 
 ## YouTube: höchstens 2 Posts in 24 Stunden
 
@@ -52,6 +56,10 @@ jeden Tag eine Viertelstunde hinter den Slot (13:15, 13:30 … bis 14:30, abends
 ausgelassen und es geht wieder bei 13:00 und 20:00 los. Das ergibt 13 statt 14 YouTube-Posts pro Woche. TikTok ist
 nicht betroffen und bleibt bei 12:15 und 19:30.
 
+Stehen bei Buffer geplante YouTube-Posts, die diesen Abstand nicht haben (von Hand verschoben oder noch im alten
+Takt eingeplant), löscht das Script sie und plant sie in gleicher Reihenfolge mit Abstand neu ein. Posts, die in
+den nächsten 45 Minuten rausgehen, fasst es dabei nicht an. Am 04.12.2026 ist das einmal für 9 Posts geschehen.
+
 Einstellen lässt sich das in `config.json`:
 
 | Schlüssel | Wert | Bedeutung |
@@ -59,6 +67,7 @@ Einstellen lässt sich das in `config.json`:
 | `tageslimit` | `{"youtube": 2}` | Posts in 24 Stunden pro Kanal. Mit einem bezahlten Buffer-Plan (100 pro Tag) den Eintrag leeren: `{}` |
 | `limit_puffer_min` | `15` | Sicherheitsabstand in Minuten |
 | `slot_spielraum_min` | `90` | so weit darf ein Post hinter seinen Slot rücken, bevor der Slot ausgelassen wird |
+| `umplanen` | `true` | darf das Script eigene, noch nicht veröffentlichte Posts löschen und neu einplanen (Abstand, Serien)? Mit `false` fasst es nichts an, was schon bei Buffer liegt |
 
 ## Wenn etwas nicht stimmt
 
@@ -72,7 +81,8 @@ am Tag): Key ungültig, Kanal bei Buffer getrennt, Post von der Plattform abgele
 | im Repo fehlen Clips | Clips nach `clips/` hochladen (macht Claude oder `clips_hochladen.bat` auf dem PC) |
 | Plan ist leer | neue Clips schneiden lassen |
 | Clip lässt sich nicht einplanen | Datei prüfen (Format, Grösse) und neu hochladen, oder den Eintrag aus dem Plan nehmen |
-| Post abgelehnt: Tageslimit von Buffer | steht oben. Der Clip fehlt auf dem Kanal, bis er über `nachholen` nochmals eingeplant wird |
+| Post abgelehnt | Grund steht in `STATUS.md`. Serienteile und Limit-Ausfälle holt das Script einmal selbst nach, alles andere über `nachholen` |
+| Umplanen ist stehen geblieben / heute schon zweimal umgeplant | in Buffer nachsehen, ob dort Posts von Hand verändert wurden |
 
 ## Von Hand
 
