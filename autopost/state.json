@@ -1476,11 +1476,6 @@
     "id": "6b127316bfab66921bd4db95",
     "status": "scheduled",
     "dueAt": "2026-12-08T18:30:00.000Z"
-   },
-   "youtube": {
-    "id": "6b12731cd6295805229bd27b",
-    "status": "scheduled",
-    "dueAt": "2026-12-08T19:00:00.000Z"
    }
   },
   "fnstory-04": {
@@ -1506,7 +1501,6 @@
   },
   "umbau_offen": {
    "youtube": [
-    "6b12731cd6295805229bd27b",
     "6b127317d3e9383dde5c5be3",
     "6b10ae9d6842936700b2202c",
     "6b1009aac8fd4a300f38f199",
