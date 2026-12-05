@@ -1496,6 +1496,11 @@
     "id": "6b1472b51835e1e9e9e26ec5",
     "status": "scheduled",
     "dueAt": "2026-12-10T18:30:00.000Z"
+   },
+   "youtube": {
+    "id": "6b1472b76f7991d6c5dd3c2f",
+    "status": "scheduled",
+    "dueAt": "2026-12-11T12:15:00.000Z"
    }
   }
  },
