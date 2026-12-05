@@ -1,12 +1,12 @@
 # AutoVideo: Stand
 
-Stand: Fr 04.12.2026 21:01 · bei Buffer eingeplant: TikTok 10, YouTube 10 · im Plan warten 59 Clips · reicht bis etwa Sa 09.01.2027
+Stand: Sa 05.12.2026 12:48 · bei Buffer eingeplant: TikTok 10, YouTube 10 · im Plan warten 59 Clips · reicht bis etwa Sa 09.01.2027
 
 ## Fix bei Buffer eingeplant
 
 | Clip | TikTok | YouTube |
 |---|---|---|
-| paradox-28 — Das Boltzmann-Gehirn | Sa 05.12. 12:15 | Sa 05.12. 13:15 |
+| paradox-28 — Das Boltzmann-Gehirn | – | Sa 05.12. 13:15 |
 | paradox-29 — Das Paradoxon der Anreicherung | Sa 05.12. 19:30 | Sa 05.12. 20:35 |
 | paradox-30 — Das Service-Recovery-Paradoxon | So 06.12. 12:15 | So 06.12. 13:30 |
 | paradox-31 — Das Stabilitäts-Instabilitäts-Paradoxon | So 06.12. 19:30 | So 06.12. 20:50 |
@@ -16,16 +16,18 @@ Stand: Fr 04.12.2026 21:01 · bei Buffer eingeplant: TikTok 10, YouTube 10 · im
 | fnstory-03 — Fortnite-Story Teil 3/10: Der Besucher und der Würfel | Di 08.12. 19:30 | Di 08.12. 21:20 |
 | fnstory-04 — Fortnite-Story Teil 4/10: Das Monster und der Mech | Mi 09.12. 12:15 | Mi 09.12. 14:15 |
 | fnstory-05 — Fortnite-Story Teil 5/10: Midas und das Gerät | Mi 09.12. 19:30 | Do 10.12. 13:00 |
+| fnstory-06 — Fortnite-Story Teil 6/10: Galactus und die Nullpunkt-Krise | Do 10.12. 12:15 | – |
 
 ## Wartet im Plan
 
 59 Clips. Als Nächstes:
 
-- TikTok: fnstory-06, fnstory-07, fnstory-08, fnstory-09, fnstory-10, terafab-1, terafab-2, terafab-3 …
+- TikTok: fnstory-07, fnstory-08, fnstory-09, fnstory-10, terafab-1, terafab-2, terafab-3, folk-01 …
 - YouTube: fnstory-06, fnstory-07, fnstory-08, fnstory-09, fnstory-10, paradox-09, gta-bigsosa-clip11, smoking-10 …
 
 ## Zuletzt veröffentlicht
 
+- Sa 05.12. 12:15 · paradox-28 — Das Boltzmann-Gehirn · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7715776958679846177) · YouTube: scheduled
 - Fr 04.12. 20:20 · paradox-27 — Das Hirsekorn-Paradoxon · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7715518606666157345) · [YouTube](https://www.youtube.com/shorts/ZuV22T4h29E)
 - Fr 04.12. 13:00 · paradox-26 — Das Lügner-Paradoxon · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7715405943617506599) · [YouTube](https://www.youtube.com/shorts/nzGVH920mrM)
 - Do 03.12. 20:00 · paradox-25 — Das Karten-Paradoxon · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7715147381435600161) · [YouTube](https://www.youtube.com/shorts/2x1YosAFc0s)
@@ -37,9 +39,8 @@ Stand: Fr 04.12.2026 21:01 · bei Buffer eingeplant: TikTok 10, YouTube 10 · im
 - Mo 30.11. 20:00 · paradox-19 — Das Hedonismus-Paradoxon · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7714034078231596321) · [YouTube](https://www.youtube.com/shorts/-THagWDmA8E)
 - Mo 30.11. 13:00 · paradox-18 — Das Pinocchio-Paradoxon · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7713921604752805153) · [YouTube](https://www.youtube.com/shorts/JyPuu7Zd86Y)
 - So 29.11. 20:00 · paradox-17 — Warum ist Wasser billiger als Diamanten? · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7713662916557540641) · [YouTube](https://www.youtube.com/shorts/FoZa81ZqRsw)
-- So 29.11. 13:00 · paradox-16 — Die unerwartete Hinrichtung · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7713550512448081185) · [YouTube](https://www.youtube.com/shorts/T6o4YkIntUA)
 
-Insgesamt veröffentlicht: TikTok 94, YouTube 87
+Insgesamt veröffentlicht: TikTok 95, YouTube 87
 
 ## Protokoll
 
@@ -69,8 +70,10 @@ Insgesamt veröffentlicht: TikTok 94, YouTube 87
 04.12. 21:01  youtube: veröffentlicht — paradox-27  https://www.youtube.com/shorts/ZuV22T4h29E
 04.12. 21:01  tiktok: eingeplant Mi 09.12. 19:30 — fnstory-05
 04.12. 21:01  youtube: eingeplant Do 10.12. 13:00 — fnstory-05
+05.12. 12:48  tiktok: veröffentlicht — paradox-28  https://tiktok.com/@usert4re69298394883925/video/7715776958679846177
+05.12. 12:48  tiktok: eingeplant Do 10.12. 12:15 — fnstory-06
 ```
 
 ---
 Das Auffüllen läuft alle 30 Minuten als GitHub-Action (`autopost/cloud.py`, Version 2.6), auch wenn der PC aus ist.
-Zuletzt bestätigter Lauf: Sa 05.12. 03:52 <!-- puls 2026-12-05T02:52:51.000Z -->
+Zuletzt bestätigter Lauf: Sa 05.12. 12:48 <!-- puls 2026-12-05T11:48:23.000Z -->
