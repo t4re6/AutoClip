@@ -1354,8 +1354,10 @@
   "paradox-28": {
    "tiktok": {
     "id": "6b0d5c5da16467d3bf9862fe",
-    "status": "scheduled",
-    "dueAt": "2026-12-05T11:15:00.000Z"
+    "status": "sent",
+    "dueAt": "2026-12-05T11:15:00.000Z",
+    "sentAt": "2026-12-05T11:16:49.137Z",
+    "url": "https://tiktok.com/@usert4re69298394883925/video/7715776958679846177"
    },
    "youtube": {
     "id": "6b12a4827c1731ef549d01e2",
@@ -1470,11 +1472,18 @@
     "status": "scheduled",
     "dueAt": "2026-12-10T12:00:00.000Z"
    }
+  },
+  "fnstory-06": {
+   "tiktok": {
+    "id": "6b13fa0424addd1d949a79c5",
+    "status": "scheduled",
+    "dueAt": "2026-12-10T11:15:00.000Z"
+   }
   }
  },
  "meta": {
   "version": 2,
-  "zeit": "2026-12-04 21:01",
+  "zeit": "2026-12-05 12:48",
   "herkunft": "Umzug vom PC-Script am 04.12.2026",
   "abfrage": "seiten+text+fehler",
   "fehlversuche": {},
