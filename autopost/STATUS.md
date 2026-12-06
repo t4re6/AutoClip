@@ -1,12 +1,11 @@
 # AutoVideo: Stand
 
-Stand: So 06.12.2026 19:51 · bei Buffer eingeplant: TikTok 10, YouTube 10 · im Plan warten 56 Clips · reicht bis etwa Fr 08.01.2027
+Stand: So 06.12.2026 21:31 · bei Buffer eingeplant: TikTok 10, YouTube 10 · im Plan warten 55 Clips · reicht bis etwa Sa 09.01.2027
 
 ## Fix bei Buffer eingeplant
 
 | Clip | TikTok | YouTube |
 |---|---|---|
-| paradox-31 — Das Stabilitäts-Instabilitäts-Paradoxon | – | So 06.12. 20:50 |
 | crim-01 — Einbrecher vs. 82-jährige Gewichtheberin | Mo 07.12. 12:15 | Mo 07.12. 13:45 |
 | fnstory-01 — Fortnite-Story Teil 1/10: Der Nullpunkt | Mo 07.12. 19:30 | Mo 07.12. 21:05 |
 | fnstory-02 — Fortnite-Story Teil 2/10: Geno, die Schleife und die Sieben | Di 08.12. 12:15 | Di 08.12. 14:00 |
@@ -16,18 +15,18 @@ Stand: So 06.12.2026 19:51 · bei Buffer eingeplant: TikTok 10, YouTube 10 · im
 | fnstory-06 — Fortnite-Story Teil 6/10: Galactus und die Nullpunkt-Krise | Do 10.12. 12:15 | Do 10.12. 20:00 |
 | fnstory-07 — Fortnite-Story Teil 7/10: Aliens und die Würfelkönigin | Do 10.12. 19:30 | Fr 11.12. 13:15 |
 | fnstory-08 — Fortnite-Story Teil 8/10: Die Insel kippt, der Nullkrieg beginnt | Fr 11.12. 12:15 | Fr 11.12. 20:15 |
-| fnstory-09 — Fortnite-Story Teil 9/10: Genos Ende und das Chrom | Fr 11.12. 19:30 | – |
+| fnstory-09 — Fortnite-Story Teil 9/10: Genos Ende und das Chrom | Fr 11.12. 19:30 | Sa 12.12. 13:30 |
 
 ## Wartet im Plan
 
-56 Clips. Als Nächstes:
+55 Clips. Als Nächstes:
 
 - TikTok: fnstory-10, terafab-1, terafab-2, terafab-3, folk-01, crim-04, verschw-02, teslasolar-1 …
-- YouTube: fnstory-09, fnstory-10, paradox-09, gta-bigsosa-clip11, smoking-10, smoking-11, smoking-12, paradox-14 …
+- YouTube: fnstory-10, paradox-09, gta-bigsosa-clip11, smoking-10, smoking-11, smoking-12, paradox-14, smoking-15 …
 
 ## Zuletzt veröffentlicht
 
-- So 06.12. 19:30 · paradox-31 — Das Stabilitäts-Instabilitäts-Paradoxon · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7716260478028090663) · YouTube: scheduled
+- So 06.12. 20:50 · paradox-31 — Das Stabilitäts-Instabilitäts-Paradoxon · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7716260478028090663) · [YouTube](https://www.youtube.com/shorts/mYgzZcyc1ow)
 - So 06.12. 13:30 · paradox-30 — Das Service-Recovery-Paradoxon · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7716148092994587943) · [YouTube](https://www.youtube.com/shorts/elaF4lZSSsk)
 - Sa 05.12. 20:35 · paradox-29 — Das Paradoxon der Anreicherung · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7715889430287912225) · [YouTube](https://www.youtube.com/shorts/G-oEILks8HM)
 - Sa 05.12. 13:15 · paradox-28 — Das Boltzmann-Gehirn · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7715776958679846177) · [YouTube](https://www.youtube.com/shorts/T_wdWSYRucQ)
@@ -40,12 +39,11 @@ Stand: So 06.12.2026 19:51 · bei Buffer eingeplant: TikTok 10, YouTube 10 · im
 - Di 01.12. 20:00 · paradox-21 — Schwert gegen Schild · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7714405162743352609) · [YouTube](https://www.youtube.com/shorts/08TBm5xLOr8)
 - Di 01.12. 13:00 · paradox-20 — Das Krokodil-Paradoxon · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7714292680217333025) · [YouTube](https://www.youtube.com/shorts/vp8QGoEG_6s)
 
-Insgesamt veröffentlicht: TikTok 98, YouTube 90
+Insgesamt veröffentlicht: TikTok 98, YouTube 91
 
 ## Protokoll
 
 ```
-04.12. 12:18  tiktok: veröffentlicht — paradox-26  https://tiktok.com/@usert4re69298394883925/video/7715405943617506599
 04.12. 12:18  tiktok: eingeplant Mi 09.12. 12:15 — fnstory-04
 04.12. 12:30  youtube: plane 9 Posts ab Fr 04.12. 20:00 neu ein, weil der Abstand fürs Tageslimit von Buffer fehlt
 04.12. 12:31  youtube: eingeplant Fr 04.12. 20:20 — paradox-27
@@ -84,8 +82,10 @@ Insgesamt veröffentlicht: TikTok 98, YouTube 90
 06.12. 19:51  tiktok: eingeplant Fr 11.12. 12:15 — fnstory-08
 06.12. 19:51  tiktok: eingeplant Fr 11.12. 19:30 — fnstory-09
 06.12. 19:51  youtube: eingeplant Fr 11.12. 20:15 — fnstory-08
+06.12. 21:31  youtube: veröffentlicht — paradox-31  https://www.youtube.com/shorts/mYgzZcyc1ow
+06.12. 21:31  youtube: eingeplant Sa 12.12. 13:30 — fnstory-09
 ```
 
 ---
 Das Auffüllen läuft alle 30 Minuten als GitHub-Action (`autopost/cloud.py`, Version 2.6), auch wenn der PC aus ist.
-Zuletzt bestätigter Lauf: So 06.12. 19:51 <!-- puls 2026-12-06T18:51:41.000Z -->
+Zuletzt bestätigter Lauf: So 06.12. 21:31 <!-- puls 2026-12-06T20:31:10.000Z -->
