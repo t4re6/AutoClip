@@ -1409,8 +1409,10 @@
    },
    "youtube": {
     "id": "6b12a488c7c1bb0fce55f9d0",
-    "status": "scheduled",
-    "dueAt": "2026-12-06T19:50:00.000Z"
+    "status": "sent",
+    "dueAt": "2026-12-06T19:50:00.000Z",
+    "sentAt": "2026-12-06T19:50:06.986Z",
+    "url": "https://www.youtube.com/shorts/mYgzZcyc1ow"
    }
   },
   "crim-01": {
@@ -1526,12 +1528,17 @@
     "id": "6b15aeb8d2f760b733964495",
     "status": "scheduled",
     "dueAt": "2026-12-11T18:30:00.000Z"
+   },
+   "youtube": {
+    "id": "6b15c60b47f4879395199712",
+    "status": "scheduled",
+    "dueAt": "2026-12-12T12:30:00.000Z"
    }
   }
  },
  "meta": {
   "version": 2,
-  "zeit": "2026-12-06 19:51",
+  "zeit": "2026-12-06 21:31",
   "herkunft": "Umzug vom PC-Script am 04.12.2026",
   "abfrage": "seiten+text+fehler",
   "fehlversuche": {},
