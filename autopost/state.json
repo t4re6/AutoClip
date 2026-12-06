@@ -1514,6 +1514,11 @@
     "id": "6b15aeb5b623788d98cc2b1c",
     "status": "scheduled",
     "dueAt": "2026-12-11T11:15:00.000Z"
+   },
+   "youtube": {
+    "id": "6b15aeba53f3e69d92df8a7e",
+    "status": "scheduled",
+    "dueAt": "2026-12-11T19:15:00.000Z"
    }
   },
   "fnstory-09": {
