@@ -1425,8 +1425,10 @@
    },
    "youtube": {
     "id": "6b12a48ba62369c6f2d7c155",
-    "status": "scheduled",
-    "dueAt": "2026-12-07T12:45:00.000Z"
+    "status": "sent",
+    "dueAt": "2026-12-07T12:45:00.000Z",
+    "sentAt": "2026-12-07T12:45:09.672Z",
+    "url": "https://www.youtube.com/shorts/rmdZR6K7ohI"
    }
   },
   "fnstory-01": {
@@ -1542,12 +1544,17 @@
     "id": "6b16a4b0754e8a696a3dfeee",
     "status": "scheduled",
     "dueAt": "2026-12-12T11:15:00.000Z"
+   },
+   "youtube": {
+    "id": "6b16bcb0838a4f4c916d261c",
+    "status": "scheduled",
+    "dueAt": "2026-12-12T19:30:00.000Z"
    }
   }
  },
  "meta": {
   "version": 2,
-  "zeit": "2026-12-07 13:21",
+  "zeit": "2026-12-07 15:03",
   "herkunft": "Umzug vom PC-Script am 04.12.2026",
   "abfrage": "seiten+text+fehler",
   "fehlversuche": {},
