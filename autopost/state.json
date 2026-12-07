@@ -1434,13 +1434,17 @@
   "fnstory-01": {
    "tiktok": {
     "id": "6b10ae9c5a3ee983ae28e106",
-    "status": "scheduled",
-    "dueAt": "2026-12-07T18:30:00.000Z"
+    "status": "sent",
+    "dueAt": "2026-12-07T18:30:00.000Z",
+    "sentAt": "2026-12-07T18:33:55.407Z",
+    "url": "https://tiktok.com/@usert4re69298394883925/video/7716631686775147809"
    },
    "youtube": {
     "id": "6b12a48da62369c6f2d7c85e",
-    "status": "scheduled",
-    "dueAt": "2026-12-07T20:05:00.000Z"
+    "status": "sent",
+    "dueAt": "2026-12-07T20:05:00.000Z",
+    "sentAt": "2026-12-07T20:06:02.180Z",
+    "url": "https://www.youtube.com/shorts/N53gEgKab5g"
    }
   },
   "fnstory-02": {
@@ -1550,11 +1554,18 @@
     "status": "scheduled",
     "dueAt": "2026-12-12T19:30:00.000Z"
    }
+  },
+  "terafab-1": {
+   "tiktok": {
+    "id": "6b171773e12f9c7713102d48",
+    "status": "scheduled",
+    "dueAt": "2026-12-12T18:30:00.000Z"
+   }
   }
  },
  "meta": {
   "version": 2,
-  "zeit": "2026-12-07 15:03",
+  "zeit": "2026-12-07 21:30",
   "herkunft": "Umzug vom PC-Script am 04.12.2026",
   "abfrage": "seiten+text+fehler",
   "fehlversuche": {},
