@@ -1,12 +1,11 @@
 # AutoVideo: Stand
 
-Stand: Mo 07.12.2026 13:21 · bei Buffer eingeplant: TikTok 10, YouTube 10 · im Plan warten 55 Clips · reicht bis etwa Sa 09.01.2027
+Stand: Mo 07.12.2026 15:03 · bei Buffer eingeplant: TikTok 10, YouTube 10 · im Plan warten 54 Clips · reicht bis etwa Fr 08.01.2027
 
 ## Fix bei Buffer eingeplant
 
 | Clip | TikTok | YouTube |
 |---|---|---|
-| crim-01 — Einbrecher vs. 82-jährige Gewichtheberin | – | Mo 07.12. 13:45 |
 | fnstory-01 — Fortnite-Story Teil 1/10: Der Nullpunkt | Mo 07.12. 19:30 | Mo 07.12. 21:05 |
 | fnstory-02 — Fortnite-Story Teil 2/10: Geno, die Schleife und die Sieben | Di 08.12. 12:15 | Di 08.12. 14:00 |
 | fnstory-03 — Fortnite-Story Teil 3/10: Der Besucher und der Würfel | Di 08.12. 19:30 | Di 08.12. 21:20 |
@@ -16,18 +15,18 @@ Stand: Mo 07.12.2026 13:21 · bei Buffer eingeplant: TikTok 10, YouTube 10 · im
 | fnstory-07 — Fortnite-Story Teil 7/10: Aliens und die Würfelkönigin | Do 10.12. 19:30 | Fr 11.12. 13:15 |
 | fnstory-08 — Fortnite-Story Teil 8/10: Die Insel kippt, der Nullkrieg beginnt | Fr 11.12. 12:15 | Fr 11.12. 20:15 |
 | fnstory-09 — Fortnite-Story Teil 9/10: Genos Ende und das Chrom | Fr 11.12. 19:30 | Sa 12.12. 13:30 |
-| fnstory-10 — Fortnite-Story Teil 10/10: Die Zeitmaschine | Sa 12.12. 12:15 | – |
+| fnstory-10 — Fortnite-Story Teil 10/10: Die Zeitmaschine | Sa 12.12. 12:15 | Sa 12.12. 20:30 |
 
 ## Wartet im Plan
 
-55 Clips. Als Nächstes:
+54 Clips. Als Nächstes:
 
 - TikTok: terafab-1, terafab-2, terafab-3, folk-01, crim-04, verschw-02, teslasolar-1, teslasolar-2 …
-- YouTube: fnstory-10, paradox-09, gta-bigsosa-clip11, smoking-10, smoking-11, smoking-12, paradox-14, smoking-15 …
+- YouTube: paradox-09, gta-bigsosa-clip11, smoking-10, smoking-11, smoking-12, paradox-14, smoking-15, terafab-1 …
 
 ## Zuletzt veröffentlicht
 
-- Mo 07.12. 12:15 · crim-01 — Einbrecher vs. 82-jährige Gewichtheberin · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7716519149752569121) · YouTube: scheduled
+- Mo 07.12. 13:45 · crim-01 — Einbrecher vs. 82-jährige Gewichtheberin · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7716519149752569121) · [YouTube](https://www.youtube.com/shorts/rmdZR6K7ohI)
 - So 06.12. 20:50 · paradox-31 — Das Stabilitäts-Instabilitäts-Paradoxon · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7716260478028090663) · [YouTube](https://www.youtube.com/shorts/mYgzZcyc1ow)
 - So 06.12. 13:30 · paradox-30 — Das Service-Recovery-Paradoxon · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7716148092994587943) · [YouTube](https://www.youtube.com/shorts/elaF4lZSSsk)
 - Sa 05.12. 20:35 · paradox-29 — Das Paradoxon der Anreicherung · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7715889430287912225) · [YouTube](https://www.youtube.com/shorts/G-oEILks8HM)
@@ -40,13 +39,11 @@ Stand: Mo 07.12.2026 13:21 · bei Buffer eingeplant: TikTok 10, YouTube 10 · im
 - Mi 02.12. 13:00 · paradox-22 — Das Dichotomie-Paradoxon · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7714663754864053543) · [YouTube](https://www.youtube.com/watch?v=i_PArkV2ECA)
 - Di 01.12. 20:00 · paradox-21 — Schwert gegen Schild · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7714405162743352609) · [YouTube](https://www.youtube.com/shorts/08TBm5xLOr8)
 
-Insgesamt veröffentlicht: TikTok 99, YouTube 91
+Insgesamt veröffentlicht: TikTok 99, YouTube 92
 
 ## Protokoll
 
 ```
-04.12. 12:31  youtube: eingeplant Fr 04.12. 20:20 — paradox-27
-04.12. 12:31  youtube: eingeplant Sa 05.12. 13:15 — paradox-28
 04.12. 12:31  youtube: eingeplant Sa 05.12. 20:35 — paradox-29
 04.12. 12:31  youtube: eingeplant So 06.12. 13:30 — paradox-30
 04.12. 12:31  youtube: eingeplant So 06.12. 20:50 — paradox-31
@@ -85,8 +82,10 @@ Insgesamt veröffentlicht: TikTok 99, YouTube 91
 06.12. 21:31  youtube: eingeplant Sa 12.12. 13:30 — fnstory-09
 07.12. 13:21  tiktok: veröffentlicht — crim-01  https://tiktok.com/@usert4re69298394883925/video/7716519149752569121
 07.12. 13:21  tiktok: eingeplant Sa 12.12. 12:15 — fnstory-10
+07.12. 15:03  youtube: veröffentlicht — crim-01  https://www.youtube.com/shorts/rmdZR6K7ohI
+07.12. 15:03  youtube: eingeplant Sa 12.12. 20:30 — fnstory-10
 ```
 
 ---
 Das Auffüllen läuft alle 30 Minuten als GitHub-Action (`autopost/cloud.py`, Version 2.6), auch wenn der PC aus ist.
-Zuletzt bestätigter Lauf: Mo 07.12. 13:21 <!-- puls 2026-12-07T12:21:08.000Z -->
+Zuletzt bestätigter Lauf: Mo 07.12. 15:03 <!-- puls 2026-12-07T14:03:32.000Z -->
