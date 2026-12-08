@@ -941,6 +941,11 @@
     "dueAt": "2026-11-20T18:30:00.000Z",
     "url": "https://www.tiktok.com/@usert4re69298394883925/video/7710323246633143585?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
     "sentAt": "2026-11-20T18:33:46.668Z"
+   },
+   "youtube": {
+    "id": "6b180da3223855726f6011b3",
+    "status": "scheduled",
+    "dueAt": "2026-12-13T19:45:00.000Z"
    }
   },
   "paradox-10": {
