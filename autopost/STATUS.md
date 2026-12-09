@@ -1,12 +1,11 @@
 # AutoVideo: Stand
 
-Stand: Mi 09.12.2026 13:21 · bei Buffer eingeplant: TikTok 10, YouTube 10 · im Plan warten 51 Clips · reicht bis etwa Sa 09.01.2027
+Stand: Mi 09.12.2026 15:01 · bei Buffer eingeplant: TikTok 10, YouTube 10 · im Plan warten 50 Clips · reicht bis etwa Fr 08.01.2027
 
 ## Fix bei Buffer eingeplant
 
 | Clip | TikTok | YouTube |
 |---|---|---|
-| fnstory-04 — Fortnite-Story Teil 4/10: Das Monster und der Mech | – | Mi 09.12. 14:15 |
 | fnstory-05 — Fortnite-Story Teil 5/10: Midas und das Gerät | Mi 09.12. 19:30 | Do 10.12. 13:00 |
 | fnstory-06 — Fortnite-Story Teil 6/10: Galactus und die Nullpunkt-Krise | Do 10.12. 12:15 | Do 10.12. 20:00 |
 | fnstory-07 — Fortnite-Story Teil 7/10: Aliens und die Würfelkönigin | Do 10.12. 19:30 | Fr 11.12. 13:15 |
@@ -20,17 +19,18 @@ Stand: Mi 09.12.2026 13:21 · bei Buffer eingeplant: TikTok 10, YouTube 10 · im
 | gta-bigsosa-clip11 — Auto auf dem Dach, Server-Crash | – | So 13.12. 20:45 |
 | folk-01 — Der See, der 2000 Menschen tötete | Mo 14.12. 12:15 | – |
 | smoking-10 — Rauch als Medizin | – | Mo 14.12. 14:00 |
+| smoking-11 — Warum Rauch Gruppen zusammenschweisste | – | Mo 14.12. 21:00 |
 
 ## Wartet im Plan
 
-51 Clips. Als Nächstes:
+50 Clips. Als Nächstes:
 
 - TikTok: crim-04, verschw-02, teslasolar-1, teslasolar-2, pick-09, crim-02, verschw-05, starlink-1 …
-- YouTube: smoking-11, smoking-12, paradox-14, smoking-15, terafab-1, terafab-2, terafab-3, folk-01 …
+- YouTube: smoking-12, paradox-14, smoking-15, terafab-1, terafab-2, terafab-3, folk-01, crim-04 …
 
 ## Zuletzt veröffentlicht
 
-- Mi 09.12. 12:15 · fnstory-04 — Fortnite-Story Teil 4/10: Das Monster und der Mech · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7717261342427630887) · YouTube: scheduled
+- Mi 09.12. 14:15 · fnstory-04 — Fortnite-Story Teil 4/10: Das Monster und der Mech · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7717261342427630887) · [YouTube](https://www.youtube.com/shorts/KQnWsEJLIxs)
 - Di 08.12. 21:20 · fnstory-03 — Fortnite-Story Teil 3/10: Der Besucher und der Würfel · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7717002770091478305) · [YouTube](https://www.youtube.com/shorts/1sYWP5BzHA4)
 - Di 08.12. 14:00 · fnstory-02 — Fortnite-Story Teil 2/10: Geno, die Schleife und die Sieben · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7716890229893909793) · [YouTube](https://www.youtube.com/shorts/3o6CUCcB9FY)
 - Mo 07.12. 21:05 · fnstory-01 — Fortnite-Story Teil 1/10: Der Nullpunkt · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7716631686775147809) · [YouTube](https://www.youtube.com/shorts/N53gEgKab5g)
@@ -43,13 +43,11 @@ Stand: Mi 09.12.2026 13:21 · bei Buffer eingeplant: TikTok 10, YouTube 10 · im
 - Fr 04.12. 13:00 · paradox-26 — Das Lügner-Paradoxon · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7715405943617506599) · [YouTube](https://www.youtube.com/shorts/nzGVH920mrM)
 - Do 03.12. 20:00 · paradox-25 — Das Karten-Paradoxon · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7715147381435600161) · [YouTube](https://www.youtube.com/shorts/2x1YosAFc0s)
 
-Insgesamt veröffentlicht: TikTok 103, YouTube 95
+Insgesamt veröffentlicht: TikTok 103, YouTube 96
 
 ## Protokoll
 
 ```
-04.12. 13:06  youtube: veröffentlicht — paradox-26  https://www.youtube.com/shorts/nzGVH920mrM
-04.12. 13:06  youtube: eingeplant Mi 09.12. 14:15 — fnstory-04
 04.12. 21:01  tiktok: veröffentlicht — paradox-27  https://tiktok.com/@usert4re69298394883925/video/7715518606666157345
 04.12. 21:01  youtube: veröffentlicht — paradox-27  https://www.youtube.com/shorts/ZuV22T4h29E
 04.12. 21:01  tiktok: eingeplant Mi 09.12. 19:30 — fnstory-05
@@ -88,8 +86,10 @@ Insgesamt veröffentlicht: TikTok 103, YouTube 95
 08.12. 21:45  youtube: eingeplant Mo 14.12. 14:00 — smoking-10
 09.12. 13:21  tiktok: veröffentlicht — fnstory-04  https://tiktok.com/@usert4re69298394883925/video/7717261342427630887
 09.12. 13:21  tiktok: eingeplant Mo 14.12. 12:15 — folk-01
+09.12. 15:00  youtube: veröffentlicht — fnstory-04  https://www.youtube.com/shorts/KQnWsEJLIxs
+09.12. 15:01  youtube: eingeplant Mo 14.12. 21:00 — smoking-11
 ```
 
 ---
 Das Auffüllen läuft alle 30 Minuten als GitHub-Action (`autopost/cloud.py`, Version 2.6), auch wenn der PC aus ist.
-Zuletzt bestätigter Lauf: Mi 09.12. 13:21 <!-- puls 2026-12-09T12:21:17.000Z -->
+Zuletzt bestätigter Lauf: Mi 09.12. 15:01 <!-- puls 2026-12-09T14:01:08.000Z -->
