@@ -91,4 +91,4 @@ Insgesamt veröffentlicht: TikTok 102, YouTube 95
 
 ---
 Das Auffüllen läuft alle 30 Minuten als GitHub-Action (`autopost/cloud.py`, Version 2.6), auch wenn der PC aus ist.
-Zuletzt bestätigter Lauf: Di 08.12. 21:45 <!-- puls 2026-12-08T20:45:40.000Z -->
+Zuletzt bestätigter Lauf: Mi 09.12. 08:07 <!-- puls 2026-12-09T07:07:59.000Z -->
