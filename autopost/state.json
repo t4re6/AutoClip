@@ -1049,6 +1049,11 @@
     "dueAt": "2026-11-24T11:15:00.000Z",
     "url": "https://tiktok.com/@usert4re69298394883925/video/7711695060215156007",
     "sentAt": "2026-11-24T11:17:06.493Z"
+   },
+   "youtube": {
+    "id": "6b195f1e4d68563c8a05f73c",
+    "status": "scheduled",
+    "dueAt": "2026-12-14T20:00:00.000Z"
    }
   },
   "marli-38": {
@@ -1504,8 +1509,10 @@
    },
    "youtube": {
     "id": "6b12aca91aff23c60e6eb26e",
-    "status": "scheduled",
-    "dueAt": "2026-12-09T13:15:00.000Z"
+    "status": "sent",
+    "dueAt": "2026-12-09T13:15:00.000Z",
+    "sentAt": "2026-12-09T13:15:08.627Z",
+    "url": "https://www.youtube.com/shorts/KQnWsEJLIxs"
    }
   },
   "fnstory-05": {
@@ -1611,7 +1618,7 @@
  },
  "meta": {
   "version": 2,
-  "zeit": "2026-12-09 13:21",
+  "zeit": "2026-12-09 15:01",
   "herkunft": "Umzug vom PC-Script am 04.12.2026",
   "abfrage": "seiten+text+fehler",
   "fehlversuche": {},
