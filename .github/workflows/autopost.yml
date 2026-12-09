@@ -1,13 +1,14 @@
 name: Autopost
 
-# Füllt bei Buffer den Vorrat an geplanten Posts auf (TikTok und YouTube).
-# Läuft alle 30 Minuten in der Cloud, unabhängig vom PC. Erklärung: autopost/LIESMICH.md
+# Füllt bei Buffer den Vorrat an geplanten Posts auf (TikTok und YouTube). Erklärung: autopost/LIESMICH.md
+#
+# Der Zeitplan von GitHub lässt Läufe oft stundenlang aus. Darum startet sich die Action selbst neu:
+# Ein Lauf füllt rund 5,5 Stunden lang alle 30 Minuten auf (Minute 11 und 41) und startet am Ende den
+# nächsten Lauf. Der Zeitplan alle zwei Stunden ist nur noch die Reserve, falls die Kette einmal reisst.
 
 on:
   schedule:
-    - cron: "11,41 * * * *"
-  # Sofort laufen, wenn sich Plan oder Konfiguration ändern oder jemand autopost/anstoss.txt ändert.
-  # Steht in der Commit-Nachricht [probe], wird nur nachgesehen (Ergebnis in autopost/probe.txt).
+    - cron: "11 */2 * * *"
   push:
     branches: [main]
     paths:
@@ -26,25 +27,65 @@ on:
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
-  group: autopost
+  # Eine Probe liest nur und darf neben dem laufenden Auffüllen laufen.
+  group: autopost-${{ (inputs.modus == 'probe' || (github.event_name == 'push' && contains(github.event.head_commit.message, '[probe]'))) && 'probe' || 'lauf' }}
   cancel-in-progress: false
 
 jobs:
-  autopost:
+  auffuellen:
+    if: ${{ !(inputs.modus == 'probe' || (github.event_name == 'push' && contains(github.event.head_commit.message, '[probe]'))) }}
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 350
     steps:
-      - name: Script holen
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          curl -sSf --retry 3 -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github.raw+json" \
-            "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/contents/autopost/cloud.py?ref=$GITHUB_SHA" -o cloud.py
-      - name: Buffer auffüllen
+      - name: Alle 30 Minuten auffüllen, rund 5,5 Stunden lang
         env:
           BUFFER_KEY: ${{ secrets.BUFFER_KEY }}
           GITHUB_TOKEN: ${{ github.token }}
-          MODUS: ${{ inputs.modus || (github.event_name == 'push' && contains(github.event.head_commit.message, '[probe]') && 'probe') || 'normal' }}
-        run: python3 cloud.py
+          MODUS: normal
+        run: |
+          ende=$(( $(date +%s) + 330 * 60 ))
+          fehler=0
+          while :; do
+            # jedes Mal die aktuelle Fassung des Scripts holen, damit Änderungen sofort gelten
+            if curl -sSf --retry 3 -H "Authorization: Bearer $GITHUB_TOKEN" -H "Accept: application/vnd.github.raw+json" \
+                 "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/contents/autopost/cloud.py?ref=main" -o cloud.py; then
+              python3 cloud.py || fehler=1
+            else
+              echo "::warning::cloud.py nicht abrufbar"; fehler=1
+            fi
+            jetzt=$(date +%s)
+            naechst=$(( jetzt - jetzt % 1800 + 660 ))           # Minute 11 oder 41
+            [ $naechst -le $(( jetzt + 60 )) ] && naechst=$(( naechst + 1800 ))
+            [ $naechst -gt $ende ] && break
+            sleep $(( naechst - jetzt ))
+          done
+          echo "fehler=$fehler" >> "$GITHUB_ENV"
+      - name: Nächsten Lauf starten
+        if: ${{ always() }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          curl -sSf --retry 3 -X POST -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" \
+            "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/workflows/autopost.yml/dispatches" \
+            -d '{"ref":"main","inputs":{"modus":"normal"}}' && echo "nächster Lauf gestartet"
+      - name: Fehler melden
+        if: ${{ env.fehler == '1' }}
+        run: echo "Mindestens ein Durchgang brauchte Aufmerksamkeit, siehe autopost/STATUS.md und lauf.log" && exit 1
+
+  probe:
+    if: ${{ inputs.modus == 'probe' || (github.event_name == 'push' && contains(github.event.head_commit.message, '[probe]')) }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Nur nachsehen
+        env:
+          BUFFER_KEY: ${{ secrets.BUFFER_KEY }}
+          GITHUB_TOKEN: ${{ github.token }}
+          MODUS: probe
+        run: |
+          curl -sSf --retry 3 -H "Authorization: Bearer $GITHUB_TOKEN" -H "Accept: application/vnd.github.raw+json" \
+            "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/contents/autopost/cloud.py?ref=main" -o cloud.py
+          python3 cloud.py
