@@ -1095,6 +1095,11 @@
     "dueAt": "2026-11-25T18:30:00.000Z",
     "url": "https://tiktok.com/@usert4re69298394883925/video/7712178594318945569",
     "sentAt": "2026-11-25T18:33:30.859Z"
+   },
+   "youtube": {
+    "id": "6b1a96d983233f9e2de90f60",
+    "status": "scheduled",
+    "dueAt": "2026-12-15T13:15:00.000Z"
    }
   },
   "paradox-13": {
@@ -1525,8 +1530,10 @@
    },
    "youtube": {
     "id": "6b131c046a4ff8487faff70d",
-    "status": "scheduled",
-    "dueAt": "2026-12-10T12:00:00.000Z"
+    "status": "sent",
+    "dueAt": "2026-12-10T12:00:00.000Z",
+    "sentAt": "2026-12-10T12:04:21.277Z",
+    "url": "https://www.youtube.com/shorts/DKQOtLBeUqQ"
    }
   },
   "fnstory-06": {
@@ -1636,7 +1643,7 @@
  },
  "meta": {
   "version": 2,
-  "zeit": "2026-12-10 12:41",
+  "zeit": "2026-12-10 13:11",
   "herkunft": "Umzug vom PC-Script am 04.12.2026",
   "abfrage": "seiten+text+fehler",
   "fehlversuche": {},
