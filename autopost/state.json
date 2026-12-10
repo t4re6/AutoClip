@@ -1141,6 +1141,11 @@
     "dueAt": "2026-11-27T11:15:00.000Z",
     "url": "https://www.tiktok.com/@usert4re69298394883925/video/7712808366736788775?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
     "sentAt": "2026-11-27T11:16:10.914Z"
+   },
+   "youtube": {
+    "id": "6b1af947c928c58839f32584",
+    "status": "scheduled",
+    "dueAt": "2026-12-15T20:15:00.000Z"
    }
   },
   "smoking-14": {
@@ -1546,8 +1551,10 @@
    },
    "youtube": {
     "id": "6b140b2c13cbf22499ec55d1",
-    "status": "scheduled",
-    "dueAt": "2026-12-10T19:00:00.000Z"
+    "status": "sent",
+    "dueAt": "2026-12-10T19:00:00.000Z",
+    "sentAt": "2026-12-10T19:05:20.673Z",
+    "url": "https://www.youtube.com/shorts/KRSfiaw-_-s"
    }
   },
   "fnstory-07": {
@@ -1652,7 +1659,7 @@
  },
  "meta": {
   "version": 2,
-  "zeit": "2026-12-10 19:41",
+  "zeit": "2026-12-10 20:11",
   "herkunft": "Umzug vom PC-Script am 04.12.2026",
   "abfrage": "seiten+text+fehler",
   "fehlversuche": {},
