@@ -1,12 +1,11 @@
 # AutoVideo: Stand
 
-Stand: Do 10.12.2026 19:41 · bei Buffer eingeplant: TikTok 10, YouTube 10 · im Plan warten 49 Clips · reicht bis etwa Sa 09.01.2027
+Stand: Do 10.12.2026 20:11 · bei Buffer eingeplant: TikTok 10, YouTube 10 · im Plan warten 48 Clips · reicht bis etwa Fr 08.01.2027
 
 ## Fix bei Buffer eingeplant
 
 | Clip | TikTok | YouTube |
 |---|---|---|
-| fnstory-06 — Fortnite-Story Teil 6/10: Galactus und die Nullpunkt-Krise | – | Do 10.12. 20:00 |
 | fnstory-08 — Fortnite-Story Teil 8/10: Die Insel kippt, der Nullkrieg beginnt | Fr 11.12. 12:15 | Fr 11.12. 20:15 |
 | fnstory-07 — Fortnite-Story Teil 7/10: Aliens und die Würfelkönigin | – | Fr 11.12. 13:15 |
 | fnstory-09 — Fortnite-Story Teil 9/10: Genos Ende und das Chrom | Fr 11.12. 19:30 | Sa 12.12. 13:30 |
@@ -23,19 +22,20 @@ Stand: Do 10.12.2026 19:41 · bei Buffer eingeplant: TikTok 10, YouTube 10 · im
 | verschw-02 — Wie viele Dämonen sind in dir? | Di 15.12. 12:15 | – |
 | smoking-12 — Wie Europa Tabak zur Ware machte | – | Di 15.12. 14:15 |
 | teslasolar-1 — Tesla-Solarfabrik Teil 1/2 | Di 15.12. 19:30 | – |
+| paradox-14 — Warum ist der Nachthimmel dunkel? | – | Di 15.12. 21:15 |
 
 ## Wartet im Plan
 
-49 Clips. Als Nächstes:
+48 Clips. Als Nächstes:
 
 - TikTok: teslasolar-2, pick-09, crim-02, verschw-05, starlink-1, starlink-2, folk-03, folk-04 …
-- YouTube: paradox-14, smoking-15, terafab-1, terafab-2, terafab-3, folk-01, crim-04, verschw-02 …
+- YouTube: smoking-15, terafab-1, terafab-2, terafab-3, folk-01, crim-04, verschw-02, teslasolar-1 …
 
 ## Zuletzt veröffentlicht
 
+- Do 10.12. 20:00 · fnstory-06 — Fortnite-Story Teil 6/10: Galactus und die Nullpunkt-Krise · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7717632384778177825) · [YouTube](https://www.youtube.com/shorts/KRSfiaw-_-s)
 - Do 10.12. 19:30 · fnstory-07 — Fortnite-Story Teil 7/10: Aliens und die Würfelkönigin · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7717745131901832487) · YouTube: scheduled
 - Do 10.12. 13:00 · fnstory-05 — Fortnite-Story Teil 5/10: Midas und das Gerät · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7717374008148184353) · [YouTube](https://www.youtube.com/shorts/DKQOtLBeUqQ)
-- Do 10.12. 12:15 · fnstory-06 — Fortnite-Story Teil 6/10: Galactus und die Nullpunkt-Krise · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7717632384778177825) · YouTube: scheduled
 - Mi 09.12. 14:15 · fnstory-04 — Fortnite-Story Teil 4/10: Das Monster und der Mech · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7717261342427630887) · [YouTube](https://www.youtube.com/shorts/KQnWsEJLIxs)
 - Di 08.12. 21:20 · fnstory-03 — Fortnite-Story Teil 3/10: Der Besucher und der Würfel · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7717002770091478305) · [YouTube](https://www.youtube.com/shorts/1sYWP5BzHA4)
 - Di 08.12. 14:00 · fnstory-02 — Fortnite-Story Teil 2/10: Geno, die Schleife und die Sieben · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7716890229893909793) · [YouTube](https://www.youtube.com/shorts/3o6CUCcB9FY)
@@ -46,13 +46,11 @@ Stand: Do 10.12.2026 19:41 · bei Buffer eingeplant: TikTok 10, YouTube 10 · im
 - Sa 05.12. 20:35 · paradox-29 — Das Paradoxon der Anreicherung · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7715889430287912225) · [YouTube](https://www.youtube.com/shorts/G-oEILks8HM)
 - Sa 05.12. 13:15 · paradox-28 — Das Boltzmann-Gehirn · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7715776958679846177) · [YouTube](https://www.youtube.com/shorts/T_wdWSYRucQ)
 
-Insgesamt veröffentlicht: TikTok 106, YouTube 97
+Insgesamt veröffentlicht: TikTok 106, YouTube 98
 
 ## Protokoll
 
 ```
-05.12. 21:23  tiktok: veröffentlicht — paradox-29  https://tiktok.com/@usert4re69298394883925/video/7715889430287912225
-05.12. 21:23  youtube: veröffentlicht — paradox-29  https://www.youtube.com/shorts/G-oEILks8HM
 05.12. 21:23  tiktok: eingeplant Do 10.12. 19:30 — fnstory-07
 05.12. 21:23  youtube: eingeplant Fr 11.12. 13:15 — fnstory-07
 06.12. 19:51  tiktok: veröffentlicht — paradox-30  https://tiktok.com/@usert4re69298394883925/video/7716148092994587943
@@ -91,8 +89,10 @@ Insgesamt veröffentlicht: TikTok 106, YouTube 97
 10.12. 13:11  youtube: eingeplant Di 15.12. 14:15 — smoking-12
 10.12. 19:41  tiktok: veröffentlicht — fnstory-07  https://tiktok.com/@usert4re69298394883925/video/7717745131901832487
 10.12. 19:41  tiktok: eingeplant Di 15.12. 19:30 — teslasolar-1
+10.12. 20:11  youtube: veröffentlicht — fnstory-06  https://www.youtube.com/shorts/KRSfiaw-_-s
+10.12. 20:11  youtube: eingeplant Di 15.12. 21:15 — paradox-14
 ```
 
 ---
 Das Auffüllen läuft alle 30 Minuten als GitHub-Action (`autopost/cloud.py`, Version 2.6), auch wenn der PC aus ist.
-Zuletzt bestätigter Lauf: Do 10.12. 19:41 <!-- puls 2026-12-10T18:41:09.000Z -->
+Zuletzt bestätigter Lauf: Do 10.12. 20:11 <!-- puls 2026-12-10T19:11:07.000Z -->
