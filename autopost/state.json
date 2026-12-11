@@ -1574,8 +1574,10 @@
   "fnstory-08": {
    "tiktok": {
     "id": "6b15aeb5b623788d98cc2b1c",
-    "status": "scheduled",
-    "dueAt": "2026-12-11T11:15:00.000Z"
+    "status": "sent",
+    "dueAt": "2026-12-11T11:15:00.000Z",
+    "sentAt": "2026-12-11T11:16:53.736Z",
+    "url": "https://tiktok.com/@usert4re69298394883925/video/7718003477242252583"
    },
    "youtube": {
     "id": "6b15aeba53f3e69d92df8a7e",
@@ -1655,11 +1657,18 @@
     "status": "scheduled",
     "dueAt": "2026-12-15T18:30:00.000Z"
    }
+  },
+  "teslasolar-2": {
+   "tiktok": {
+    "id": "6b1be14fb3df1db4e3f8dd09",
+    "status": "scheduled",
+    "dueAt": "2026-12-16T11:15:00.000Z"
+   }
   }
  },
  "meta": {
   "version": 2,
-  "zeit": "2026-12-10 20:11",
+  "zeit": "2026-12-11 12:41",
   "herkunft": "Umzug vom PC-Script am 04.12.2026",
   "abfrage": "seiten+text+fehler",
   "fehlversuche": {},
