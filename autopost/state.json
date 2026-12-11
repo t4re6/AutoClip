@@ -1595,8 +1595,10 @@
   "fnstory-09": {
    "tiktok": {
     "id": "6b15aeb8d2f760b733964495",
-    "status": "scheduled",
-    "dueAt": "2026-12-11T18:30:00.000Z"
+    "status": "sent",
+    "dueAt": "2026-12-11T18:30:00.000Z",
+    "sentAt": "2026-12-11T18:33:58.041Z",
+    "url": "https://tiktok.com/@usert4re69298394883925/video/7718116091964312871"
    },
    "youtube": {
     "id": "6b15c60b47f4879395199712",
@@ -1671,11 +1673,18 @@
     "status": "scheduled",
     "dueAt": "2026-12-16T11:15:00.000Z"
    }
+  },
+  "pick-09": {
+   "tiktok": {
+    "id": "6b1c43be2db604a508977291",
+    "status": "scheduled",
+    "dueAt": "2026-12-16T18:30:00.000Z"
+   }
   }
  },
  "meta": {
   "version": 2,
-  "zeit": "2026-12-11 13:41",
+  "zeit": "2026-12-11 19:41",
   "herkunft": "Umzug vom PC-Script am 04.12.2026",
   "abfrage": "seiten+text+fehler",
   "fehlversuche": {},
