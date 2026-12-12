@@ -1,14 +1,14 @@
 # AutoVideo: Stand
 
-Stand: Fr 11.12.2026 20:41 · bei Buffer eingeplant: TikTok 10, YouTube 10 · im Plan warten 46 Clips · reicht bis etwa Fr 08.01.2027
+Stand: Sa 12.12.2026 12:41 · bei Buffer eingeplant: TikTok 10, YouTube 10 · im Plan warten 46 Clips · reicht bis etwa Sa 09.01.2027
 
 ## Fix bei Buffer eingeplant
 
 | Clip | TikTok | YouTube |
 |---|---|---|
-| fnstory-10 — Fortnite-Story Teil 10/10: Die Zeitmaschine | Sa 12.12. 12:15 | Sa 12.12. 20:30 |
 | fnstory-09 — Fortnite-Story Teil 9/10: Genos Ende und das Chrom | – | Sa 12.12. 13:30 |
 | terafab-1 — Terafab Teil 1/3: grösste Chipfabrik der Welt | Sa 12.12. 19:30 | Mi 16.12. 21:30 |
+| fnstory-10 — Fortnite-Story Teil 10/10: Die Zeitmaschine | – | Sa 12.12. 20:30 |
 | terafab-2 — Terafab Teil 2/3: alles unter einem Dach | So 13.12. 12:15 | – |
 | paradox-09 — Das Simpson-Paradoxon | – | So 13.12. 13:45 |
 | terafab-3 — Terafab Teil 3/3: 1 Terawatt pro Jahr | So 13.12. 19:30 | – |
@@ -24,16 +24,18 @@ Stand: Fr 11.12.2026 20:41 · bei Buffer eingeplant: TikTok 10, YouTube 10 · im
 | teslasolar-2 — Tesla-Solarfabrik Teil 2/2 | Mi 16.12. 12:15 | – |
 | smoking-15 — Gleicher Rauch, andere Welt | – | Mi 16.12. 14:30 |
 | pick-09 — Scheiss auf Klamotten, kauf dir mal ein Möbel | Mi 16.12. 19:30 | – |
+| crim-02 — 40 Zugräuber gegen einen Gurkha | Do 17.12. 12:15 | – |
 
 ## Wartet im Plan
 
 46 Clips. Als Nächstes:
 
-- TikTok: crim-02, verschw-05, starlink-1, starlink-2, folk-03, folk-04, verschw-07, crim-05 …
+- TikTok: verschw-05, starlink-1, starlink-2, folk-03, folk-04, verschw-07, crim-05, boring-1 …
 - YouTube: terafab-2, terafab-3, folk-01, crim-04, verschw-02, teslasolar-1, teslasolar-2, pick-09 …
 
 ## Zuletzt veröffentlicht
 
+- Sa 12.12. 12:15 · fnstory-10 — Fortnite-Story Teil 10/10: Die Zeitmaschine · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7718374498805878055) · YouTube: scheduled
 - Fr 11.12. 20:15 · fnstory-08 — Fortnite-Story Teil 8/10: Die Insel kippt, der Nullkrieg beginnt · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7718003477242252583) · [YouTube](https://www.youtube.com/shorts/A-Tkh3aQmcA)
 - Fr 11.12. 19:30 · fnstory-09 — Fortnite-Story Teil 9/10: Genos Ende und das Chrom · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7718116091964312871) · YouTube: scheduled
 - Fr 11.12. 13:15 · fnstory-07 — Fortnite-Story Teil 7/10: Aliens und die Würfelkönigin · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7717745131901832487) · [YouTube](https://www.youtube.com/shorts/siuOaNM2Ztc)
@@ -45,15 +47,12 @@ Stand: Fr 11.12.2026 20:41 · bei Buffer eingeplant: TikTok 10, YouTube 10 · im
 - Mo 07.12. 21:05 · fnstory-01 — Fortnite-Story Teil 1/10: Der Nullpunkt · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7716631686775147809) · [YouTube](https://www.youtube.com/shorts/N53gEgKab5g)
 - Mo 07.12. 13:45 · crim-01 — Einbrecher vs. 82-jährige Gewichtheberin · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7716519149752569121) · [YouTube](https://www.youtube.com/shorts/rmdZR6K7ohI)
 - So 06.12. 20:50 · paradox-31 — Das Stabilitäts-Instabilitäts-Paradoxon · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7716260478028090663) · [YouTube](https://www.youtube.com/shorts/mYgzZcyc1ow)
-- So 06.12. 13:30 · paradox-30 — Das Service-Recovery-Paradoxon · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7716148092994587943) · [YouTube](https://www.youtube.com/shorts/elaF4lZSSsk)
 
-Insgesamt veröffentlicht: TikTok 108, YouTube 100
+Insgesamt veröffentlicht: TikTok 109, YouTube 100
 
 ## Protokoll
 
 ```
-06.12. 21:31  youtube: veröffentlicht — paradox-31  https://www.youtube.com/shorts/mYgzZcyc1ow
-06.12. 21:31  youtube: eingeplant Sa 12.12. 13:30 — fnstory-09
 07.12. 13:21  tiktok: veröffentlicht — crim-01  https://tiktok.com/@usert4re69298394883925/video/7716519149752569121
 07.12. 13:21  tiktok: eingeplant Sa 12.12. 12:15 — fnstory-10
 07.12. 15:03  youtube: veröffentlicht — crim-01  https://www.youtube.com/shorts/rmdZR6K7ohI
@@ -92,8 +91,10 @@ Insgesamt veröffentlicht: TikTok 108, YouTube 100
 11.12. 19:41  tiktok: eingeplant Mi 16.12. 19:30 — pick-09
 11.12. 20:41  youtube: veröffentlicht — fnstory-08  https://www.youtube.com/shorts/A-Tkh3aQmcA
 11.12. 20:41  youtube: eingeplant Mi 16.12. 21:30 — terafab-1
+12.12. 12:41  tiktok: veröffentlicht — fnstory-10  https://tiktok.com/@usert4re69298394883925/video/7718374498805878055
+12.12. 12:41  tiktok: eingeplant Do 17.12. 12:15 — crim-02
 ```
 
 ---
 Das Auffüllen läuft alle 30 Minuten als GitHub-Action (`autopost/cloud.py`, Version 2.6), auch wenn der PC aus ist.
-Zuletzt bestätigter Lauf: Sa 12.12. 09:41 <!-- puls 2026-12-12T08:41:02.000Z -->
+Zuletzt bestätigter Lauf: Sa 12.12. 12:41 <!-- puls 2026-12-12T11:41:06.000Z -->
