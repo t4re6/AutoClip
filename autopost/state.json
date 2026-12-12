@@ -1627,8 +1627,10 @@
   "terafab-1": {
    "tiktok": {
     "id": "6b171773e12f9c7713102d48",
-    "status": "scheduled",
-    "dueAt": "2026-12-12T18:30:00.000Z"
+    "status": "sent",
+    "dueAt": "2026-12-12T18:30:00.000Z",
+    "sentAt": "2026-12-12T18:33:52.621Z",
+    "url": "https://tiktok.com/@usert4re69298394883925/video/7718487101372779809"
    },
    "youtube": {
     "id": "6b1c51cfa005c256b60c7036",
@@ -1703,11 +1705,18 @@
     "status": "scheduled",
     "dueAt": "2026-12-17T11:15:00.000Z"
    }
+  },
+  "verschw-05": {
+   "tiktok": {
+    "id": "6b1d9540f30f22d706e0f8d3",
+    "status": "scheduled",
+    "dueAt": "2026-12-17T18:30:00.000Z"
+   }
   }
  },
  "meta": {
   "version": 2,
-  "zeit": "2026-12-12 13:41",
+  "zeit": "2026-12-12 19:41",
   "herkunft": "Umzug vom PC-Script am 04.12.2026",
   "abfrage": "seiten+text+fehler",
   "fehlversuche": {},
