@@ -1604,8 +1604,10 @@
    },
    "youtube": {
     "id": "6b15c60b47f4879395199712",
-    "status": "scheduled",
-    "dueAt": "2026-12-12T12:30:00.000Z"
+    "status": "sent",
+    "dueAt": "2026-12-12T12:30:00.000Z",
+    "sentAt": "2026-12-12T12:31:19.650Z",
+    "url": "https://www.youtube.com/shorts/upjoMLPkn1s"
    }
   },
   "fnstory-10": {
@@ -1639,6 +1641,11 @@
     "id": "6b180d9f223855726f600d54",
     "status": "scheduled",
     "dueAt": "2026-12-13T11:15:00.000Z"
+   },
+   "youtube": {
+    "id": "6b1d40e0e4127730e15ea0e0",
+    "status": "scheduled",
+    "dueAt": "2026-12-17T19:00:00.000Z"
    }
   },
   "terafab-3": {
@@ -1700,7 +1707,7 @@
  },
  "meta": {
   "version": 2,
-  "zeit": "2026-12-12 12:41",
+  "zeit": "2026-12-12 13:41",
   "herkunft": "Umzug vom PC-Script am 04.12.2026",
   "abfrage": "seiten+text+fehler",
   "fehlversuche": {},
