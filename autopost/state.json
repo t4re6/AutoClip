@@ -1620,8 +1620,10 @@
    },
    "youtube": {
     "id": "6b16bcb0838a4f4c916d261c",
-    "status": "scheduled",
-    "dueAt": "2026-12-12T19:30:00.000Z"
+    "status": "sent",
+    "dueAt": "2026-12-12T19:30:00.000Z",
+    "sentAt": "2026-12-12T19:31:13.872Z",
+    "url": "https://www.youtube.com/shorts/wUM25d_dHLg"
    }
   },
   "terafab-1": {
@@ -1655,6 +1657,11 @@
     "id": "6b186c6ed02ca5c52c4f7b78",
     "status": "scheduled",
     "dueAt": "2026-12-13T18:30:00.000Z"
+   },
+   "youtube": {
+    "id": "6b1da34f669944ad5ff1d4b6",
+    "status": "scheduled",
+    "dueAt": "2026-12-18T12:00:00.000Z"
    }
   },
   "folk-01": {
@@ -1716,7 +1723,7 @@
  },
  "meta": {
   "version": 2,
-  "zeit": "2026-12-12 19:41",
+  "zeit": "2026-12-12 20:41",
   "herkunft": "Umzug vom PC-Script am 04.12.2026",
   "abfrage": "seiten+text+fehler",
   "fehlversuche": {},
