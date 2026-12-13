@@ -898,8 +898,10 @@
    },
    "youtube": {
     "id": "6b17177648e0166de66c0414",
-    "status": "scheduled",
-    "dueAt": "2026-12-13T12:45:00.000Z"
+    "status": "sent",
+    "dueAt": "2026-12-13T12:45:00.000Z",
+    "sentAt": "2026-12-13T12:45:12.823Z",
+    "url": "https://www.youtube.com/shorts/cwz3Inn0vfo"
    }
   },
   "gta-bigsosa-clip09": {
@@ -1671,6 +1673,11 @@
     "id": "6b1947b9485ba4d17f0181af",
     "status": "scheduled",
     "dueAt": "2026-12-14T11:15:00.000Z"
+   },
+   "youtube": {
+    "id": "6b1e996757640054287c5225",
+    "status": "scheduled",
+    "dueAt": "2026-12-18T19:15:00.000Z"
    }
   },
   "crim-04": {
@@ -1732,7 +1739,7 @@
  },
  "meta": {
   "version": 2,
-  "zeit": "2026-12-13 12:41",
+  "zeit": "2026-12-13 14:11",
   "herkunft": "Umzug vom PC-Script am 04.12.2026",
   "abfrage": "seiten+text+fehler",
   "fehlversuche": {},
