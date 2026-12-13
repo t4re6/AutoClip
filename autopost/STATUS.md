@@ -1,12 +1,11 @@
 # AutoVideo: Stand
 
-Stand: So 13.12.2026 14:11 · bei Buffer eingeplant: TikTok 10, YouTube 10 · im Plan warten 43 Clips · reicht bis etwa Sa 09.01.2027
+Stand: So 13.12.2026 19:41 · bei Buffer eingeplant: TikTok 10, YouTube 10 · im Plan warten 43 Clips · reicht bis etwa Sa 09.01.2027
 
 ## Fix bei Buffer eingeplant
 
 | Clip | TikTok | YouTube |
 |---|---|---|
-| terafab-3 — Terafab Teil 3/3: 1 Terawatt pro Jahr | So 13.12. 19:30 | Fr 18.12. 13:00 |
 | gta-bigsosa-clip11 — Auto auf dem Dach, Server-Crash | – | So 13.12. 20:45 |
 | folk-01 — Der See, der 2000 Menschen tötete | Mo 14.12. 12:15 | Fr 18.12. 20:15 |
 | smoking-10 — Rauch als Medizin | – | Mo 14.12. 14:00 |
@@ -24,16 +23,19 @@ Stand: So 13.12.2026 14:11 · bei Buffer eingeplant: TikTok 10, YouTube 10 · im
 | verschw-05 — Marli «gesteht» die Rituale | Do 17.12. 19:30 | – |
 | terafab-2 — Terafab Teil 2/3: alles unter einem Dach | – | Do 17.12. 20:00 |
 | starlink-1 — Starlink Teil 1/2 | Fr 18.12. 12:15 | – |
+| terafab-3 — Terafab Teil 3/3: 1 Terawatt pro Jahr | – | Fr 18.12. 13:00 |
+| starlink-2 — Starlink Teil 2/2 | Fr 18.12. 19:30 | – |
 
 ## Wartet im Plan
 
 43 Clips. Als Nächstes:
 
-- TikTok: starlink-2, folk-03, folk-04, verschw-07, crim-05, boring-1, pick-08, folk-07 …
+- TikTok: folk-03, folk-04, verschw-07, crim-05, boring-1, pick-08, folk-07, verschw-09 …
 - YouTube: crim-04, verschw-02, teslasolar-1, teslasolar-2, pick-09, crim-02, verschw-05, starlink-1 …
 
 ## Zuletzt veröffentlicht
 
+- So 13.12. 19:30 · terafab-3 — Terafab Teil 3/3: 1 Terawatt pro Jahr · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7718858181887282471) · YouTube: scheduled
 - So 13.12. 13:45 · paradox-09 — Das Simpson-Paradoxon · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7709839631830928672) · [YouTube](https://www.youtube.com/shorts/cwz3Inn0vfo)
 - So 13.12. 12:15 · terafab-2 — Terafab Teil 2/3: alles unter einem Dach · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7718745664707923239) · YouTube: scheduled
 - Sa 12.12. 20:30 · fnstory-10 — Fortnite-Story Teil 10/10: Die Zeitmaschine · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7718374498805878055) · [YouTube](https://www.youtube.com/shorts/wUM25d_dHLg)
@@ -45,15 +47,12 @@ Stand: So 13.12.2026 14:11 · bei Buffer eingeplant: TikTok 10, YouTube 10 · im
 - Do 10.12. 13:00 · fnstory-05 — Fortnite-Story Teil 5/10: Midas und das Gerät · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7717374008148184353) · [YouTube](https://www.youtube.com/shorts/DKQOtLBeUqQ)
 - Mi 09.12. 14:15 · fnstory-04 — Fortnite-Story Teil 4/10: Das Monster und der Mech · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7717261342427630887) · [YouTube](https://www.youtube.com/shorts/KQnWsEJLIxs)
 - Di 08.12. 21:20 · fnstory-03 — Fortnite-Story Teil 3/10: Der Besucher und der Würfel · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7717002770091478305) · [YouTube](https://www.youtube.com/shorts/1sYWP5BzHA4)
-- Di 08.12. 14:00 · fnstory-02 — Fortnite-Story Teil 2/10: Geno, die Schleife und die Sieben · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7716890229893909793) · [YouTube](https://www.youtube.com/shorts/3o6CUCcB9FY)
 
-Insgesamt veröffentlicht: TikTok 111, YouTube 103
+Insgesamt veröffentlicht: TikTok 112, YouTube 103
 
 ## Protokoll
 
 ```
-08.12. 15:01  tiktok: eingeplant So 13.12. 12:15 — terafab-2
-08.12. 15:01  youtube: eingeplant So 13.12. 20:45 — gta-bigsosa-clip11
 08.12. 21:45  tiktok: veröffentlicht — fnstory-03  https://tiktok.com/@usert4re69298394883925/video/7717002770091478305
 08.12. 21:45  youtube: veröffentlicht — fnstory-03  https://www.youtube.com/shorts/1sYWP5BzHA4
 08.12. 21:45  tiktok: eingeplant So 13.12. 19:30 — terafab-3
@@ -92,8 +91,10 @@ Insgesamt veröffentlicht: TikTok 111, YouTube 103
 13.12. 12:41  tiktok: eingeplant Fr 18.12. 12:15 — starlink-1
 13.12. 14:11  youtube: veröffentlicht — paradox-09  https://www.youtube.com/shorts/cwz3Inn0vfo
 13.12. 14:11  youtube: eingeplant Fr 18.12. 20:15 — folk-01
+13.12. 19:41  tiktok: veröffentlicht — terafab-3  https://tiktok.com/@usert4re69298394883925/video/7718858181887282471
+13.12. 19:41  tiktok: eingeplant Fr 18.12. 19:30 — starlink-2
 ```
 
 ---
 Das Auffüllen läuft alle 30 Minuten als GitHub-Action (`autopost/cloud.py`, Version 2.6), auch wenn der PC aus ist.
-Zuletzt bestätigter Lauf: So 13.12. 14:11 <!-- puls 2026-12-13T13:11:06.000Z -->
+Zuletzt bestätigter Lauf: So 13.12. 19:41 <!-- puls 2026-12-13T18:41:06.000Z -->
