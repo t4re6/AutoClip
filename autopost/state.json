@@ -946,8 +946,10 @@
    },
    "youtube": {
     "id": "6b180da3223855726f6011b3",
-    "status": "scheduled",
-    "dueAt": "2026-12-13T19:45:00.000Z"
+    "status": "sent",
+    "dueAt": "2026-12-13T19:45:00.000Z",
+    "sentAt": "2026-12-13T19:45:08.061Z",
+    "url": "https://www.youtube.com/shorts/sFHaT-s4wU8"
    }
   },
   "paradox-10": {
@@ -1687,6 +1689,11 @@
     "id": "6b19a0c0a251511eabc0c213",
     "status": "scheduled",
     "dueAt": "2026-12-14T18:30:00.000Z"
+   },
+   "youtube": {
+    "id": "6b1efbd7cc218f1d97c6dff5",
+    "status": "scheduled",
+    "dueAt": "2026-12-19T12:15:00.000Z"
    }
   },
   "verschw-02": {
@@ -1748,7 +1755,7 @@
  },
  "meta": {
   "version": 2,
-  "zeit": "2026-12-13 19:41",
+  "zeit": "2026-12-13 21:11",
   "herkunft": "Umzug vom PC-Script am 04.12.2026",
   "abfrage": "seiten+text+fehler",
   "fehlversuche": {},
