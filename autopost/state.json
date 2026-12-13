@@ -1659,8 +1659,10 @@
   "terafab-3": {
    "tiktok": {
     "id": "6b186c6ed02ca5c52c4f7b78",
-    "status": "scheduled",
-    "dueAt": "2026-12-13T18:30:00.000Z"
+    "status": "sent",
+    "dueAt": "2026-12-13T18:30:00.000Z",
+    "sentAt": "2026-12-13T18:33:27.453Z",
+    "url": "https://tiktok.com/@usert4re69298394883925/video/7718858181887282471"
    },
    "youtube": {
     "id": "6b1da34f669944ad5ff1d4b6",
@@ -1735,11 +1737,18 @@
     "status": "scheduled",
     "dueAt": "2026-12-18T11:15:00.000Z"
    }
+  },
+  "starlink-2": {
+   "tiktok": {
+    "id": "6b1ee6bf409ff9579888cf3c",
+    "status": "scheduled",
+    "dueAt": "2026-12-18T18:30:00.000Z"
+   }
   }
  },
  "meta": {
   "version": 2,
-  "zeit": "2026-12-13 14:11",
+  "zeit": "2026-12-13 19:41",
   "herkunft": "Umzug vom PC-Script am 04.12.2026",
   "abfrage": "seiten+text+fehler",
   "fehlversuche": {},
