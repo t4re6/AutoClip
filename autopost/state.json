@@ -994,8 +994,10 @@
    },
    "youtube": {
     "id": "6b186c71d41f6b66330493d6",
-    "status": "scheduled",
-    "dueAt": "2026-12-14T13:00:00.000Z"
+    "status": "sent",
+    "dueAt": "2026-12-14T13:00:00.000Z",
+    "sentAt": "2026-12-14T13:05:48.784Z",
+    "url": "https://www.youtube.com/shorts/78F0n5mq7tg"
    }
   },
   "marli-21": {
@@ -1703,6 +1705,11 @@
     "id": "6b1a8fcf17557ea6e973691e",
     "status": "scheduled",
     "dueAt": "2026-12-15T11:15:00.000Z"
+   },
+   "youtube": {
+    "id": "6b1feae88175ddacce2d2cac",
+    "status": "scheduled",
+    "dueAt": "2026-12-19T19:30:00.000Z"
    }
   },
   "teslasolar-1": {
@@ -1764,7 +1771,7 @@
  },
  "meta": {
   "version": 2,
-  "zeit": "2026-12-14 12:41",
+  "zeit": "2026-12-14 14:11",
   "herkunft": "Umzug vom PC-Script am 04.12.2026",
   "abfrage": "seiten+text+fehler",
   "fehlversuche": {},
