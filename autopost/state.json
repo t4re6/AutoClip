@@ -1147,8 +1147,10 @@
    },
    "youtube": {
     "id": "6b1af947c928c58839f32584",
-    "status": "scheduled",
-    "dueAt": "2026-12-15T20:15:00.000Z"
+    "status": "sent",
+    "dueAt": "2026-12-15T20:15:00.000Z",
+    "sentAt": "2026-12-15T20:15:15.362Z",
+    "url": "https://www.youtube.com/shorts/0Ke2tfjG3mY"
    }
   },
   "smoking-14": {
@@ -1800,7 +1802,7 @@
  },
  "meta": {
   "version": 2,
-  "zeit": "2026-12-15 19:41",
+  "zeit": "2026-12-15 21:41",
   "herkunft": "Umzug vom PC-Script am 04.12.2026",
   "abfrage": "seiten+text+fehler",
   "fehlversuche": {},
