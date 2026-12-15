@@ -1,12 +1,11 @@
 # AutoVideo: Stand
 
-Stand: Mo 14.12.2026 21:11 · bei Buffer eingeplant: TikTok 10, YouTube 10 · im Plan warten 40 Clips · reicht bis etwa Sa 09.01.2027
+Stand: Di 15.12.2026 12:41 · bei Buffer eingeplant: TikTok 10, YouTube 10 · im Plan warten 40 Clips · reicht bis etwa Sa 09.01.2027
 
 ## Fix bei Buffer eingeplant
 
 | Clip | TikTok | YouTube |
 |---|---|---|
-| verschw-02 — Wie viele Dämonen sind in dir? | Di 15.12. 12:15 | Sa 19.12. 20:30 |
 | smoking-12 — Wie Europa Tabak zur Ware machte | – | Di 15.12. 14:15 |
 | teslasolar-1 — Tesla-Solarfabrik Teil 1/2 | Di 15.12. 19:30 | So 20.12. 13:30 |
 | paradox-14 — Warum ist der Nachthimmel dunkel? | – | Di 15.12. 21:15 |
@@ -24,16 +23,19 @@ Stand: Mo 14.12.2026 21:11 · bei Buffer eingeplant: TikTok 10, YouTube 10 · im
 | folk-03 — El Dorado Teil 1: die Jagd nach dem Goldmann | Sa 19.12. 12:15 | – |
 | crim-04 — Überfall im McDonald's voller Elitepolizisten | – | Sa 19.12. 13:15 |
 | folk-04 — El Dorado Teil 2: es gab ihn wirklich | Sa 19.12. 19:30 | – |
+| verschw-02 — Wie viele Dämonen sind in dir? | – | Sa 19.12. 20:30 |
+| verschw-07 — Der Logenführer ist 400 Jahre alt | So 20.12. 12:15 | – |
 
 ## Wartet im Plan
 
 40 Clips. Als Nächstes:
 
-- TikTok: verschw-07, crim-05, boring-1, pick-08, folk-07, verschw-09, crim-07, crim-03 …
+- TikTok: crim-05, boring-1, pick-08, folk-07, verschw-09, crim-07, crim-03, folk-05 …
 - YouTube: teslasolar-2, pick-09, crim-02, verschw-05, starlink-1, starlink-2, folk-03, folk-04 …
 
 ## Zuletzt veröffentlicht
 
+- Di 15.12. 12:15 · verschw-02 — Wie viele Dämonen sind in dir? · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7719487863103950119) · YouTube: scheduled
 - Mo 14.12. 21:00 · smoking-11 — Warum Rauch Gruppen zusammenschweisste · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7711695060215156007) · [YouTube](https://www.youtube.com/shorts/xhExtD_ztgc)
 - Mo 14.12. 19:30 · crim-04 — Überfall im McDonald's voller Elitepolizisten · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7719229472033049889) · YouTube: scheduled
 - Mo 14.12. 14:00 · smoking-10 — Rauch als Medizin · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7710952919188671776) · [YouTube](https://www.youtube.com/shorts/78F0n5mq7tg)
@@ -45,15 +47,12 @@ Stand: Mo 14.12.2026 21:11 · bei Buffer eingeplant: TikTok 10, YouTube 10 · im
 - Sa 12.12. 20:30 · fnstory-10 — Fortnite-Story Teil 10/10: Die Zeitmaschine · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7718374498805878055) · [YouTube](https://www.youtube.com/shorts/wUM25d_dHLg)
 - Sa 12.12. 19:30 · terafab-1 — Terafab Teil 1/3: grösste Chipfabrik der Welt · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7718487101372779809) · YouTube: scheduled
 - Sa 12.12. 13:30 · fnstory-09 — Fortnite-Story Teil 9/10: Genos Ende und das Chrom · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7718116091964312871) · [YouTube](https://www.youtube.com/shorts/upjoMLPkn1s)
-- Fr 11.12. 20:15 · fnstory-08 — Fortnite-Story Teil 8/10: Die Insel kippt, der Nullkrieg beginnt · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7718003477242252583) · [YouTube](https://www.youtube.com/shorts/A-Tkh3aQmcA)
 
-Insgesamt veröffentlicht: TikTok 114, YouTube 106
+Insgesamt veröffentlicht: TikTok 115, YouTube 106
 
 ## Protokoll
 
 ```
-10.12. 12:41  tiktok: veröffentlicht — fnstory-06  https://tiktok.com/@usert4re69298394883925/video/7717632384778177825
-10.12. 12:41  tiktok: eingeplant Di 15.12. 12:15 — verschw-02
 10.12. 13:11  youtube: veröffentlicht — fnstory-05  https://www.youtube.com/shorts/DKQOtLBeUqQ
 10.12. 13:11  youtube: eingeplant Di 15.12. 14:15 — smoking-12
 10.12. 19:41  tiktok: veröffentlicht — fnstory-07  https://tiktok.com/@usert4re69298394883925/video/7717745131901832487
@@ -92,8 +91,10 @@ Insgesamt veröffentlicht: TikTok 114, YouTube 106
 14.12. 19:41  tiktok: eingeplant Sa 19.12. 19:30 — folk-04
 14.12. 21:11  youtube: veröffentlicht — smoking-11  https://www.youtube.com/shorts/xhExtD_ztgc
 14.12. 21:11  youtube: eingeplant So 20.12. 13:30 — teslasolar-1
+15.12. 12:41  tiktok: veröffentlicht — verschw-02  https://tiktok.com/@usert4re69298394883925/video/7719487863103950119
+15.12. 12:41  tiktok: eingeplant So 20.12. 12:15 — verschw-07
 ```
 
 ---
 Das Auffüllen läuft alle 30 Minuten als GitHub-Action (`autopost/cloud.py`, Version 2.6), auch wenn der PC aus ist.
-Zuletzt bestätigter Lauf: Di 15.12. 09:41 <!-- puls 2026-12-15T08:41:02.000Z -->
+Zuletzt bestätigter Lauf: Di 15.12. 12:41 <!-- puls 2026-12-15T11:41:21.000Z -->
