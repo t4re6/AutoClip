@@ -1707,8 +1707,10 @@
   "verschw-02": {
    "tiktok": {
     "id": "6b1a8fcf17557ea6e973691e",
-    "status": "scheduled",
-    "dueAt": "2026-12-15T11:15:00.000Z"
+    "status": "sent",
+    "dueAt": "2026-12-15T11:15:00.000Z",
+    "sentAt": "2026-12-15T11:17:10.405Z",
+    "url": "https://tiktok.com/@usert4re69298394883925/video/7719487863103950119"
    },
    "youtube": {
     "id": "6b1feae88175ddacce2d2cac",
@@ -1783,11 +1785,18 @@
     "status": "scheduled",
     "dueAt": "2026-12-19T18:30:00.000Z"
    }
+  },
+  "verschw-07": {
+   "tiktok": {
+    "id": "6b21274ff7584df732e9acc0",
+    "status": "scheduled",
+    "dueAt": "2026-12-20T11:15:00.000Z"
+   }
   }
  },
  "meta": {
   "version": 2,
-  "zeit": "2026-12-14 21:11",
+  "zeit": "2026-12-15 12:41",
   "herkunft": "Umzug vom PC-Script am 04.12.2026",
   "abfrage": "seiten+text+fehler",
   "fehlversuche": {},
