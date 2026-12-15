@@ -1716,8 +1716,10 @@
   "teslasolar-1": {
    "tiktok": {
     "id": "6b1af241f45da9b16e70576d",
-    "status": "scheduled",
-    "dueAt": "2026-12-15T18:30:00.000Z"
+    "status": "sent",
+    "dueAt": "2026-12-15T18:30:00.000Z",
+    "sentAt": "2026-12-15T18:34:42.804Z",
+    "url": "https://tiktok.com/@usert4re69298394883925/video/7719600587188210977"
    },
    "youtube": {
     "id": "6b204d5bd3285d20f38db114",
@@ -1787,11 +1789,18 @@
     "status": "scheduled",
     "dueAt": "2026-12-20T11:15:00.000Z"
    }
+  },
+  "crim-05": {
+   "tiktok": {
+    "id": "6b2189c1f3e0f254b8fab54e",
+    "status": "scheduled",
+    "dueAt": "2026-12-20T18:30:00.000Z"
+   }
   }
  },
  "meta": {
   "version": 2,
-  "zeit": "2026-12-15 14:41",
+  "zeit": "2026-12-15 19:41",
   "herkunft": "Umzug vom PC-Script am 04.12.2026",
   "abfrage": "seiten+text+fehler",
   "fehlversuche": {},
