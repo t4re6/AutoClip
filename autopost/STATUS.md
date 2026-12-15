@@ -53,7 +53,6 @@ Insgesamt veröffentlicht: TikTok 116, YouTube 106
 ## Protokoll
 
 ```
-12.12. 13:41  youtube: eingeplant Do 17.12. 20:00 — terafab-2
 12.12. 19:41  tiktok: veröffentlicht — terafab-1  https://tiktok.com/@usert4re69298394883925/video/7718487101372779809
 12.12. 19:41  tiktok: eingeplant Do 17.12. 19:30 — verschw-05
 12.12. 20:41  youtube: veröffentlicht — fnstory-10  https://www.youtube.com/shorts/wUM25d_dHLg
@@ -93,8 +92,9 @@ Insgesamt veröffentlicht: TikTok 116, YouTube 106
 15.12. 19:41  tiktok: eingeplant So 20.12. 19:30 — crim-05
 15.12. 19:41  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
 15.12. 20:11  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
+15.12. 20:11  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
 ```
 
 ---
 Das Auffüllen läuft alle 30 Minuten als GitHub-Action (`autopost/cloud.py`, Version 2.6), auch wenn der PC aus ist.
-Zuletzt bestätigter Lauf: Di 15.12. 20:11 <!-- puls 2026-12-15T19:11:05.000Z -->
+Zuletzt bestätigter Lauf: Di 15.12. 20:11 <!-- puls 2026-12-15T19:11:16.000Z -->
