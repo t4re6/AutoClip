@@ -52,7 +52,6 @@ Insgesamt veröffentlicht: TikTok 115, YouTube 106
 ## Protokoll
 
 ```
-11.12. 12:41  tiktok: veröffentlicht — fnstory-08  https://tiktok.com/@usert4re69298394883925/video/7718003477242252583
 11.12. 12:41  tiktok: eingeplant Mi 16.12. 12:15 — teslasolar-2
 11.12. 13:41  youtube: veröffentlicht — fnstory-07  https://www.youtube.com/shorts/siuOaNM2Ztc
 11.12. 13:41  youtube: eingeplant Mi 16.12. 14:30 — smoking-15
@@ -92,8 +91,9 @@ Insgesamt veröffentlicht: TikTok 115, YouTube 106
 15.12. 14:41  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
 15.12. 15:11  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
 15.12. 15:41  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
+15.12. 16:11  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
 ```
 
 ---
 Das Auffüllen läuft alle 30 Minuten als GitHub-Action (`autopost/cloud.py`, Version 2.6), auch wenn der PC aus ist.
-Zuletzt bestätigter Lauf: Di 15.12. 15:41 <!-- puls 2026-12-15T14:41:04.000Z -->
+Zuletzt bestätigter Lauf: Di 15.12. 16:11 <!-- puls 2026-12-15T15:11:04.000Z -->
