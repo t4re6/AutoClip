@@ -1106,8 +1106,9 @@
    },
    "youtube": {
     "id": "6b1a96d983233f9e2de90f60",
-    "status": "scheduled",
-    "dueAt": "2026-12-15T13:15:00.000Z"
+    "status": "error",
+    "dueAt": "2026-12-15T13:15:00.000Z",
+    "fehler": "Tageslimit von Buffer erreicht (1 Posts in 24 Stunden)"
    }
   },
   "paradox-13": {
@@ -1796,11 +1797,13 @@
  },
  "meta": {
   "version": 2,
-  "zeit": "2026-12-15 12:41",
+  "zeit": "2026-12-15 14:41",
   "herkunft": "Umzug vom PC-Script am 04.12.2026",
   "abfrage": "seiten+text+fehler",
   "fehlversuche": {},
-  "alarme": {},
+  "alarme": {
+   "error:smoking-12:youtube": "2026-12-15"
+  },
   "umgeplant": {
    "youtube": {
     "tag": "2026-12-04",
