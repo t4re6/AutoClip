@@ -1,12 +1,11 @@
 # AutoVideo: Stand
 
-Stand: Di 15.12.2026 21:41 · bei Buffer eingeplant: TikTok 10, YouTube 8 · im Plan warten 41 Clips · reicht bis etwa So 10.01.2027
+Stand: Mi 16.12.2026 12:41 · bei Buffer eingeplant: TikTok 10, YouTube 8 · im Plan warten 41 Clips · reicht bis etwa Mo 11.01.2027
 
 ## Fix bei Buffer eingeplant
 
 | Clip | TikTok | YouTube |
 |---|---|---|
-| teslasolar-2 — Tesla-Solarfabrik Teil 2/2 | Mi 16.12. 12:15 | – |
 | smoking-15 — Gleicher Rauch, andere Welt | – | Mi 16.12. 14:30 |
 | pick-09 — Scheiss auf Klamotten, kauf dir mal ein Möbel | Mi 16.12. 19:30 | – |
 | terafab-1 — Terafab Teil 1/3: grösste Chipfabrik der Welt | – | Mi 16.12. 21:30 |
@@ -24,16 +23,18 @@ Stand: Di 15.12.2026 21:41 · bei Buffer eingeplant: TikTok 10, YouTube 8 · im 
 | verschw-07 — Der Logenführer ist 400 Jahre alt | So 20.12. 12:15 | – |
 | teslasolar-1 — Tesla-Solarfabrik Teil 1/2 | – | So 20.12. 13:30 |
 | crim-05 — Er bricht ein, drinnen wartet eine Axt | So 20.12. 19:30 | – |
+| boring-1 — The Boring Company: Tunnelbohrer fast ohne Menschen | Mo 21.12. 12:15 | – |
 
 ## Wartet im Plan
 
 41 Clips. Als Nächstes:
 
-- TikTok: boring-1, pick-08, folk-07, verschw-09, crim-07, crim-03, folk-05, folk-06 …
+- TikTok: pick-08, folk-07, verschw-09, crim-07, crim-03, folk-05, folk-06, verschw-10 …
 - YouTube: teslasolar-2, smoking-12, pick-09, crim-02, verschw-05, starlink-1, starlink-2, folk-03 …
 
 ## Zuletzt veröffentlicht
 
+- Mi 16.12. 12:15 · teslasolar-2 — Tesla-Solarfabrik Teil 2/2 · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7719859052519443745) · YouTube: offen
 - Di 15.12. 21:15 · paradox-14 — Warum ist der Nachthimmel dunkel? · [TikTok](https://www.tiktok.com/@usert4re69298394883925/video/7712808366736788775?utm_campaign=tt4d_open_api&utm_source=7103819247981182978) · [YouTube](https://www.youtube.com/shorts/0Ke2tfjG3mY)
 - Di 15.12. 19:30 · teslasolar-1 — Tesla-Solarfabrik Teil 1/2 · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7719600587188210977) · YouTube: scheduled
 - Di 15.12. 12:15 · verschw-02 — Wie viele Dämonen sind in dir? · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7719487863103950119) · YouTube: scheduled
@@ -45,16 +46,12 @@ Stand: Di 15.12.2026 21:41 · bei Buffer eingeplant: TikTok 10, YouTube 8 · im 
 - So 13.12. 19:30 · terafab-3 — Terafab Teil 3/3: 1 Terawatt pro Jahr · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7718858181887282471) · YouTube: scheduled
 - So 13.12. 13:45 · paradox-09 — Das Simpson-Paradoxon · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7709839631830928672) · [YouTube](https://www.youtube.com/shorts/cwz3Inn0vfo)
 - So 13.12. 12:15 · terafab-2 — Terafab Teil 2/3: alles unter einem Dach · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7718745664707923239) · YouTube: scheduled
-- Sa 12.12. 20:30 · fnstory-10 — Fortnite-Story Teil 10/10: Die Zeitmaschine · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7718374498805878055) · [YouTube](https://www.youtube.com/shorts/wUM25d_dHLg)
 
-Insgesamt veröffentlicht: TikTok 116, YouTube 107
+Insgesamt veröffentlicht: TikTok 117, YouTube 107
 
 ## Protokoll
 
 ```
-15.12. 19:41  tiktok: veröffentlicht — teslasolar-1  https://tiktok.com/@usert4re69298394883925/video/7719600587188210977
-15.12. 19:41  tiktok: eingeplant So 20.12. 19:30 — crim-05
-15.12. 19:41  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
 15.12. 20:11  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
 15.12. 20:11  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
 15.12. 20:41  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
@@ -92,8 +89,11 @@ Insgesamt veröffentlicht: TikTok 116, YouTube 107
 16.12. 11:11  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
 16.12. 11:41  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
 16.12. 12:11  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
+16.12. 12:41  tiktok: veröffentlicht — teslasolar-2  https://tiktok.com/@usert4re69298394883925/video/7719859052519443745
+16.12. 12:41  tiktok: eingeplant Mo 21.12. 12:15 — boring-1
+16.12. 12:41  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
 ```
 
 ---
 Das Auffüllen läuft alle 30 Minuten als GitHub-Action (`autopost/cloud.py`, Version 2.6), auch wenn der PC aus ist.
-Zuletzt bestätigter Lauf: Mi 16.12. 12:11 <!-- puls 2026-12-16T11:11:04.000Z -->
+Zuletzt bestätigter Lauf: Mi 16.12. 12:41 <!-- puls 2026-12-16T11:41:07.000Z -->
