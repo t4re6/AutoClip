@@ -1706,11 +1706,6 @@
     "dueAt": "2026-12-15T11:15:00.000Z",
     "sentAt": "2026-12-15T11:17:10.405Z",
     "url": "https://tiktok.com/@usert4re69298394883925/video/7719487863103950119"
-   },
-   "youtube": {
-    "id": "6b1feae88175ddacce2d2cac",
-    "status": "scheduled",
-    "dueAt": "2026-12-19T19:30:00.000Z"
    }
   },
   "teslasolar-1": {
@@ -1917,7 +1912,6 @@
   },
   "umbau_offen": {
    "youtube": [
-    "6b1feae88175ddacce2d2cac",
     "6b1efbd7cc218f1d97c6dff5",
     "6b1e996757640054287c5225",
     "6b1da34f669944ad5ff1d4b6"
