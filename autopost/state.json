@@ -1651,10 +1651,9 @@
     "url": "https://tiktok.com/@usert4re69298394883925/video/7718745664707923239"
    },
    "youtube": {
-    "id": "6b1d40e0e4127730e15ea0e0",
-    "status": "error",
-    "dueAt": "2026-12-17T19:00:00.000Z",
-    "fehler": "Tageslimit von Buffer erreicht (1 Posts in 24 Stunden)"
+    "id": "6b2433d41ce4b2a369c3ebb3",
+    "status": "scheduled",
+    "dueAt": "2026-12-18T12:00:00.000Z"
    }
   },
   "terafab-3": {
@@ -1893,10 +1892,16 @@
      "status": "error",
      "fehler": "Tageslimit von Buffer erreicht (1 Posts in 24 Stunden)"
     }
+   ],
+   "terafab-2:youtube": [
+    {
+     "id": "6b1d40e0e4127730e15ea0e0",
+     "dueAt": "2026-12-17T19:00:00.000Z",
+     "status": "error",
+     "fehler": "Tageslimit von Buffer erreicht (1 Posts in 24 Stunden)",
+     "von_selbst": true
+    }
    ]
-  },
-  "umbau_offen": {
-   "youtube": []
   }
  }
 }
