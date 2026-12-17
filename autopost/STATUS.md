@@ -44,13 +44,11 @@ Insgesamt veröffentlicht: TikTok 120, YouTube 108
 
 ## Probleme
 
-- youtube hat terafab-2 abgelehnt: Tageslimit von Buffer erreicht (1 Posts in 24 Stunden)
 - youtube: nur noch 1 Posts geplant, Auffüllen klappt nicht
 
 ## Protokoll
 
 ```
-17.12. 06:12  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
 17.12. 06:41  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
 17.12. 07:11  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
 17.12. 07:41  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
@@ -90,8 +88,9 @@ Insgesamt veröffentlicht: TikTok 120, YouTube 108
 17.12. 20:11  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
 17.12. 20:11  ACHTUNG: youtube hat terafab-2 abgelehnt: Tageslimit von Buffer erreicht (1 Posts in 24 Stunden)
 17.12. 20:11  ACHTUNG: youtube: nur noch 1 Posts geplant, Auffüllen klappt nicht
+17.12. 20:41  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
 ```
 
 ---
 Das Auffüllen läuft alle 30 Minuten als GitHub-Action (`autopost/cloud.py`, Version 2.6), auch wenn der PC aus ist.
-Zuletzt bestätigter Lauf: Do 17.12. 20:11 <!-- puls 2026-12-17T19:11:20.000Z -->
+Zuletzt bestätigter Lauf: Do 17.12. 20:41 <!-- puls 2026-12-17T19:41:05.000Z -->
