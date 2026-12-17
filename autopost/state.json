@@ -1810,7 +1810,7 @@
  },
  "meta": {
   "version": 2,
-  "zeit": "2026-12-17 20:11",
+  "zeit": "2026-12-18 00:11",
   "herkunft": "Umzug vom PC-Script am 04.12.2026",
   "abfrage": "seiten+text+fehler",
   "fehlversuche": {},
@@ -1818,7 +1818,7 @@
    "error:smoking-12:youtube": "2026-12-15",
    "error:smoking-15:youtube": "2026-12-16",
    "error:terafab-2:youtube": "2026-12-17",
-   "vorrat:youtube": "2026-12-17"
+   "vorrat:youtube": "2026-12-18"
   },
   "umgeplant": {
    "youtube": {
