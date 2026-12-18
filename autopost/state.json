@@ -1740,8 +1740,10 @@
   "starlink-1": {
    "tiktok": {
     "id": "6b1e844f2efac0defc127c98",
-    "status": "scheduled",
-    "dueAt": "2026-12-18T11:15:00.000Z"
+    "status": "sent",
+    "dueAt": "2026-12-18T11:15:00.000Z",
+    "sentAt": "2026-12-18T11:17:04.998Z",
+    "url": "https://tiktok.com/@usert4re69298394883925/video/7720601095780781351"
    }
   },
   "starlink-2": {
@@ -1806,11 +1808,18 @@
     "status": "scheduled",
     "dueAt": "2026-12-22T18:30:00.000Z"
    }
+  },
+  "crim-07": {
+   "tiktok": {
+    "id": "6b251bd018f908a548ce0b3f",
+    "status": "scheduled",
+    "dueAt": "2026-12-23T11:15:00.000Z"
+   }
   }
  },
  "meta": {
   "version": 2,
-  "zeit": "2026-12-18 00:11",
+  "zeit": "2026-12-18 12:41",
   "herkunft": "Umzug vom PC-Script am 04.12.2026",
   "abfrage": "seiten+text+fehler",
   "fehlversuche": {},
