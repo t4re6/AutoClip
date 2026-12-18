@@ -1,13 +1,13 @@
 # AutoVideo: Stand
 
-Stand: Fr 18.12.2026 13:11 · bei Buffer eingeplant: TikTok 10, YouTube 0 · im Plan warten 47 Clips · reicht bis etwa Sa 16.01.2027
+Stand: Fr 18.12.2026 19:41 · bei Buffer eingeplant: TikTok 10, YouTube 1 · im Plan warten 46 Clips · reicht bis etwa Fr 15.01.2027
 
 ## Fix bei Buffer eingeplant
 
 | Clip | TikTok | YouTube |
 |---|---|---|
-| starlink-2 — Starlink Teil 2/2 | Fr 18.12. 19:30 | – |
 | folk-03 — El Dorado Teil 1: die Jagd nach dem Goldmann | Sa 19.12. 12:15 | – |
+| terafab-3 — Terafab Teil 3/3: 1 Terawatt pro Jahr | – | Sa 19.12. 13:00 |
 | folk-04 — El Dorado Teil 2: es gab ihn wirklich | Sa 19.12. 19:30 | – |
 | verschw-07 — Der Logenführer ist 400 Jahre alt | So 20.12. 12:15 | – |
 | crim-05 — Er bricht ein, drinnen wartet eine Axt | So 20.12. 19:30 | – |
@@ -16,16 +16,18 @@ Stand: Fr 18.12.2026 13:11 · bei Buffer eingeplant: TikTok 10, YouTube 0 · im 
 | folk-07 — Der Riesenadler, der Menschen jagte | Di 22.12. 12:15 | – |
 | verschw-09 — Einweihung im Wald am Bodensee | Di 22.12. 19:30 | – |
 | crim-07 — Laptop geklaut von einem Hacker | Mi 23.12. 12:15 | – |
+| crim-03 — Der Dieb, der sein Leben live hochlud | Mi 23.12. 19:30 | – |
 
 ## Wartet im Plan
 
-47 Clips. Als Nächstes:
+46 Clips. Als Nächstes:
 
-- TikTok: crim-03, folk-05, folk-06, verschw-10, verschw-13, pick-03, crim-06, folk-02 …
-- YouTube: terafab-3, smoking-12, smoking-15, folk-01, crim-04, verschw-02, teslasolar-1, teslasolar-2 …
+- TikTok: folk-05, folk-06, verschw-10, verschw-13, pick-03, crim-06, folk-02, verschw-11 …
+- YouTube: smoking-12, smoking-15, folk-01, crim-04, verschw-02, teslasolar-1, teslasolar-2, pick-09 …
 
 ## Zuletzt veröffentlicht
 
+- Fr 18.12. 19:30 · starlink-2 — Starlink Teil 2/2 · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7720713847979445543) · YouTube: offen
 - Fr 18.12. 13:00 · terafab-2 — Terafab Teil 2/3: alles unter einem Dach · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7718745664707923239) · [YouTube](https://www.youtube.com/shorts/joLxgHuNpa8)
 - Fr 18.12. 12:15 · starlink-1 — Starlink Teil 1/2 · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7720601095780781351) · YouTube: offen
 - Do 17.12. 19:30 · verschw-05 — Marli «gesteht» die Rituale · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7720342881046662439) · YouTube: offen
@@ -37,21 +39,16 @@ Stand: Fr 18.12.2026 13:11 · bei Buffer eingeplant: TikTok 10, YouTube 0 · im 
 - Di 15.12. 19:30 · teslasolar-1 — Tesla-Solarfabrik Teil 1/2 · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7719600587188210977) · YouTube: offen
 - Di 15.12. 12:15 · verschw-02 — Wie viele Dämonen sind in dir? · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7719487863103950119) · YouTube: offen
 - Mo 14.12. 21:00 · smoking-11 — Warum Rauch Gruppen zusammenschweisste · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7711695060215156007) · [YouTube](https://www.youtube.com/shorts/xhExtD_ztgc)
-- Mo 14.12. 19:30 · crim-04 — Überfall im McDonald's voller Elitepolizisten · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7719229472033049889) · YouTube: offen
 
-Insgesamt veröffentlicht: TikTok 121, YouTube 109
+Insgesamt veröffentlicht: TikTok 122, YouTube 109
 
 ## Probleme
 
-- youtube: nur noch 0 Posts geplant, Auffüllen klappt nicht
+- youtube: nur noch 1 Posts geplant, Auffüllen klappt nicht
 
 ## Protokoll
 
 ```
-18.12. 02:41  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
-18.12. 03:11  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
-18.12. 03:11  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
-18.12. 03:41  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
 18.12. 04:11  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
 18.12. 04:41  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
 18.12. 05:11  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
@@ -88,8 +85,12 @@ Insgesamt veröffentlicht: TikTok 121, YouTube 109
 18.12. 18:11  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
 18.12. 18:41  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
 18.12. 19:11  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
+18.12. 19:41  tiktok: veröffentlicht — starlink-2  https://tiktok.com/@usert4re69298394883925/video/7720713847979445543
+18.12. 19:41  tiktok: eingeplant Mi 23.12. 19:30 — crim-03
+18.12. 19:41  youtube: eingeplant Sa 19.12. 13:00 — terafab-3
+18.12. 19:41  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
 ```
 
 ---
 Das Auffüllen läuft alle 30 Minuten als GitHub-Action (`autopost/cloud.py`, Version 2.6), auch wenn der PC aus ist.
-Zuletzt bestätigter Lauf: Fr 18.12. 19:11 <!-- puls 2026-12-18T18:11:04.000Z -->
+Zuletzt bestätigter Lauf: Fr 18.12. 19:41 <!-- puls 2026-12-18T18:41:11.000Z -->
