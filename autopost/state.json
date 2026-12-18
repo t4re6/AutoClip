@@ -1652,8 +1652,10 @@
    },
    "youtube": {
     "id": "6b2433d41ce4b2a369c3ebb3",
-    "status": "scheduled",
-    "dueAt": "2026-12-18T12:00:00.000Z"
+    "status": "sent",
+    "dueAt": "2026-12-18T12:00:00.000Z",
+    "sentAt": "2026-12-18T12:03:06.380Z",
+    "url": "https://www.youtube.com/shorts/joLxgHuNpa8"
    }
   },
   "terafab-3": {
@@ -1819,7 +1821,7 @@
  },
  "meta": {
   "version": 2,
-  "zeit": "2026-12-18 12:41",
+  "zeit": "2026-12-18 13:11",
   "herkunft": "Umzug vom PC-Script am 04.12.2026",
   "abfrage": "seiten+text+fehler",
   "fehlversuche": {},
