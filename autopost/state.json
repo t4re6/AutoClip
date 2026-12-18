@@ -1665,6 +1665,11 @@
     "dueAt": "2026-12-13T18:30:00.000Z",
     "sentAt": "2026-12-13T18:33:27.453Z",
     "url": "https://tiktok.com/@usert4re69298394883925/video/7718858181887282471"
+   },
+   "youtube": {
+    "id": "6b257e4344cf8408dadb689f",
+    "status": "scheduled",
+    "dueAt": "2026-12-19T12:00:00.000Z"
    }
   },
   "folk-01": {
