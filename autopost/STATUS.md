@@ -1,12 +1,11 @@
 # AutoVideo: Stand
 
-Stand: Fr 18.12.2026 12:41 · bei Buffer eingeplant: TikTok 10, YouTube 1 · im Plan warten 47 Clips · reicht bis etwa Sa 16.01.2027
+Stand: Fr 18.12.2026 13:11 · bei Buffer eingeplant: TikTok 10, YouTube 0 · im Plan warten 47 Clips · reicht bis etwa Sa 16.01.2027
 
 ## Fix bei Buffer eingeplant
 
 | Clip | TikTok | YouTube |
 |---|---|---|
-| terafab-2 — Terafab Teil 2/3: alles unter einem Dach | – | Fr 18.12. 13:00 |
 | starlink-2 — Starlink Teil 2/2 | Fr 18.12. 19:30 | – |
 | folk-03 — El Dorado Teil 1: die Jagd nach dem Goldmann | Sa 19.12. 12:15 | – |
 | folk-04 — El Dorado Teil 2: es gab ihn wirklich | Sa 19.12. 19:30 | – |
@@ -27,6 +26,7 @@ Stand: Fr 18.12.2026 12:41 · bei Buffer eingeplant: TikTok 10, YouTube 1 · im 
 
 ## Zuletzt veröffentlicht
 
+- Fr 18.12. 13:00 · terafab-2 — Terafab Teil 2/3: alles unter einem Dach · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7718745664707923239) · [YouTube](https://www.youtube.com/shorts/joLxgHuNpa8)
 - Fr 18.12. 12:15 · starlink-1 — Starlink Teil 1/2 · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7720601095780781351) · YouTube: offen
 - Do 17.12. 19:30 · verschw-05 — Marli «gesteht» die Rituale · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7720342881046662439) · YouTube: offen
 - Do 17.12. 12:15 · crim-02 — 40 Zugräuber gegen einen Gurkha · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7720230014326852897) · YouTube: offen
@@ -38,19 +38,16 @@ Stand: Fr 18.12.2026 12:41 · bei Buffer eingeplant: TikTok 10, YouTube 1 · im 
 - Di 15.12. 12:15 · verschw-02 — Wie viele Dämonen sind in dir? · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7719487863103950119) · YouTube: offen
 - Mo 14.12. 21:00 · smoking-11 — Warum Rauch Gruppen zusammenschweisste · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7711695060215156007) · [YouTube](https://www.youtube.com/shorts/xhExtD_ztgc)
 - Mo 14.12. 19:30 · crim-04 — Überfall im McDonald's voller Elitepolizisten · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7719229472033049889) · YouTube: offen
-- Mo 14.12. 14:00 · smoking-10 — Rauch als Medizin · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7710952919188671776) · [YouTube](https://www.youtube.com/shorts/78F0n5mq7tg)
 
-Insgesamt veröffentlicht: TikTok 121, YouTube 108
+Insgesamt veröffentlicht: TikTok 121, YouTube 109
 
 ## Probleme
 
-- youtube: nur noch 1 Posts geplant, Auffüllen klappt nicht
+- youtube: nur noch 0 Posts geplant, Auffüllen klappt nicht
 
 ## Protokoll
 
 ```
-17.12. 20:11  ACHTUNG: youtube: nur noch 1 Posts geplant, Auffüllen klappt nicht
-17.12. 20:41  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
 17.12. 21:11  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
 17.12. 21:41  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
 17.12. 21:41  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
@@ -89,8 +86,10 @@ Insgesamt veröffentlicht: TikTok 121, YouTube 108
 18.12. 12:41  tiktok: veröffentlicht — starlink-1  https://tiktok.com/@usert4re69298394883925/video/7720601095780781351
 18.12. 12:41  tiktok: eingeplant Mi 23.12. 12:15 — crim-07
 18.12. 12:41  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
+18.12. 13:11  youtube: veröffentlicht — terafab-2  https://www.youtube.com/shorts/joLxgHuNpa8
+18.12. 13:11  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
 ```
 
 ---
 Das Auffüllen läuft alle 30 Minuten als GitHub-Action (`autopost/cloud.py`, Version 2.6), auch wenn der PC aus ist.
-Zuletzt bestätigter Lauf: Fr 18.12. 12:41 <!-- puls 2026-12-18T11:41:08.000Z -->
+Zuletzt bestätigter Lauf: Fr 18.12. 13:11 <!-- puls 2026-12-18T12:11:06.000Z -->
