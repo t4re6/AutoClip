@@ -1673,8 +1673,10 @@
    },
    "youtube": {
     "id": "6b267457d0c4ec9f2a5bd92b",
-    "status": "scheduled",
-    "dueAt": "2026-12-19T19:00:00.000Z"
+    "status": "sent",
+    "dueAt": "2026-12-19T19:00:00.000Z",
+    "sentAt": "2026-12-19T19:00:50.956Z",
+    "url": "https://www.youtube.com/shorts/Syk-g3-wfF0"
    }
   },
   "folk-01": {
@@ -1858,7 +1860,7 @@
  },
  "meta": {
   "version": 2,
-  "zeit": "2026-12-19 19:41",
+  "zeit": "2026-12-19 20:11",
   "herkunft": "Umzug vom PC-Script am 04.12.2026",
   "abfrage": "seiten+text+fehler",
   "fehlversuche": {},
