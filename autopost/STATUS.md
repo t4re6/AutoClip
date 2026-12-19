@@ -1,12 +1,11 @@
 # AutoVideo: Stand
 
-Stand: Sa 19.12.2026 19:41 · bei Buffer eingeplant: TikTok 10, YouTube 2 · im Plan warten 45 Clips · reicht bis etwa Sa 16.01.2027
+Stand: Sa 19.12.2026 20:11 · bei Buffer eingeplant: TikTok 10, YouTube 1 · im Plan warten 45 Clips · reicht bis etwa Sa 16.01.2027
 
 ## Fix bei Buffer eingeplant
 
 | Clip | TikTok | YouTube |
 |---|---|---|
-| terafab-3 — Terafab Teil 3/3: 1 Terawatt pro Jahr | – | Sa 19.12. 20:00 |
 | verschw-07 — Der Logenführer ist 400 Jahre alt | So 20.12. 12:15 | – |
 | smoking-12 — Wie Europa Tabak zur Ware machte | – | So 20.12. 13:00 |
 | crim-05 — Er bricht ein, drinnen wartet eine Axt | So 20.12. 19:30 | – |
@@ -28,6 +27,7 @@ Stand: Sa 19.12.2026 19:41 · bei Buffer eingeplant: TikTok 10, YouTube 2 · im 
 
 ## Zuletzt veröffentlicht
 
+- Sa 19.12. 20:00 · terafab-3 — Terafab Teil 3/3: 1 Terawatt pro Jahr · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7718858181887282471) · [YouTube](https://www.youtube.com/shorts/Syk-g3-wfF0)
 - Sa 19.12. 19:30 · folk-04 — El Dorado Teil 2: es gab ihn wirklich · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7721084671789993249) · YouTube: offen
 - Sa 19.12. 12:15 · folk-03 — El Dorado Teil 1: die Jagd nach dem Goldmann · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7720972136785005857) · YouTube: offen
 - Fr 18.12. 19:30 · starlink-2 — Starlink Teil 2/2 · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7720713847979445543) · YouTube: offen
@@ -39,19 +39,16 @@ Stand: Sa 19.12.2026 19:41 · bei Buffer eingeplant: TikTok 10, YouTube 2 · im 
 - Mi 16.12. 19:30 · pick-09 — Scheiss auf Klamotten, kauf dir mal ein Möbel · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7719971738183814439) · YouTube: offen
 - Mi 16.12. 12:15 · teslasolar-2 — Tesla-Solarfabrik Teil 2/2 · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7719859052519443745) · YouTube: offen
 - Di 15.12. 21:15 · paradox-14 — Warum ist der Nachthimmel dunkel? · [TikTok](https://www.tiktok.com/@usert4re69298394883925/video/7712808366736788775?utm_campaign=tt4d_open_api&utm_source=7103819247981182978) · [YouTube](https://www.youtube.com/shorts/0Ke2tfjG3mY)
-- Di 15.12. 19:30 · teslasolar-1 — Tesla-Solarfabrik Teil 1/2 · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7719600587188210977) · YouTube: offen
 
-Insgesamt veröffentlicht: TikTok 124, YouTube 109
+Insgesamt veröffentlicht: TikTok 124, YouTube 110
 
 ## Probleme
 
-- youtube: nur noch 2 Posts geplant, Auffüllen klappt nicht
+- youtube: nur noch 1 Posts geplant, Auffüllen klappt nicht
 
 ## Protokoll
 
 ```
-19.12. 05:41  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
-19.12. 06:11  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
 19.12. 06:41  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
 19.12. 06:41  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
 19.12. 07:11  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
@@ -90,8 +87,10 @@ Insgesamt veröffentlicht: TikTok 124, YouTube 109
 19.12. 19:41  tiktok: veröffentlicht — folk-04  https://tiktok.com/@usert4re69298394883925/video/7721084671789993249
 19.12. 19:41  tiktok: eingeplant Do 24.12. 19:30 — folk-06
 19.12. 19:41  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
+19.12. 20:11  youtube: veröffentlicht — terafab-3  https://www.youtube.com/shorts/Syk-g3-wfF0
+19.12. 20:11  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
 ```
 
 ---
 Das Auffüllen läuft alle 30 Minuten als GitHub-Action (`autopost/cloud.py`, Version 2.6), auch wenn der PC aus ist.
-Zuletzt bestätigter Lauf: Sa 19.12. 19:41 <!-- puls 2026-12-19T18:41:09.000Z -->
+Zuletzt bestätigter Lauf: Sa 19.12. 20:11 <!-- puls 2026-12-19T19:11:06.000Z -->
