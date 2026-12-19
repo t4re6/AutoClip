@@ -1667,9 +1667,9 @@
     "url": "https://tiktok.com/@usert4re69298394883925/video/7718858181887282471"
    },
    "youtube": {
-    "id": "6b257e4344cf8408dadb689f",
+    "id": "6b267457d0c4ec9f2a5bd92b",
     "status": "scheduled",
-    "dueAt": "2026-12-19T12:00:00.000Z"
+    "dueAt": "2026-12-19T19:00:00.000Z"
    }
   },
   "folk-01": {
@@ -1844,7 +1844,7 @@
  },
  "meta": {
   "version": 2,
-  "zeit": "2026-12-19 12:41",
+  "zeit": "2026-12-19 13:11",
   "herkunft": "Umzug vom PC-Script am 04.12.2026",
   "abfrage": "seiten+text+fehler",
   "fehlversuche": {},
@@ -1933,6 +1933,15 @@
     {
      "id": "6b1d40e0e4127730e15ea0e0",
      "dueAt": "2026-12-17T19:00:00.000Z",
+     "status": "error",
+     "fehler": "Tageslimit von Buffer erreicht (1 Posts in 24 Stunden)",
+     "von_selbst": true
+    }
+   ],
+   "terafab-3:youtube": [
+    {
+     "id": "6b257e4344cf8408dadb689f",
+     "dueAt": "2026-12-19T12:00:00.000Z",
      "status": "error",
      "fehler": "Tageslimit von Buffer erreicht (1 Posts in 24 Stunden)",
      "von_selbst": true
