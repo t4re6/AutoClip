@@ -1,14 +1,15 @@
 # AutoVideo: Stand
 
-Stand: Sa 19.12.2026 12:41 · bei Buffer eingeplant: TikTok 10, YouTube 1 · im Plan warten 46 Clips · reicht bis etwa Sa 16.01.2027
+Stand: Sa 19.12.2026 13:11 · bei Buffer eingeplant: TikTok 10, YouTube 2 · im Plan warten 45 Clips · reicht bis etwa Sa 16.01.2027
 
 ## Fix bei Buffer eingeplant
 
 | Clip | TikTok | YouTube |
 |---|---|---|
-| terafab-3 — Terafab Teil 3/3: 1 Terawatt pro Jahr | – | Sa 19.12. 13:00 |
 | folk-04 — El Dorado Teil 2: es gab ihn wirklich | Sa 19.12. 19:30 | – |
+| terafab-3 — Terafab Teil 3/3: 1 Terawatt pro Jahr | – | Sa 19.12. 20:00 |
 | verschw-07 — Der Logenführer ist 400 Jahre alt | So 20.12. 12:15 | – |
+| smoking-12 — Wie Europa Tabak zur Ware machte | – | So 20.12. 13:00 |
 | crim-05 — Er bricht ein, drinnen wartet eine Axt | So 20.12. 19:30 | – |
 | boring-1 — The Boring Company: Tunnelbohrer fast ohne Menschen | Mo 21.12. 12:15 | – |
 | pick-08 — Warum ist deine Wand nur an manchen Stellen blau | Mo 21.12. 19:30 | – |
@@ -20,10 +21,10 @@ Stand: Sa 19.12.2026 12:41 · bei Buffer eingeplant: TikTok 10, YouTube 1 · im 
 
 ## Wartet im Plan
 
-46 Clips. Als Nächstes:
+45 Clips. Als Nächstes:
 
 - TikTok: folk-06, verschw-10, verschw-13, pick-03, crim-06, folk-02, verschw-11, crim-09 …
-- YouTube: smoking-12, smoking-15, folk-01, crim-04, verschw-02, teslasolar-1, teslasolar-2, pick-09 …
+- YouTube: smoking-15, folk-01, crim-04, verschw-02, teslasolar-1, teslasolar-2, pick-09, crim-02 …
 
 ## Zuletzt veröffentlicht
 
@@ -44,16 +45,12 @@ Insgesamt veröffentlicht: TikTok 123, YouTube 109
 
 ## Probleme
 
-- youtube: nur noch 1 Posts geplant, Auffüllen klappt nicht
+- youtube hat terafab-3 abgelehnt: Tageslimit von Buffer erreicht (1 Posts in 24 Stunden)
+- youtube: nur noch 2 Posts geplant, Auffüllen klappt nicht
 
 ## Protokoll
 
 ```
-18.12. 20:11  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
-18.12. 20:41  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
-18.12. 21:11  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
-18.12. 21:41  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
-18.12. 22:11  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
 18.12. 22:41  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
 18.12. 23:11  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
 18.12. 23:41  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
@@ -89,8 +86,13 @@ Insgesamt veröffentlicht: TikTok 123, YouTube 109
 19.12. 12:41  tiktok: veröffentlicht — folk-03  https://tiktok.com/@usert4re69298394883925/video/7720972136785005857
 19.12. 12:41  tiktok: eingeplant Do 24.12. 12:15 — folk-05
 19.12. 12:41  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
+19.12. 13:11  youtube: terafab-3 wird einmal nachgeholt (Tageslimit von Buffer erreicht (1 Posts in 24 Stunden))
+19.12. 13:11  youtube: eingeplant Sa 19.12. 20:00 — terafab-3
+19.12. 13:11  youtube: eingeplant So 20.12. 13:00 — smoking-12
+19.12. 13:11  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
+19.12. 13:11  ACHTUNG: youtube hat terafab-3 abgelehnt: Tageslimit von Buffer erreicht (1 Posts in 24 Stunden)
 ```
 
 ---
 Das Auffüllen läuft alle 30 Minuten als GitHub-Action (`autopost/cloud.py`, Version 2.6), auch wenn der PC aus ist.
-Zuletzt bestätigter Lauf: Sa 19.12. 12:41 <!-- puls 2026-12-19T11:41:05.000Z -->
+Zuletzt bestätigter Lauf: Sa 19.12. 13:11 <!-- puls 2026-12-19T12:11:08.000Z -->
