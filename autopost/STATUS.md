@@ -1,12 +1,11 @@
 # AutoVideo: Stand
 
-Stand: So 20.12.2026 19:41 · bei Buffer eingeplant: TikTok 10, YouTube 2 · im Plan warten 43 Clips · reicht bis etwa Sa 16.01.2027
+Stand: So 20.12.2026 20:11 · bei Buffer eingeplant: TikTok 10, YouTube 1 · im Plan warten 43 Clips · reicht bis etwa Sa 16.01.2027
 
 ## Fix bei Buffer eingeplant
 
 | Clip | TikTok | YouTube |
 |---|---|---|
-| smoking-15 — Gleicher Rauch, andere Welt | – | So 20.12. 20:00 |
 | boring-1 — The Boring Company: Tunnelbohrer fast ohne Menschen | Mo 21.12. 12:15 | – |
 | folk-01 — Der See, der 2000 Menschen tötete | – | Mo 21.12. 13:00 |
 | pick-08 — Warum ist deine Wand nur an manchen Stellen blau | Mo 21.12. 19:30 | – |
@@ -45,14 +44,14 @@ Insgesamt veröffentlicht: TikTok 126, YouTube 110
 
 ## Probleme
 
-- youtube: nur noch 2 Posts geplant, Auffüllen klappt nicht
+- youtube hat smoking-15 abgelehnt: Tageslimit von Buffer erreicht (1 Posts in 24 Stunden)
+- youtube: nur noch 1 Posts geplant, Auffüllen klappt nicht
+- smoking-15 auf YouTube: nicht veröffentlicht (20.12.). Tageslimit von Buffer erreicht (1 Posts in 24 Stunden)
 - smoking-12 auf YouTube: nicht veröffentlicht (20.12.). Tageslimit von Buffer erreicht (1 Posts in 24 Stunden)
 
 ## Protokoll
 
 ```
-20.12. 04:41  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
-20.12. 05:11  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
 20.12. 05:41  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
 20.12. 06:11  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
 20.12. 06:41  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
@@ -91,8 +90,10 @@ Insgesamt veröffentlicht: TikTok 126, YouTube 110
 20.12. 19:41  tiktok: veröffentlicht — crim-05  https://tiktok.com/@usert4re69298394883925/video/7721455899591675169
 20.12. 19:41  tiktok: eingeplant Fr 25.12. 19:30 — verschw-13
 20.12. 19:41  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
+20.12. 20:11  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
+20.12. 20:11  ACHTUNG: youtube hat smoking-15 abgelehnt: Tageslimit von Buffer erreicht (1 Posts in 24 Stunden)
 ```
 
 ---
 Das Auffüllen läuft alle 30 Minuten als GitHub-Action (`autopost/cloud.py`, Version 2.6), auch wenn der PC aus ist.
-Zuletzt bestätigter Lauf: So 20.12. 19:41 <!-- puls 2026-12-20T18:41:05.000Z -->
+Zuletzt bestätigter Lauf: So 20.12. 20:11 <!-- puls 2026-12-20T19:11:04.000Z -->
