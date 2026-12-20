@@ -1,14 +1,15 @@
 # AutoVideo: Stand
 
-Stand: So 20.12.2026 12:41 · bei Buffer eingeplant: TikTok 10, YouTube 1 · im Plan warten 45 Clips · reicht bis etwa So 17.01.2027
+Stand: So 20.12.2026 13:11 · bei Buffer eingeplant: TikTok 10, YouTube 2 · im Plan warten 43 Clips · reicht bis etwa Sa 16.01.2027
 
 ## Fix bei Buffer eingeplant
 
 | Clip | TikTok | YouTube |
 |---|---|---|
-| smoking-12 — Wie Europa Tabak zur Ware machte | – | So 20.12. 13:00 |
 | crim-05 — Er bricht ein, drinnen wartet eine Axt | So 20.12. 19:30 | – |
+| smoking-15 — Gleicher Rauch, andere Welt | – | So 20.12. 20:00 |
 | boring-1 — The Boring Company: Tunnelbohrer fast ohne Menschen | Mo 21.12. 12:15 | – |
+| folk-01 — Der See, der 2000 Menschen tötete | – | Mo 21.12. 13:00 |
 | pick-08 — Warum ist deine Wand nur an manchen Stellen blau | Mo 21.12. 19:30 | – |
 | folk-07 — Der Riesenadler, der Menschen jagte | Di 22.12. 12:15 | – |
 | verschw-09 — Einweihung im Wald am Bodensee | Di 22.12. 19:30 | – |
@@ -20,10 +21,10 @@ Stand: So 20.12.2026 12:41 · bei Buffer eingeplant: TikTok 10, YouTube 1 · im 
 
 ## Wartet im Plan
 
-45 Clips. Als Nächstes:
+43 Clips. Als Nächstes:
 
 - TikTok: verschw-13, pick-03, crim-06, folk-02, verschw-11, crim-09, pick-11, crim-08 …
-- YouTube: smoking-15, folk-01, crim-04, verschw-02, teslasolar-1, teslasolar-2, pick-09, crim-02 …
+- YouTube: crim-04, verschw-02, teslasolar-1, teslasolar-2, pick-09, crim-02, verschw-05, starlink-1 …
 
 ## Zuletzt veröffentlicht
 
@@ -44,15 +45,13 @@ Insgesamt veröffentlicht: TikTok 125, YouTube 110
 
 ## Probleme
 
-- youtube: nur noch 1 Posts geplant, Auffüllen klappt nicht
+- youtube hat smoking-12 abgelehnt: Tageslimit von Buffer erreicht (1 Posts in 24 Stunden)
+- youtube: nur noch 2 Posts geplant, Auffüllen klappt nicht
+- smoking-12 auf YouTube: nicht veröffentlicht (20.12.). Tageslimit von Buffer erreicht (1 Posts in 24 Stunden)
 
 ## Protokoll
 
 ```
-19.12. 20:11  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
-19.12. 20:41  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
-19.12. 21:11  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
-19.12. 21:41  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
 19.12. 22:11  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
 19.12. 22:41  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
 19.12. 23:11  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
@@ -89,8 +88,12 @@ Insgesamt veröffentlicht: TikTok 125, YouTube 110
 20.12. 12:41  tiktok: veröffentlicht — verschw-07  https://tiktok.com/@usert4re69298394883925/video/7721343245891931431
 20.12. 12:41  tiktok: eingeplant Fr 25.12. 12:15 — verschw-10
 20.12. 12:41  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
+20.12. 13:11  youtube: eingeplant So 20.12. 20:00 — smoking-15
+20.12. 13:11  youtube: eingeplant Mo 21.12. 13:00 — folk-01
+20.12. 13:11  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
+20.12. 13:11  ACHTUNG: youtube hat smoking-12 abgelehnt: Tageslimit von Buffer erreicht (1 Posts in 24 Stunden)
 ```
 
 ---
 Das Auffüllen läuft alle 30 Minuten als GitHub-Action (`autopost/cloud.py`, Version 2.6), auch wenn der PC aus ist.
-Zuletzt bestätigter Lauf: So 20.12. 12:41 <!-- puls 2026-12-20T11:41:05.000Z -->
+Zuletzt bestätigter Lauf: So 20.12. 13:11 <!-- puls 2026-12-20T12:11:08.000Z -->
