@@ -1820,8 +1820,10 @@
   "boring-1": {
    "tiktok": {
     "id": "6b2278cfb0e87a7d3af6f729",
-    "status": "scheduled",
-    "dueAt": "2026-12-21T11:15:00.000Z"
+    "status": "sent",
+    "dueAt": "2026-12-21T11:15:00.000Z",
+    "sentAt": "2026-12-21T11:17:00.195Z",
+    "url": "https://tiktok.com/@usert4re69298394883925/video/7721714369108675873"
    }
   },
   "pick-08": {
@@ -1886,11 +1888,18 @@
     "status": "scheduled",
     "dueAt": "2026-12-25T18:30:00.000Z"
    }
+  },
+  "pick-03": {
+   "tiktok": {
+    "id": "6b29104e5697d6cc9212db35",
+    "status": "scheduled",
+    "dueAt": "2026-12-26T11:15:00.000Z"
+   }
   }
  },
  "meta": {
   "version": 2,
-  "zeit": "2026-12-21 00:11",
+  "zeit": "2026-12-21 12:41",
   "herkunft": "Umzug vom PC-Script am 04.12.2026",
   "abfrage": "seiten+text+fehler",
   "fehlversuche": {},
