@@ -1696,8 +1696,10 @@
    },
    "youtube": {
     "id": "6b27c5d9ba690c34a1430953",
-    "status": "scheduled",
-    "dueAt": "2026-12-21T12:00:00.000Z"
+    "status": "sent",
+    "dueAt": "2026-12-21T12:00:00.000Z",
+    "sentAt": "2026-12-21T12:03:39.147Z",
+    "url": "https://www.youtube.com/shorts/QzlRFrpXt-Q"
    }
   },
   "crim-04": {
@@ -1899,7 +1901,7 @@
  },
  "meta": {
   "version": 2,
-  "zeit": "2026-12-21 12:41",
+  "zeit": "2026-12-21 13:11",
   "herkunft": "Umzug vom PC-Script am 04.12.2026",
   "abfrage": "seiten+text+fehler",
   "fehlversuche": {},
