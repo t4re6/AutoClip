@@ -1831,8 +1831,10 @@
   "pick-08": {
    "tiktok": {
     "id": "6b22db4166d9ce9af4cef908",
-    "status": "scheduled",
-    "dueAt": "2026-12-21T18:30:00.000Z"
+    "status": "sent",
+    "dueAt": "2026-12-21T18:30:00.000Z",
+    "sentAt": "2026-12-21T18:33:42.452Z",
+    "url": "https://tiktok.com/@usert4re69298394883925/video/7721827097047747873"
    }
   },
   "folk-07": {
@@ -1897,11 +1899,18 @@
     "status": "scheduled",
     "dueAt": "2026-12-26T11:15:00.000Z"
    }
+  },
+  "crim-06": {
+   "tiktok": {
+    "id": "6b2972c0559f09b033cb3fcd",
+    "status": "scheduled",
+    "dueAt": "2026-12-26T18:30:00.000Z"
+   }
   }
  },
  "meta": {
   "version": 2,
-  "zeit": "2026-12-21 13:11",
+  "zeit": "2026-12-21 19:41",
   "herkunft": "Umzug vom PC-Script am 04.12.2026",
   "abfrage": "seiten+text+fehler",
   "fehlversuche": {},
