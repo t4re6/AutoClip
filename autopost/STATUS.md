@@ -1,12 +1,11 @@
 # AutoVideo: Stand
 
-Stand: Di 22.12.2026 00:11 · bei Buffer eingeplant: TikTok 10, YouTube 1 · im Plan warten 42 Clips · reicht bis etwa Sa 16.01.2027
+Stand: Di 22.12.2026 12:41 · bei Buffer eingeplant: TikTok 10, YouTube 1 · im Plan warten 42 Clips · reicht bis etwa So 17.01.2027
 
 ## Fix bei Buffer eingeplant
 
 | Clip | TikTok | YouTube |
 |---|---|---|
-| folk-07 — Der Riesenadler, der Menschen jagte | Di 22.12. 12:15 | – |
 | crim-04 — Überfall im McDonald's voller Elitepolizisten | – | Di 22.12. 13:00 |
 | verschw-09 — Einweihung im Wald am Bodensee | Di 22.12. 19:30 | – |
 | crim-07 — Laptop geklaut von einem Hacker | Mi 23.12. 12:15 | – |
@@ -17,16 +16,18 @@ Stand: Di 22.12.2026 00:11 · bei Buffer eingeplant: TikTok 10, YouTube 1 · im 
 | verschw-13 — Der Dämon zeigt sich (Teil 2/2) | Fr 25.12. 19:30 | – |
 | pick-03 — Profilbild-Check vor der Kamera | Sa 26.12. 12:15 | – |
 | crim-06 — Er klaut eine Tasche, drin ist eine Giftschlange | Sa 26.12. 19:30 | – |
+| folk-02 — Der Feuerteufel aus der Sonne | So 27.12. 12:15 | – |
 
 ## Wartet im Plan
 
 42 Clips. Als Nächstes:
 
-- TikTok: folk-02, verschw-11, crim-09, pick-11, crim-08, folk-08, paradox-32, paradox-33 …
+- TikTok: verschw-11, crim-09, pick-11, crim-08, folk-08, paradox-32, paradox-33, paradox-34 …
 - YouTube: verschw-02, teslasolar-1, teslasolar-2, pick-09, crim-02, verschw-05, starlink-1, starlink-2 …
 
 ## Zuletzt veröffentlicht
 
+- Di 22.12. 12:15 · folk-07 — Der Riesenadler, der Menschen jagte · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7722085401309089063) · YouTube: offen
 - Mo 21.12. 19:30 · pick-08 — Warum ist deine Wand nur an manchen Stellen blau · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7721827097047747873) · YouTube: offen
 - Mo 21.12. 13:00 · folk-01 — Der See, der 2000 Menschen tötete · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7719116745985838369) · [YouTube](https://www.youtube.com/shorts/QzlRFrpXt-Q)
 - Mo 21.12. 12:15 · boring-1 — The Boring Company: Tunnelbohrer fast ohne Menschen · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7721714369108675873) · YouTube: offen
@@ -38,9 +39,8 @@ Stand: Di 22.12.2026 00:11 · bei Buffer eingeplant: TikTok 10, YouTube 1 · im 
 - Fr 18.12. 19:30 · starlink-2 — Starlink Teil 2/2 · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7720713847979445543) · YouTube: offen
 - Fr 18.12. 13:00 · terafab-2 — Terafab Teil 2/3: alles unter einem Dach · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7718745664707923239) · [YouTube](https://www.youtube.com/shorts/joLxgHuNpa8)
 - Fr 18.12. 12:15 · starlink-1 — Starlink Teil 1/2 · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7720601095780781351) · YouTube: offen
-- Do 17.12. 19:30 · verschw-05 — Marli «gesteht» die Rituale · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7720342881046662439) · YouTube: offen
 
-Insgesamt veröffentlicht: TikTok 128, YouTube 111
+Insgesamt veröffentlicht: TikTok 129, YouTube 111
 
 ## Probleme
 
@@ -51,9 +51,6 @@ Insgesamt veröffentlicht: TikTok 128, YouTube 111
 ## Protokoll
 
 ```
-21.12. 19:41  tiktok: eingeplant Sa 26.12. 19:30 — crim-06
-21.12. 19:41  youtube: eingeplant Di 22.12. 13:00 — crim-04
-21.12. 19:41  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
 21.12. 20:11  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
 21.12. 20:41  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
 21.12. 21:11  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
@@ -91,8 +88,11 @@ Insgesamt veröffentlicht: TikTok 128, YouTube 111
 22.12. 11:41  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
 22.12. 11:41  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
 22.12. 12:11  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
+22.12. 12:41  tiktok: veröffentlicht — folk-07  https://tiktok.com/@usert4re69298394883925/video/7722085401309089063
+22.12. 12:41  tiktok: eingeplant So 27.12. 12:15 — folk-02
+22.12. 12:41  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
 ```
 
 ---
 Das Auffüllen läuft alle 30 Minuten als GitHub-Action (`autopost/cloud.py`, Version 2.6), auch wenn der PC aus ist.
-Zuletzt bestätigter Lauf: Di 22.12. 12:11 <!-- puls 2026-12-22T11:11:04.000Z -->
+Zuletzt bestätigter Lauf: Di 22.12. 12:41 <!-- puls 2026-12-22T11:41:09.000Z -->
