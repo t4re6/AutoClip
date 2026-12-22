@@ -1712,8 +1712,10 @@
    },
    "youtube": {
     "id": "6b2972c390c82cff032124c5",
-    "status": "scheduled",
-    "dueAt": "2026-12-22T12:00:00.000Z"
+    "status": "sent",
+    "dueAt": "2026-12-22T12:00:00.000Z",
+    "sentAt": "2026-12-22T12:02:13.338Z",
+    "url": "https://www.youtube.com/shorts/lu9uiNQ1NI0"
    }
   },
   "verschw-02": {
@@ -1924,7 +1926,7 @@
  },
  "meta": {
   "version": 2,
-  "zeit": "2026-12-22 12:41",
+  "zeit": "2026-12-22 13:11",
   "herkunft": "Umzug vom PC-Script am 04.12.2026",
   "abfrage": "seiten+text+fehler",
   "fehlversuche": {},
