@@ -51,7 +51,6 @@ Insgesamt veröffentlicht: TikTok 130, YouTube 112
 ## Protokoll
 
 ```
-22.12. 04:41  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
 22.12. 05:11  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
 22.12. 05:41  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
 22.12. 06:11  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
@@ -91,8 +90,9 @@ Insgesamt veröffentlicht: TikTok 130, YouTube 112
 22.12. 19:41  tiktok: eingeplant So 27.12. 19:30 — verschw-11
 22.12. 19:41  youtube: eingeplant Mi 23.12. 13:00 — verschw-02
 22.12. 19:41  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
+22.12. 20:11  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
 ```
 
 ---
 Das Auffüllen läuft alle 30 Minuten als GitHub-Action (`autopost/cloud.py`, Version 2.6), auch wenn der PC aus ist.
-Zuletzt bestätigter Lauf: Di 22.12. 19:41 <!-- puls 2026-12-22T18:41:13.000Z -->
+Zuletzt bestätigter Lauf: Di 22.12. 20:11 <!-- puls 2026-12-22T19:11:07.000Z -->
