@@ -1725,6 +1725,11 @@
     "dueAt": "2026-12-15T11:15:00.000Z",
     "sentAt": "2026-12-15T11:17:10.405Z",
     "url": "https://tiktok.com/@usert4re69298394883925/video/7719487863103950119"
+   },
+   "youtube": {
+    "id": "6b2ac444411dac8c342e914e",
+    "status": "scheduled",
+    "dueAt": "2026-12-23T12:00:00.000Z"
    }
   },
   "teslasolar-1": {
