@@ -1,12 +1,11 @@
 # AutoVideo: Stand
 
-Stand: Mi 23.12.2026 12:41 · bei Buffer eingeplant: TikTok 10, YouTube 1 · im Plan warten 41 Clips · reicht bis etwa Mo 18.01.2027
+Stand: Mi 23.12.2026 13:11 · bei Buffer eingeplant: TikTok 10, YouTube 0 · im Plan warten 41 Clips · reicht bis etwa Mo 18.01.2027
 
 ## Fix bei Buffer eingeplant
 
 | Clip | TikTok | YouTube |
 |---|---|---|
-| verschw-02 — Wie viele Dämonen sind in dir? | – | Mi 23.12. 13:00 |
 | crim-03 — Der Dieb, der sein Leben live hochlud | Mi 23.12. 19:30 | – |
 | folk-05 — Crater Lake Teil 1: zwei Götter zerstören einen Berg | Do 24.12. 12:15 | – |
 | folk-06 — Crater Lake Teil 2: die Legende war wahr | Do 24.12. 19:30 | – |
@@ -27,6 +26,7 @@ Stand: Mi 23.12.2026 12:41 · bei Buffer eingeplant: TikTok 10, YouTube 1 · im 
 
 ## Zuletzt veröffentlicht
 
+- Mi 23.12. 13:00 · verschw-02 — Wie viele Dämonen sind in dir? · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7719487863103950119) · [YouTube](https://www.youtube.com/shorts/imTl3Lanx1c)
 - Mi 23.12. 12:15 · crim-07 — Laptop geklaut von einem Hacker · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7722456507958234401) · YouTube: offen
 - Di 22.12. 19:30 · verschw-09 — Einweihung im Wald am Bodensee · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7722198021848567079) · YouTube: offen
 - Di 22.12. 13:00 · crim-04 — Überfall im McDonald's voller Elitepolizisten · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7719229472033049889) · [YouTube](https://www.youtube.com/shorts/lu9uiNQ1NI0)
@@ -38,21 +38,18 @@ Stand: Mi 23.12.2026 12:41 · bei Buffer eingeplant: TikTok 10, YouTube 1 · im 
 - So 20.12. 12:15 · verschw-07 — Der Logenführer ist 400 Jahre alt · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7721343245891931431) · YouTube: offen
 - Sa 19.12. 20:00 · terafab-3 — Terafab Teil 3/3: 1 Terawatt pro Jahr · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7718858181887282471) · [YouTube](https://www.youtube.com/shorts/Syk-g3-wfF0)
 - Sa 19.12. 19:30 · folk-04 — El Dorado Teil 2: es gab ihn wirklich · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7721084671789993249) · YouTube: offen
-- Sa 19.12. 12:15 · folk-03 — El Dorado Teil 1: die Jagd nach dem Goldmann · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7720972136785005857) · YouTube: offen
 
-Insgesamt veröffentlicht: TikTok 131, YouTube 112
+Insgesamt veröffentlicht: TikTok 131, YouTube 113
 
 ## Probleme
 
-- youtube: nur noch 1 Posts geplant, Auffüllen klappt nicht
+- youtube: nur noch 0 Posts geplant, Auffüllen klappt nicht
 - smoking-15 auf YouTube: nicht veröffentlicht (20.12.). Tageslimit von Buffer erreicht (1 Posts in 24 Stunden)
 - smoking-12 auf YouTube: nicht veröffentlicht (20.12.). Tageslimit von Buffer erreicht (1 Posts in 24 Stunden)
 
 ## Protokoll
 
 ```
-22.12. 20:11  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
-22.12. 20:41  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
 22.12. 21:11  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
 22.12. 21:41  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
 22.12. 22:11  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
@@ -91,8 +88,10 @@ Insgesamt veröffentlicht: TikTok 131, YouTube 112
 23.12. 12:41  tiktok: veröffentlicht — crim-07  https://tiktok.com/@usert4re69298394883925/video/7722456507958234401
 23.12. 12:41  tiktok: eingeplant Mo 28.12. 12:15 — crim-09
 23.12. 12:41  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
+23.12. 13:11  youtube: veröffentlicht — verschw-02  https://www.youtube.com/shorts/imTl3Lanx1c
+23.12. 13:11  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
 ```
 
 ---
 Das Auffüllen läuft alle 30 Minuten als GitHub-Action (`autopost/cloud.py`, Version 2.6), auch wenn der PC aus ist.
-Zuletzt bestätigter Lauf: Mi 23.12. 12:41 <!-- puls 2026-12-23T11:41:09.000Z -->
+Zuletzt bestätigter Lauf: Mi 23.12. 13:11 <!-- puls 2026-12-23T12:11:06.000Z -->
