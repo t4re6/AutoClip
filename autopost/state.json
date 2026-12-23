@@ -1728,8 +1728,10 @@
    },
    "youtube": {
     "id": "6b2ac444411dac8c342e914e",
-    "status": "scheduled",
-    "dueAt": "2026-12-23T12:00:00.000Z"
+    "status": "sent",
+    "dueAt": "2026-12-23T12:00:00.000Z",
+    "sentAt": "2026-12-23T12:02:35.502Z",
+    "url": "https://www.youtube.com/shorts/imTl3Lanx1c"
    }
   },
   "teslasolar-1": {
@@ -1949,7 +1951,7 @@
  },
  "meta": {
   "version": 2,
-  "zeit": "2026-12-23 12:41",
+  "zeit": "2026-12-23 13:11",
   "herkunft": "Umzug vom PC-Script am 04.12.2026",
   "abfrage": "seiten+text+fehler",
   "fehlversuche": {},
