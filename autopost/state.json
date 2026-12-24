@@ -1757,6 +1757,11 @@
     "dueAt": "2026-12-16T11:15:00.000Z",
     "sentAt": "2026-12-16T11:17:26.185Z",
     "url": "https://tiktok.com/@usert4re69298394883925/video/7719859052519443745"
+   },
+   "youtube": {
+    "id": "6b2d6743bc1a406ff0b764c3",
+    "status": "scheduled",
+    "dueAt": "2026-12-25T12:00:00.000Z"
    }
   },
   "pick-09": {
