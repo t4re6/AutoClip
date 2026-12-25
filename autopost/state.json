@@ -1990,7 +1990,7 @@
  },
  "meta": {
   "version": 2,
-  "zeit": "2026-12-25 00:11",
+  "zeit": "2026-12-25 10:41",
   "herkunft": "Umzug vom PC-Script am 04.12.2026",
   "abfrage": "seiten+text+fehler",
   "fehlversuche": {},
@@ -1999,7 +1999,8 @@
    "error:smoking-15:youtube": "2026-12-20",
    "error:terafab-2:youtube": "2026-12-17",
    "vorrat:youtube": "2026-12-25",
-   "error:terafab-3:youtube": "2026-12-19"
+   "error:terafab-3:youtube": "2026-12-19",
+   "fehlend": "2026-12-25"
   },
   "umgeplant": {
    "youtube": {
