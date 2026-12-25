@@ -1,13 +1,13 @@
 # AutoVideo: Stand
 
-Stand: Fr 25.12.2026 13:11 · bei Buffer eingeplant: TikTok 10, YouTube 0 · im Plan warten 39 Clips · reicht bis etwa Di 19.01.2027
+Stand: Fr 25.12.2026 19:41 · bei Buffer eingeplant: TikTok 10, YouTube 1 · im Plan warten 38 Clips · reicht bis etwa Mo 18.01.2027
 
 ## Fix bei Buffer eingeplant
 
 | Clip | TikTok | YouTube |
 |---|---|---|
-| verschw-13 — Der Dämon zeigt sich (Teil 2/2) | Fr 25.12. 19:30 | – |
 | pick-03 — Profilbild-Check vor der Kamera | Sa 26.12. 12:15 | – |
+| pick-09 — Scheiss auf Klamotten, kauf dir mal ein Möbel | – | Sa 26.12. 13:00 |
 | crim-06 — Er klaut eine Tasche, drin ist eine Giftschlange | Sa 26.12. 19:30 | – |
 | folk-02 — Der Feuerteufel aus der Sonne | So 27.12. 12:15 | – |
 | verschw-11 — «Das ist absolute Show» | So 27.12. 19:30 | – |
@@ -16,16 +16,18 @@ Stand: Fr 25.12.2026 13:11 · bei Buffer eingeplant: TikTok 10, YouTube 0 · im 
 | crim-08 — Er greift einen 72-Jährigen an. Fehler. | Di 29.12. 12:15 | – |
 | folk-08 — Das versunkene Land unter der Nordsee | Di 29.12. 19:30 | – |
 | paradox-32 — Denk nicht an einen rosa Elefanten | Mi 30.12. 12:15 | – |
+| paradox-33 — Das Auswahl-Paradoxon | Mi 30.12. 19:30 | – |
 
 ## Wartet im Plan
 
-39 Clips. Als Nächstes:
+38 Clips. Als Nächstes:
 
-- TikTok: paradox-33, paradox-34, paradox-35, paradox-36, paradox-37, paradox-38, paradox-39, paradox-40 …
-- YouTube: pick-09, crim-02, verschw-05, starlink-1, starlink-2, folk-03, folk-04, verschw-07 …
+- TikTok: paradox-34, paradox-35, paradox-36, paradox-37, paradox-38, paradox-39, paradox-40, paradox-41 …
+- YouTube: crim-02, verschw-05, starlink-1, starlink-2, folk-03, folk-04, verschw-07, crim-05 …
 
 ## Zuletzt veröffentlicht
 
+- Fr 25.12. 19:30 · verschw-13 — Der Dämon zeigt sich (Teil 2/2) · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7723311155287985441) · YouTube: offen
 - Fr 25.12. 13:00 · teslasolar-2 — Tesla-Solarfabrik Teil 2/2 · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7719859052519443745) · [YouTube](https://www.youtube.com/shorts/efsHF-Ue4WM)
 - Fr 25.12. 12:15 · verschw-10 — Zeig mir deinen Dämon (Teil 1/2) · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7723198715585891617) · YouTube: offen
 - Do 24.12. 19:30 · folk-06 — Crater Lake Teil 2: die Legende war wahr · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7722940198409014567) · YouTube: offen
@@ -37,23 +39,18 @@ Stand: Fr 25.12.2026 13:11 · bei Buffer eingeplant: TikTok 10, YouTube 0 · im 
 - Di 22.12. 19:30 · verschw-09 — Einweihung im Wald am Bodensee · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7722198021848567079) · YouTube: offen
 - Di 22.12. 13:00 · crim-04 — Überfall im McDonald's voller Elitepolizisten · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7719229472033049889) · [YouTube](https://www.youtube.com/shorts/lu9uiNQ1NI0)
 - Di 22.12. 12:15 · folk-07 — Der Riesenadler, der Menschen jagte · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7722085401309089063) · YouTube: offen
-- Mo 21.12. 19:30 · pick-08 — Warum ist deine Wand nur an manchen Stellen blau · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7721827097047747873) · YouTube: offen
 
-Insgesamt veröffentlicht: TikTok 135, YouTube 115
+Insgesamt veröffentlicht: TikTok 136, YouTube 115
 
 ## Probleme
 
-- youtube: nur noch 0 Posts geplant, Auffüllen klappt nicht
+- youtube: nur noch 1 Posts geplant, Auffüllen klappt nicht
 - smoking-15 auf YouTube: nicht veröffentlicht (20.12.). Tageslimit von Buffer erreicht (1 Posts in 24 Stunden)
 - smoking-12 auf YouTube: nicht veröffentlicht (20.12.). Tageslimit von Buffer erreicht (1 Posts in 24 Stunden)
 
 ## Protokoll
 
 ```
-25.12. 03:11  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
-25.12. 03:41  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
-25.12. 04:11  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
-25.12. 04:41  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
 25.12. 05:11  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
 25.12. 05:41  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
 25.12. 05:41  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
@@ -90,8 +87,12 @@ Insgesamt veröffentlicht: TikTok 135, YouTube 115
 25.12. 18:11  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
 25.12. 18:41  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
 25.12. 19:11  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
+25.12. 19:41  tiktok: veröffentlicht — verschw-13  https://tiktok.com/@usert4re69298394883925/video/7723311155287985441
+25.12. 19:41  tiktok: eingeplant Mi 30.12. 19:30 — paradox-33
+25.12. 19:41  youtube: eingeplant Sa 26.12. 13:00 — pick-09
+25.12. 19:41  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
 ```
 
 ---
 Das Auffüllen läuft alle 30 Minuten als GitHub-Action (`autopost/cloud.py`, Version 2.6), auch wenn der PC aus ist.
-Zuletzt bestätigter Lauf: Fr 25.12. 19:11 <!-- puls 2026-12-25T18:11:04.000Z -->
+Zuletzt bestätigter Lauf: Fr 25.12. 19:41 <!-- puls 2026-12-25T18:41:09.000Z -->
