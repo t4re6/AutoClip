@@ -1760,8 +1760,10 @@
    },
    "youtube": {
     "id": "6b2d6743bc1a406ff0b764c3",
-    "status": "scheduled",
-    "dueAt": "2026-12-25T12:00:00.000Z"
+    "status": "sent",
+    "dueAt": "2026-12-25T12:00:00.000Z",
+    "sentAt": "2026-12-25T12:02:06.709Z",
+    "url": "https://www.youtube.com/shorts/efsHF-Ue4WM"
    }
   },
   "pick-09": {
@@ -1999,7 +2001,7 @@
  },
  "meta": {
   "version": 2,
-  "zeit": "2026-12-25 12:41",
+  "zeit": "2026-12-25 13:11",
   "herkunft": "Umzug vom PC-Script am 04.12.2026",
   "abfrage": "seiten+text+fehler",
   "fehlversuche": {},
