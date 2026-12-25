@@ -1773,6 +1773,11 @@
     "dueAt": "2026-12-16T18:30:00.000Z",
     "sentAt": "2026-12-16T18:35:06.890Z",
     "url": "https://tiktok.com/@usert4re69298394883925/video/7719971738183814439"
+   },
+   "youtube": {
+    "id": "6b2eb8c13b7750b7eaa96db7",
+    "status": "scheduled",
+    "dueAt": "2026-12-26T12:00:00.000Z"
    }
   },
   "crim-02": {
