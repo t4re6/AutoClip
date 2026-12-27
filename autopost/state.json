@@ -2040,10 +2040,15 @@
  },
  "meta": {
   "version": 2,
-  "zeit": "2026-12-27 00:11",
+  "zeit": "2026-12-27 03:41",
   "herkunft": "Umzug vom PC-Script am 04.12.2026",
   "abfrage": "seiten+text+fehler",
-  "fehlversuche": {},
+  "fehlversuche": {
+   "verschw-05:youtube": {
+    "n": 1,
+    "tag": "2026-12-27"
+   }
+  },
   "alarme": {
    "error:smoking-12:youtube": "2026-12-20",
    "error:smoking-15:youtube": "2026-12-20",
