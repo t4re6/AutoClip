@@ -1805,6 +1805,11 @@
     "dueAt": "2026-12-17T18:30:00.000Z",
     "sentAt": "2026-12-17T18:34:58.307Z",
     "url": "https://tiktok.com/@usert4re69298394883925/video/7720342881046662439"
+   },
+   "youtube": {
+    "id": "6b315bc04276e63d63a69806",
+    "status": "scheduled",
+    "dueAt": "2026-12-28T12:00:00.000Z"
    }
   },
   "starlink-1": {
@@ -2063,12 +2068,7 @@
   "zeit": "2026-12-27 19:41",
   "herkunft": "Umzug vom PC-Script am 04.12.2026",
   "abfrage": "seiten+text+fehler",
-  "fehlversuche": {
-   "verschw-05:youtube": {
-    "n": 1,
-    "tag": "2026-12-27"
-   }
-  },
+  "fehlversuche": {},
   "alarme": {
    "error:smoking-12:youtube": "2026-12-20",
    "error:smoking-15:youtube": "2026-12-20",
