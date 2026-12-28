@@ -1808,8 +1808,10 @@
    },
    "youtube": {
     "id": "6b315bc04276e63d63a69806",
-    "status": "scheduled",
-    "dueAt": "2026-12-28T12:00:00.000Z"
+    "status": "sent",
+    "dueAt": "2026-12-28T12:00:00.000Z",
+    "sentAt": "2026-12-28T12:01:58.724Z",
+    "url": "https://www.youtube.com/shorts/5MO3IFiDWaU"
    }
   },
   "starlink-1": {
@@ -2074,7 +2076,7 @@
  },
  "meta": {
   "version": 2,
-  "zeit": "2026-12-28 12:41",
+  "zeit": "2026-12-28 13:11",
   "herkunft": "Umzug vom PC-Script am 04.12.2026",
   "abfrage": "seiten+text+fehler",
   "fehlversuche": {},
