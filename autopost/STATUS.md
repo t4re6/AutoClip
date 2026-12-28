@@ -1,6 +1,6 @@
 # AutoVideo: Stand
 
-Stand: Mo 28.12.2026 19:41 · bei Buffer eingeplant: TikTok 10, YouTube 1 · im Plan warten 35 Clips · reicht bis etwa Mi 20.01.2027
+Stand: Di 29.12.2026 00:11 · bei Buffer eingeplant: TikTok 10, YouTube 1 · im Plan warten 35 Clips · reicht bis etwa Mi 20.01.2027
 
 ## Fix bei Buffer eingeplant
 
@@ -51,8 +51,6 @@ Insgesamt veröffentlicht: TikTok 142, YouTube 118
 ## Protokoll
 
 ```
-28.12. 08:41  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
-28.12. 09:11  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
 28.12. 09:41  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
 28.12. 10:11  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
 28.12. 10:41  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
@@ -91,8 +89,10 @@ Insgesamt veröffentlicht: TikTok 142, YouTube 118
 28.12. 22:41  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (0). Please consider scheduling this post for another day.)
 28.12. 23:11  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (0). Please consider scheduling this post for another day.)
 28.12. 23:41  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (0). Please consider scheduling this post for another day.)
+29.12. 00:11  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (0). Please consider scheduling this post for another day.)
+29.12. 00:11  ACHTUNG: youtube: nur noch 1 Posts geplant, Auffüllen klappt nicht
 ```
 
 ---
 Das Auffüllen läuft alle 30 Minuten als GitHub-Action (`autopost/cloud.py`, Version 2.6), auch wenn der PC aus ist.
-Zuletzt bestätigter Lauf: Mo 28.12. 23:41 <!-- puls 2026-12-28T22:41:04.000Z -->
+Zuletzt bestätigter Lauf: Di 29.12. 00:11 <!-- puls 2026-12-28T23:11:05.000Z -->
