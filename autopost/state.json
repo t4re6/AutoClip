@@ -1821,6 +1821,11 @@
     "dueAt": "2026-12-18T11:15:00.000Z",
     "sentAt": "2026-12-18T11:17:04.998Z",
     "url": "https://tiktok.com/@usert4re69298394883925/video/7720601095780781351"
+   },
+   "youtube": {
+    "id": "6b32ad42b3ada339867a5fa7",
+    "status": "scheduled",
+    "dueAt": "2026-12-29T12:00:00.000Z"
    }
   },
   "starlink-2": {
