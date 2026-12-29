@@ -1,6 +1,6 @@
 # AutoVideo: Stand
 
-Stand: Di 29.12.2026 00:11 · bei Buffer eingeplant: TikTok 10, YouTube 1 · im Plan warten 35 Clips · reicht bis etwa Mi 20.01.2027
+Stand: Di 29.12.2026 12:11 · bei Buffer eingeplant: TikTok 10, YouTube 1 · im Plan warten 35 Clips · reicht bis etwa Mi 20.01.2027
 
 ## Fix bei Buffer eingeplant
 
@@ -44,15 +44,14 @@ Insgesamt veröffentlicht: TikTok 142, YouTube 118
 
 ## Probleme
 
-- youtube: nur noch 1 Posts geplant, Auffüllen klappt nicht
+- Nur noch 1 Posts auf youtube geplant: starlink-2 liess sich nicht einplanen
+- starlink-2 auf youtube: 1 Fehlversuche beim Einplanen
 - smoking-15 auf YouTube: nicht veröffentlicht (20.12.). Tageslimit von Buffer erreicht (1 Posts in 24 Stunden)
 - smoking-12 auf YouTube: nicht veröffentlicht (20.12.). Tageslimit von Buffer erreicht (1 Posts in 24 Stunden)
 
 ## Protokoll
 
 ```
-28.12. 19:41  tiktok: veröffentlicht — pick-11  https://tiktok.com/@usert4re69298394883925/video/7724424734267542817
-28.12. 19:41  tiktok: eingeplant Sa 02.01. 19:30 — paradox-39
 28.12. 19:41  youtube: eingeplant Di 29.12. 13:00 — starlink-1
 28.12. 19:41  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
 28.12. 20:11  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
@@ -91,8 +90,10 @@ Insgesamt veröffentlicht: TikTok 142, YouTube 118
 29.12. 10:41  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
 29.12. 11:11  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
 29.12. 11:41  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
+29.12. 12:11  youtube: konnte starlink-2 nicht einplanen (1. Versuch): InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
+29.12. 12:11  ACHTUNG: Nur noch 1 Posts auf youtube geplant: starlink-2 liess sich nicht einplanen
 ```
 
 ---
 Das Auffüllen läuft alle 30 Minuten als GitHub-Action (`autopost/cloud.py`, Version 2.6), auch wenn der PC aus ist.
-Zuletzt bestätigter Lauf: Di 29.12. 11:41 <!-- puls 2026-12-29T10:41:03.000Z -->
+Zuletzt bestätigter Lauf: Di 29.12. 12:11 <!-- puls 2026-12-29T11:11:04.000Z -->
