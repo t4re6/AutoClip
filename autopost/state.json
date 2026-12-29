@@ -2094,7 +2094,7 @@
  },
  "meta": {
   "version": 2,
-  "zeit": "2026-12-29 14:12",
+  "zeit": "2026-12-29 14:41",
   "herkunft": "Umzug vom PC-Script am 04.12.2026",
   "abfrage": "seiten+text+fehler",
   "fehlversuche": {
@@ -2103,131 +2103,131 @@
     "tag": "2026-12-29"
    },
    "starlink-1:youtube": {
-    "n": 4,
+    "n": 5,
     "tag": "2026-12-29"
    },
    "folk-03:youtube": {
-    "n": 4,
+    "n": 5,
     "tag": "2026-12-29"
    },
    "verschw-07:youtube": {
-    "n": 4,
+    "n": 5,
     "tag": "2026-12-29"
    },
    "crim-05:youtube": {
-    "n": 4,
+    "n": 5,
     "tag": "2026-12-29"
    },
    "boring-1:youtube": {
-    "n": 4,
+    "n": 5,
     "tag": "2026-12-29"
    },
    "pick-08:youtube": {
-    "n": 4,
+    "n": 5,
     "tag": "2026-12-29"
    },
    "folk-07:youtube": {
-    "n": 4,
+    "n": 5,
     "tag": "2026-12-29"
    },
    "verschw-09:youtube": {
-    "n": 4,
+    "n": 5,
     "tag": "2026-12-29"
    },
    "crim-07:youtube": {
-    "n": 4,
+    "n": 5,
     "tag": "2026-12-29"
    },
    "crim-03:youtube": {
-    "n": 4,
+    "n": 5,
     "tag": "2026-12-29"
    },
    "folk-05:youtube": {
-    "n": 4,
+    "n": 5,
     "tag": "2026-12-29"
    },
    "verschw-10:youtube": {
-    "n": 4,
+    "n": 5,
     "tag": "2026-12-29"
    },
    "pick-03:youtube": {
-    "n": 4,
+    "n": 5,
     "tag": "2026-12-29"
    },
    "crim-06:youtube": {
-    "n": 4,
+    "n": 5,
     "tag": "2026-12-29"
    },
    "folk-02:youtube": {
-    "n": 4,
+    "n": 5,
     "tag": "2026-12-29"
    },
    "verschw-11:youtube": {
-    "n": 4,
+    "n": 5,
     "tag": "2026-12-29"
    },
    "crim-09:youtube": {
-    "n": 4,
+    "n": 5,
     "tag": "2026-12-29"
    },
    "pick-11:youtube": {
-    "n": 4,
+    "n": 5,
     "tag": "2026-12-29"
    },
    "crim-08:youtube": {
-    "n": 4,
+    "n": 5,
     "tag": "2026-12-29"
    },
    "folk-08:youtube": {
-    "n": 4,
+    "n": 5,
     "tag": "2026-12-29"
    },
    "paradox-32:youtube": {
-    "n": 4,
+    "n": 5,
     "tag": "2026-12-29"
    },
    "paradox-33:youtube": {
-    "n": 4,
+    "n": 5,
     "tag": "2026-12-29"
    },
    "paradox-34:youtube": {
-    "n": 4,
+    "n": 5,
     "tag": "2026-12-29"
    },
    "paradox-35:youtube": {
-    "n": 4,
+    "n": 5,
     "tag": "2026-12-29"
    },
    "paradox-36:youtube": {
-    "n": 4,
+    "n": 5,
     "tag": "2026-12-29"
    },
    "paradox-37:youtube": {
-    "n": 4,
+    "n": 5,
     "tag": "2026-12-29"
    },
    "paradox-38:youtube": {
-    "n": 4,
+    "n": 5,
     "tag": "2026-12-29"
    },
    "paradox-39:youtube": {
-    "n": 4,
+    "n": 5,
     "tag": "2026-12-29"
    },
    "paradox-40:youtube": {
-    "n": 4,
+    "n": 5,
     "tag": "2026-12-29"
    },
    "paradox-41:youtube": {
-    "n": 4,
+    "n": 5,
     "tag": "2026-12-29"
    },
    "paradox-42:youtube": {
-    "n": 4,
+    "n": 5,
     "tag": "2026-12-29"
    },
    "paradox-43:youtube": {
-    "n": 4,
+    "n": 5,
     "tag": "2026-12-29"
    }
   },
@@ -2239,7 +2239,39 @@
    "error:terafab-3:youtube": "2026-12-19",
    "fehlend": "2026-12-27",
    "blockiert:starlink-2": "2026-12-29",
-   "error:starlink-1:youtube": "2026-12-29"
+   "error:starlink-1:youtube": "2026-12-29",
+   "abgelehnt:starlink-1:youtube": "2026-12-29",
+   "abgelehnt:folk-03:youtube": "2026-12-29",
+   "abgelehnt:verschw-07:youtube": "2026-12-29",
+   "abgelehnt:crim-05:youtube": "2026-12-29",
+   "abgelehnt:boring-1:youtube": "2026-12-29",
+   "abgelehnt:pick-08:youtube": "2026-12-29",
+   "abgelehnt:folk-07:youtube": "2026-12-29",
+   "abgelehnt:verschw-09:youtube": "2026-12-29",
+   "abgelehnt:crim-07:youtube": "2026-12-29",
+   "abgelehnt:crim-03:youtube": "2026-12-29",
+   "abgelehnt:folk-05:youtube": "2026-12-29",
+   "abgelehnt:verschw-10:youtube": "2026-12-29",
+   "abgelehnt:pick-03:youtube": "2026-12-29",
+   "abgelehnt:crim-06:youtube": "2026-12-29",
+   "abgelehnt:folk-02:youtube": "2026-12-29",
+   "abgelehnt:verschw-11:youtube": "2026-12-29",
+   "abgelehnt:crim-09:youtube": "2026-12-29",
+   "abgelehnt:pick-11:youtube": "2026-12-29",
+   "abgelehnt:crim-08:youtube": "2026-12-29",
+   "abgelehnt:folk-08:youtube": "2026-12-29",
+   "abgelehnt:paradox-32:youtube": "2026-12-29",
+   "abgelehnt:paradox-33:youtube": "2026-12-29",
+   "abgelehnt:paradox-34:youtube": "2026-12-29",
+   "abgelehnt:paradox-35:youtube": "2026-12-29",
+   "abgelehnt:paradox-36:youtube": "2026-12-29",
+   "abgelehnt:paradox-37:youtube": "2026-12-29",
+   "abgelehnt:paradox-38:youtube": "2026-12-29",
+   "abgelehnt:paradox-39:youtube": "2026-12-29",
+   "abgelehnt:paradox-40:youtube": "2026-12-29",
+   "abgelehnt:paradox-41:youtube": "2026-12-29",
+   "abgelehnt:paradox-42:youtube": "2026-12-29",
+   "abgelehnt:paradox-43:youtube": "2026-12-29"
   },
   "umgeplant": {
    "youtube": {
