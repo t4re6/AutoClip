@@ -1,6 +1,6 @@
 # AutoVideo: Stand
 
-Stand: Di 29.12.2026 14:11 · bei Buffer eingeplant: TikTok 10, YouTube 0 · im Plan warten 36 Clips · reicht bis etwa Do 21.01.2027
+Stand: Di 29.12.2026 14:12 · bei Buffer eingeplant: TikTok 10, YouTube 0 · im Plan warten 36 Clips · reicht bis etwa Do 21.01.2027
 
 ## Fix bei Buffer eingeplant
 
@@ -45,76 +45,44 @@ Insgesamt veröffentlicht: TikTok 143, YouTube 118
 
 - youtube: nur noch 0 Posts geplant, Auffüllen klappt nicht
 - starlink-2 auf youtube: 2 Fehlversuche beim Einplanen
-- starlink-1 auf youtube: 3 Fehlversuche beim Einplanen
-- folk-03 auf youtube: 3 Fehlversuche beim Einplanen
-- verschw-07 auf youtube: 3 Fehlversuche beim Einplanen
-- crim-05 auf youtube: 3 Fehlversuche beim Einplanen
-- boring-1 auf youtube: 3 Fehlversuche beim Einplanen
-- pick-08 auf youtube: 3 Fehlversuche beim Einplanen
-- folk-07 auf youtube: 3 Fehlversuche beim Einplanen
-- verschw-09 auf youtube: 3 Fehlversuche beim Einplanen
-- crim-07 auf youtube: 3 Fehlversuche beim Einplanen
-- crim-03 auf youtube: 3 Fehlversuche beim Einplanen
-- folk-05 auf youtube: 3 Fehlversuche beim Einplanen
-- verschw-10 auf youtube: 3 Fehlversuche beim Einplanen
-- pick-03 auf youtube: 3 Fehlversuche beim Einplanen
-- crim-06 auf youtube: 3 Fehlversuche beim Einplanen
-- folk-02 auf youtube: 3 Fehlversuche beim Einplanen
-- verschw-11 auf youtube: 3 Fehlversuche beim Einplanen
-- crim-09 auf youtube: 3 Fehlversuche beim Einplanen
-- pick-11 auf youtube: 3 Fehlversuche beim Einplanen
-- crim-08 auf youtube: 3 Fehlversuche beim Einplanen
-- folk-08 auf youtube: 3 Fehlversuche beim Einplanen
-- paradox-32 auf youtube: 3 Fehlversuche beim Einplanen
-- paradox-33 auf youtube: 3 Fehlversuche beim Einplanen
-- paradox-34 auf youtube: 3 Fehlversuche beim Einplanen
-- paradox-35 auf youtube: 3 Fehlversuche beim Einplanen
-- paradox-36 auf youtube: 3 Fehlversuche beim Einplanen
-- paradox-37 auf youtube: 3 Fehlversuche beim Einplanen
-- paradox-38 auf youtube: 3 Fehlversuche beim Einplanen
-- paradox-39 auf youtube: 3 Fehlversuche beim Einplanen
-- paradox-40 auf youtube: 3 Fehlversuche beim Einplanen
-- paradox-41 auf youtube: 3 Fehlversuche beim Einplanen
-- paradox-42 auf youtube: 3 Fehlversuche beim Einplanen
-- paradox-43 auf youtube: 3 Fehlversuche beim Einplanen
+- starlink-1 auf youtube: 4 Fehlversuche beim Einplanen
+- folk-03 auf youtube: 4 Fehlversuche beim Einplanen
+- verschw-07 auf youtube: 4 Fehlversuche beim Einplanen
+- crim-05 auf youtube: 4 Fehlversuche beim Einplanen
+- boring-1 auf youtube: 4 Fehlversuche beim Einplanen
+- pick-08 auf youtube: 4 Fehlversuche beim Einplanen
+- folk-07 auf youtube: 4 Fehlversuche beim Einplanen
+- verschw-09 auf youtube: 4 Fehlversuche beim Einplanen
+- crim-07 auf youtube: 4 Fehlversuche beim Einplanen
+- crim-03 auf youtube: 4 Fehlversuche beim Einplanen
+- folk-05 auf youtube: 4 Fehlversuche beim Einplanen
+- verschw-10 auf youtube: 4 Fehlversuche beim Einplanen
+- pick-03 auf youtube: 4 Fehlversuche beim Einplanen
+- crim-06 auf youtube: 4 Fehlversuche beim Einplanen
+- folk-02 auf youtube: 4 Fehlversuche beim Einplanen
+- verschw-11 auf youtube: 4 Fehlversuche beim Einplanen
+- crim-09 auf youtube: 4 Fehlversuche beim Einplanen
+- pick-11 auf youtube: 4 Fehlversuche beim Einplanen
+- crim-08 auf youtube: 4 Fehlversuche beim Einplanen
+- folk-08 auf youtube: 4 Fehlversuche beim Einplanen
+- paradox-32 auf youtube: 4 Fehlversuche beim Einplanen
+- paradox-33 auf youtube: 4 Fehlversuche beim Einplanen
+- paradox-34 auf youtube: 4 Fehlversuche beim Einplanen
+- paradox-35 auf youtube: 4 Fehlversuche beim Einplanen
+- paradox-36 auf youtube: 4 Fehlversuche beim Einplanen
+- paradox-37 auf youtube: 4 Fehlversuche beim Einplanen
+- paradox-38 auf youtube: 4 Fehlversuche beim Einplanen
+- paradox-39 auf youtube: 4 Fehlversuche beim Einplanen
+- paradox-40 auf youtube: 4 Fehlversuche beim Einplanen
+- paradox-41 auf youtube: 4 Fehlversuche beim Einplanen
+- paradox-42 auf youtube: 4 Fehlversuche beim Einplanen
+- paradox-43 auf youtube: 4 Fehlversuche beim Einplanen
 - smoking-15 auf YouTube: nicht veröffentlicht (20.12.). Tageslimit von Buffer erreicht (1 Posts in 24 Stunden)
 - smoking-12 auf YouTube: nicht veröffentlicht (20.12.). Tageslimit von Buffer erreicht (1 Posts in 24 Stunden)
 
 ## Protokoll
 
 ```
-29.12. 13:41  youtube: konnte paradox-36 nicht einplanen (2. Versuch): InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
-29.12. 13:41  youtube: konnte paradox-37 nicht einplanen (2. Versuch): InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
-29.12. 13:41  youtube: konnte paradox-38 nicht einplanen (2. Versuch): InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
-29.12. 13:41  youtube: konnte paradox-39 nicht einplanen (2. Versuch): InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
-29.12. 13:41  youtube: konnte paradox-40 nicht einplanen (2. Versuch): InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
-29.12. 13:41  youtube: konnte paradox-41 nicht einplanen (2. Versuch): InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
-29.12. 13:41  youtube: konnte paradox-42 nicht einplanen (2. Versuch): InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
-29.12. 13:41  youtube: konnte paradox-43 nicht einplanen (2. Versuch): InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
-29.12. 14:11  youtube: konnte starlink-1 nicht einplanen (3. Versuch): InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
-29.12. 14:11  youtube: konnte folk-03 nicht einplanen (3. Versuch): InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
-29.12. 14:11  youtube: konnte verschw-07 nicht einplanen (3. Versuch): InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
-29.12. 14:11  youtube: konnte crim-05 nicht einplanen (3. Versuch): InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
-29.12. 14:11  youtube: konnte boring-1 nicht einplanen (3. Versuch): InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
-29.12. 14:11  youtube: konnte pick-08 nicht einplanen (3. Versuch): InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
-29.12. 14:11  youtube: konnte folk-07 nicht einplanen (3. Versuch): InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
-29.12. 14:11  youtube: konnte verschw-09 nicht einplanen (3. Versuch): InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
-29.12. 14:11  youtube: konnte crim-07 nicht einplanen (3. Versuch): InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
-29.12. 14:11  youtube: konnte crim-03 nicht einplanen (3. Versuch): InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
-29.12. 14:11  youtube: konnte folk-05 nicht einplanen (3. Versuch): InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
-29.12. 14:11  youtube: konnte verschw-10 nicht einplanen (3. Versuch): InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
-29.12. 14:11  youtube: konnte pick-03 nicht einplanen (3. Versuch): InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
-29.12. 14:11  youtube: konnte crim-06 nicht einplanen (3. Versuch): InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
-29.12. 14:11  youtube: konnte folk-02 nicht einplanen (3. Versuch): InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
-29.12. 14:11  youtube: konnte verschw-11 nicht einplanen (3. Versuch): InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
-29.12. 14:11  youtube: konnte crim-09 nicht einplanen (3. Versuch): InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
-29.12. 14:11  youtube: konnte pick-11 nicht einplanen (3. Versuch): InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
-29.12. 14:11  youtube: konnte crim-08 nicht einplanen (3. Versuch): InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
-29.12. 14:11  youtube: konnte folk-08 nicht einplanen (3. Versuch): InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
-29.12. 14:11  youtube: konnte paradox-32 nicht einplanen (3. Versuch): InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
-29.12. 14:11  youtube: konnte paradox-33 nicht einplanen (3. Versuch): InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
-29.12. 14:11  youtube: konnte paradox-34 nicht einplanen (3. Versuch): InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
-29.12. 14:11  youtube: konnte paradox-35 nicht einplanen (3. Versuch): InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
 29.12. 14:11  youtube: konnte paradox-36 nicht einplanen (3. Versuch): InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
 29.12. 14:11  youtube: konnte paradox-37 nicht einplanen (3. Versuch): InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
 29.12. 14:11  youtube: konnte paradox-38 nicht einplanen (3. Versuch): InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
@@ -123,8 +91,40 @@ Insgesamt veröffentlicht: TikTok 143, YouTube 118
 29.12. 14:11  youtube: konnte paradox-41 nicht einplanen (3. Versuch): InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
 29.12. 14:11  youtube: konnte paradox-42 nicht einplanen (3. Versuch): InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
 29.12. 14:11  youtube: konnte paradox-43 nicht einplanen (3. Versuch): InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
+29.12. 14:12  youtube: konnte starlink-1 nicht einplanen (4. Versuch): InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
+29.12. 14:12  youtube: konnte folk-03 nicht einplanen (4. Versuch): InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
+29.12. 14:12  youtube: konnte verschw-07 nicht einplanen (4. Versuch): InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
+29.12. 14:12  youtube: konnte crim-05 nicht einplanen (4. Versuch): InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
+29.12. 14:12  youtube: konnte boring-1 nicht einplanen (4. Versuch): InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
+29.12. 14:12  youtube: konnte pick-08 nicht einplanen (4. Versuch): InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
+29.12. 14:12  youtube: konnte folk-07 nicht einplanen (4. Versuch): InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
+29.12. 14:12  youtube: konnte verschw-09 nicht einplanen (4. Versuch): InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
+29.12. 14:12  youtube: konnte crim-07 nicht einplanen (4. Versuch): InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
+29.12. 14:12  youtube: konnte crim-03 nicht einplanen (4. Versuch): InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
+29.12. 14:12  youtube: konnte folk-05 nicht einplanen (4. Versuch): InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
+29.12. 14:12  youtube: konnte verschw-10 nicht einplanen (4. Versuch): InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
+29.12. 14:12  youtube: konnte pick-03 nicht einplanen (4. Versuch): InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
+29.12. 14:12  youtube: konnte crim-06 nicht einplanen (4. Versuch): InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
+29.12. 14:12  youtube: konnte folk-02 nicht einplanen (4. Versuch): InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
+29.12. 14:12  youtube: konnte verschw-11 nicht einplanen (4. Versuch): InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
+29.12. 14:12  youtube: konnte crim-09 nicht einplanen (4. Versuch): InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
+29.12. 14:12  youtube: konnte pick-11 nicht einplanen (4. Versuch): InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
+29.12. 14:12  youtube: konnte crim-08 nicht einplanen (4. Versuch): InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
+29.12. 14:12  youtube: konnte folk-08 nicht einplanen (4. Versuch): InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
+29.12. 14:12  youtube: konnte paradox-32 nicht einplanen (4. Versuch): InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
+29.12. 14:12  youtube: konnte paradox-33 nicht einplanen (4. Versuch): InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
+29.12. 14:12  youtube: konnte paradox-34 nicht einplanen (4. Versuch): InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
+29.12. 14:12  youtube: konnte paradox-35 nicht einplanen (4. Versuch): InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
+29.12. 14:12  youtube: konnte paradox-36 nicht einplanen (4. Versuch): InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
+29.12. 14:12  youtube: konnte paradox-37 nicht einplanen (4. Versuch): InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
+29.12. 14:12  youtube: konnte paradox-38 nicht einplanen (4. Versuch): InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
+29.12. 14:12  youtube: konnte paradox-39 nicht einplanen (4. Versuch): InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
+29.12. 14:12  youtube: konnte paradox-40 nicht einplanen (4. Versuch): InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
+29.12. 14:12  youtube: konnte paradox-41 nicht einplanen (4. Versuch): InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
+29.12. 14:12  youtube: konnte paradox-42 nicht einplanen (4. Versuch): InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
+29.12. 14:12  youtube: konnte paradox-43 nicht einplanen (4. Versuch): InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
 ```
 
 ---
 Das Auffüllen läuft alle 30 Minuten als GitHub-Action (`autopost/cloud.py`, Version 2.6), auch wenn der PC aus ist.
-Zuletzt bestätigter Lauf: Di 29.12. 14:11 <!-- puls 2026-12-29T13:11:55.000Z -->
+Zuletzt bestätigter Lauf: Di 29.12. 14:12 <!-- puls 2026-12-29T13:12:21.000Z -->
