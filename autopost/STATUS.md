@@ -1,12 +1,11 @@
 # AutoVideo: Stand
 
-Stand: Di 29.12.2026 12:41 · bei Buffer eingeplant: TikTok 10, YouTube 1 · im Plan warten 35 Clips · reicht bis etwa Do 21.01.2027
+Stand: Di 29.12.2026 13:11 · bei Buffer eingeplant: TikTok 10, YouTube 0 · im Plan warten 36 Clips · reicht bis etwa Do 21.01.2027
 
 ## Fix bei Buffer eingeplant
 
 | Clip | TikTok | YouTube |
 |---|---|---|
-| starlink-1 — Starlink Teil 1/2 | – | Di 29.12. 13:00 |
 | folk-08 — Das versunkene Land unter der Nordsee | Di 29.12. 19:30 | – |
 | paradox-32 — Denk nicht an einen rosa Elefanten | Mi 30.12. 12:15 | – |
 | paradox-33 — Das Auswahl-Paradoxon | Mi 30.12. 19:30 | – |
@@ -20,10 +19,10 @@ Stand: Di 29.12.2026 12:41 · bei Buffer eingeplant: TikTok 10, YouTube 1 · im 
 
 ## Wartet im Plan
 
-35 Clips. Als Nächstes:
+36 Clips. Als Nächstes:
 
 - TikTok: paradox-41, paradox-42, paradox-43
-- YouTube: starlink-2, folk-03, folk-04, verschw-07, crim-05, boring-1, pick-08, folk-07 …
+- YouTube: starlink-1, starlink-2, folk-03, folk-04, verschw-07, crim-05, boring-1, pick-08 …
 
 ## Zuletzt veröffentlicht
 
@@ -44,56 +43,89 @@ Insgesamt veröffentlicht: TikTok 143, YouTube 118
 
 ## Probleme
 
-- Nur noch 1 Posts auf youtube geplant: starlink-2 liess sich nicht einplanen
+- youtube hat starlink-1 abgelehnt: Tageslimit von Buffer erreicht (0 Posts in 24 Stunden)
+- youtube: nur noch 0 Posts geplant, Auffüllen klappt nicht
 - starlink-2 auf youtube: 2 Fehlversuche beim Einplanen
+- starlink-1 auf youtube: 1 Fehlversuche beim Einplanen
+- folk-03 auf youtube: 1 Fehlversuche beim Einplanen
+- verschw-07 auf youtube: 1 Fehlversuche beim Einplanen
+- crim-05 auf youtube: 1 Fehlversuche beim Einplanen
+- boring-1 auf youtube: 1 Fehlversuche beim Einplanen
+- pick-08 auf youtube: 1 Fehlversuche beim Einplanen
+- folk-07 auf youtube: 1 Fehlversuche beim Einplanen
+- verschw-09 auf youtube: 1 Fehlversuche beim Einplanen
+- crim-07 auf youtube: 1 Fehlversuche beim Einplanen
+- crim-03 auf youtube: 1 Fehlversuche beim Einplanen
+- folk-05 auf youtube: 1 Fehlversuche beim Einplanen
+- verschw-10 auf youtube: 1 Fehlversuche beim Einplanen
+- pick-03 auf youtube: 1 Fehlversuche beim Einplanen
+- crim-06 auf youtube: 1 Fehlversuche beim Einplanen
+- folk-02 auf youtube: 1 Fehlversuche beim Einplanen
+- verschw-11 auf youtube: 1 Fehlversuche beim Einplanen
+- crim-09 auf youtube: 1 Fehlversuche beim Einplanen
+- pick-11 auf youtube: 1 Fehlversuche beim Einplanen
+- crim-08 auf youtube: 1 Fehlversuche beim Einplanen
+- folk-08 auf youtube: 1 Fehlversuche beim Einplanen
+- paradox-32 auf youtube: 1 Fehlversuche beim Einplanen
+- paradox-33 auf youtube: 1 Fehlversuche beim Einplanen
+- paradox-34 auf youtube: 1 Fehlversuche beim Einplanen
+- paradox-35 auf youtube: 1 Fehlversuche beim Einplanen
+- paradox-36 auf youtube: 1 Fehlversuche beim Einplanen
+- paradox-37 auf youtube: 1 Fehlversuche beim Einplanen
+- paradox-38 auf youtube: 1 Fehlversuche beim Einplanen
+- paradox-39 auf youtube: 1 Fehlversuche beim Einplanen
+- paradox-40 auf youtube: 1 Fehlversuche beim Einplanen
+- paradox-41 auf youtube: 1 Fehlversuche beim Einplanen
+- paradox-42 auf youtube: 1 Fehlversuche beim Einplanen
+- paradox-43 auf youtube: 1 Fehlversuche beim Einplanen
 - smoking-15 auf YouTube: nicht veröffentlicht (20.12.). Tageslimit von Buffer erreicht (1 Posts in 24 Stunden)
 - smoking-12 auf YouTube: nicht veröffentlicht (20.12.). Tageslimit von Buffer erreicht (1 Posts in 24 Stunden)
 
 ## Protokoll
 
 ```
-28.12. 20:41  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (0). Please consider scheduling this post for another day.)
-28.12. 21:11  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (0). Please consider scheduling this post for another day.)
-28.12. 21:41  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (0). Please consider scheduling this post for another day.)
-28.12. 21:41  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (0). Please consider scheduling this post for another day.)
-28.12. 22:11  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (0). Please consider scheduling this post for another day.)
-28.12. 22:41  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (0). Please consider scheduling this post for another day.)
-28.12. 23:11  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (0). Please consider scheduling this post for another day.)
-28.12. 23:41  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (0). Please consider scheduling this post for another day.)
-29.12. 00:11  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (0). Please consider scheduling this post for another day.)
-29.12. 00:11  ACHTUNG: youtube: nur noch 1 Posts geplant, Auffüllen klappt nicht
-29.12. 00:41  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (0). Please consider scheduling this post for another day.)
-29.12. 01:11  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (0). Please consider scheduling this post for another day.)
-29.12. 01:41  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (0). Please consider scheduling this post for another day.)
-29.12. 02:11  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (0). Please consider scheduling this post for another day.)
-29.12. 02:41  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (0). Please consider scheduling this post for another day.)
-29.12. 03:11  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (0). Please consider scheduling this post for another day.)
-29.12. 03:11  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (0). Please consider scheduling this post for another day.)
-29.12. 03:41  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (0). Please consider scheduling this post for another day.)
-29.12. 04:11  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (0). Please consider scheduling this post for another day.)
-29.12. 04:41  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (0). Please consider scheduling this post for another day.)
-29.12. 05:11  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (0). Please consider scheduling this post for another day.)
-29.12. 05:41  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (0). Please consider scheduling this post for another day.)
-29.12. 06:11  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (0). Please consider scheduling this post for another day.)
-29.12. 06:41  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (0). Please consider scheduling this post for another day.)
-29.12. 07:11  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (0). Please consider scheduling this post for another day.)
-29.12. 07:41  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (0). Please consider scheduling this post for another day.)
-29.12. 08:11  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (0). Please consider scheduling this post for another day.)
-29.12. 08:41  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (0). Please consider scheduling this post for another day.)
-29.12. 08:41  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (0). Please consider scheduling this post for another day.)
-29.12. 09:11  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
-29.12. 09:41  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
-29.12. 10:11  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
-29.12. 10:41  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
-29.12. 11:11  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
 29.12. 11:41  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
 29.12. 12:11  youtube: konnte starlink-2 nicht einplanen (1. Versuch): InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
 29.12. 12:11  ACHTUNG: Nur noch 1 Posts auf youtube geplant: starlink-2 liess sich nicht einplanen
 29.12. 12:41  tiktok: veröffentlicht — crim-08  https://tiktok.com/@usert4re69298394883925/video/7724683149682281767
 29.12. 12:41  tiktok: eingeplant So 03.01. 12:15 — paradox-40
 29.12. 12:41  youtube: konnte starlink-2 nicht einplanen (2. Versuch): InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
+29.12. 13:11  youtube: starlink-1 wird einmal nachgeholt (Tageslimit von Buffer erreicht (0 Posts in 24 Stunden))
+29.12. 13:11  youtube: konnte starlink-1 nicht einplanen (1. Versuch): InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
+29.12. 13:11  youtube: konnte folk-03 nicht einplanen (1. Versuch): InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
+29.12. 13:11  youtube: konnte verschw-07 nicht einplanen (1. Versuch): InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
+29.12. 13:11  youtube: konnte crim-05 nicht einplanen (1. Versuch): InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
+29.12. 13:11  youtube: konnte boring-1 nicht einplanen (1. Versuch): InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
+29.12. 13:11  youtube: konnte pick-08 nicht einplanen (1. Versuch): InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
+29.12. 13:11  youtube: konnte folk-07 nicht einplanen (1. Versuch): InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
+29.12. 13:11  youtube: konnte verschw-09 nicht einplanen (1. Versuch): InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
+29.12. 13:11  youtube: konnte crim-07 nicht einplanen (1. Versuch): InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
+29.12. 13:11  youtube: konnte crim-03 nicht einplanen (1. Versuch): InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
+29.12. 13:11  youtube: konnte folk-05 nicht einplanen (1. Versuch): InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
+29.12. 13:11  youtube: konnte verschw-10 nicht einplanen (1. Versuch): InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
+29.12. 13:11  youtube: konnte pick-03 nicht einplanen (1. Versuch): InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
+29.12. 13:11  youtube: konnte crim-06 nicht einplanen (1. Versuch): InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
+29.12. 13:11  youtube: konnte folk-02 nicht einplanen (1. Versuch): InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
+29.12. 13:11  youtube: konnte verschw-11 nicht einplanen (1. Versuch): InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
+29.12. 13:11  youtube: konnte crim-09 nicht einplanen (1. Versuch): InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
+29.12. 13:11  youtube: konnte pick-11 nicht einplanen (1. Versuch): InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
+29.12. 13:11  youtube: konnte crim-08 nicht einplanen (1. Versuch): InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
+29.12. 13:11  youtube: konnte folk-08 nicht einplanen (1. Versuch): InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
+29.12. 13:11  youtube: konnte paradox-32 nicht einplanen (1. Versuch): InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
+29.12. 13:11  youtube: konnte paradox-33 nicht einplanen (1. Versuch): InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
+29.12. 13:11  youtube: konnte paradox-34 nicht einplanen (1. Versuch): InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
+29.12. 13:11  youtube: konnte paradox-35 nicht einplanen (1. Versuch): InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
+29.12. 13:11  youtube: konnte paradox-36 nicht einplanen (1. Versuch): InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
+29.12. 13:11  youtube: konnte paradox-37 nicht einplanen (1. Versuch): InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
+29.12. 13:11  youtube: konnte paradox-38 nicht einplanen (1. Versuch): InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
+29.12. 13:11  youtube: konnte paradox-39 nicht einplanen (1. Versuch): InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
+29.12. 13:11  youtube: konnte paradox-40 nicht einplanen (1. Versuch): InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
+29.12. 13:11  youtube: konnte paradox-41 nicht einplanen (1. Versuch): InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
+29.12. 13:11  youtube: konnte paradox-42 nicht einplanen (1. Versuch): InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
+29.12. 13:11  youtube: konnte paradox-43 nicht einplanen (1. Versuch): InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
+29.12. 13:11  ACHTUNG: youtube hat starlink-1 abgelehnt: Tageslimit von Buffer erreicht (0 Posts in 24 Stunden)
 ```
 
 ---
 Das Auffüllen läuft alle 30 Minuten als GitHub-Action (`autopost/cloud.py`, Version 2.6), auch wenn der PC aus ist.
-Zuletzt bestätigter Lauf: Di 29.12. 12:41 <!-- puls 2026-12-29T11:41:07.000Z -->
+Zuletzt bestätigter Lauf: Di 29.12. 13:11 <!-- puls 2026-12-29T12:11:21.000Z -->
