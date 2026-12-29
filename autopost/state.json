@@ -2090,17 +2090,23 @@
  },
  "meta": {
   "version": 2,
-  "zeit": "2026-12-29 00:11",
+  "zeit": "2026-12-29 12:11",
   "herkunft": "Umzug vom PC-Script am 04.12.2026",
   "abfrage": "seiten+text+fehler",
-  "fehlversuche": {},
+  "fehlversuche": {
+   "starlink-2:youtube": {
+    "n": 1,
+    "tag": "2026-12-29"
+   }
+  },
   "alarme": {
    "error:smoking-12:youtube": "2026-12-20",
    "error:smoking-15:youtube": "2026-12-20",
    "error:terafab-2:youtube": "2026-12-17",
    "vorrat:youtube": "2026-12-29",
    "error:terafab-3:youtube": "2026-12-19",
-   "fehlend": "2026-12-27"
+   "fehlend": "2026-12-27",
+   "blockiert:starlink-2": "2026-12-29"
   },
   "umgeplant": {
    "youtube": {
