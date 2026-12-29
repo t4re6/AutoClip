@@ -52,7 +52,6 @@ Insgesamt veröffentlicht: TikTok 142, YouTube 118
 
 ```
 28.12. 16:11  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
-28.12. 16:11  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
 28.12. 16:41  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
 28.12. 17:11  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
 28.12. 17:41  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)
@@ -91,8 +90,9 @@ Insgesamt veröffentlicht: TikTok 142, YouTube 118
 29.12. 07:11  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (0). Please consider scheduling this post for another day.)
 29.12. 07:41  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (0). Please consider scheduling this post for another day.)
 29.12. 08:11  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (0). Please consider scheduling this post for another day.)
+29.12. 08:41  youtube: Buffer nimmt nichts mehr an (You have already scheduled the maximum number of posts YouTube allows in a day (0). Please consider scheduling this post for another day.)
 ```
 
 ---
 Das Auffüllen läuft alle 30 Minuten als GitHub-Action (`autopost/cloud.py`, Version 2.6), auch wenn der PC aus ist.
-Zuletzt bestätigter Lauf: Di 29.12. 08:11 <!-- puls 2026-12-29T07:11:02.000Z -->
+Zuletzt bestätigter Lauf: Di 29.12. 08:41 <!-- puls 2026-12-29T07:41:02.000Z -->
