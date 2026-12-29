@@ -1,12 +1,11 @@
 # AutoVideo: Stand
 
-Stand: Di 29.12.2026 14:41 · bei Buffer eingeplant: TikTok 10, YouTube 0 · im Plan warten 36 Clips · reicht bis etwa Do 21.01.2027
+Stand: Di 29.12.2026 19:41 · bei Buffer eingeplant: TikTok 10, YouTube 0 · im Plan warten 36 Clips · reicht bis etwa Do 21.01.2027
 
 ## Fix bei Buffer eingeplant
 
 | Clip | TikTok | YouTube |
 |---|---|---|
-| folk-08 — Das versunkene Land unter der Nordsee | Di 29.12. 19:30 | – |
 | paradox-32 — Denk nicht an einen rosa Elefanten | Mi 30.12. 12:15 | – |
 | paradox-33 — Das Auswahl-Paradoxon | Mi 30.12. 19:30 | – |
 | paradox-34 — Das Geburtstagsparadoxon | Do 31.12. 12:15 | – |
@@ -16,16 +15,18 @@ Stand: Di 29.12.2026 14:41 · bei Buffer eingeplant: TikTok 10, YouTube 0 · im 
 | paradox-38 — Das Raben-Paradoxon | Sa 02.01. 12:15 | – |
 | paradox-39 — Das Temperatur-Paradoxon | Sa 02.01. 19:30 | – |
 | paradox-40 — Gibt es uninteressante Zahlen? | So 03.01. 12:15 | – |
+| paradox-41 — Unaufhaltsame Kraft gegen unbewegliches Objekt | So 03.01. 19:30 | – |
 
 ## Wartet im Plan
 
 36 Clips. Als Nächstes:
 
-- TikTok: paradox-41, paradox-42, paradox-43
+- TikTok: paradox-42, paradox-43
 - YouTube: starlink-1, starlink-2, folk-03, folk-04, verschw-07, crim-05, boring-1, pick-08 …
 
 ## Zuletzt veröffentlicht
 
+- Di 29.12. 19:30 · folk-08 — Das versunkene Land unter der Nordsee · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7724795870922738977) · YouTube: offen
 - Di 29.12. 12:15 · crim-08 — Er greift einen 72-Jährigen an. Fehler. · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7724683149682281767) · YouTube: offen
 - Mo 28.12. 19:30 · pick-11 — Ganze Stadt kennt ihn, weil er bei Marli gesungen hat · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7724424734267542817) · YouTube: offen
 - Mo 28.12. 13:00 · verschw-05 — Marli «gesteht» die Rituale · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7720342881046662439) · [YouTube](https://www.youtube.com/shorts/5MO3IFiDWaU)
@@ -37,9 +38,8 @@ Stand: Di 29.12.2026 14:41 · bei Buffer eingeplant: TikTok 10, YouTube 0 · im 
 - Sa 26.12. 13:00 · pick-09 — Scheiss auf Klamotten, kauf dir mal ein Möbel · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7719971738183814439) · [YouTube](https://www.youtube.com/shorts/QAsZyArWDvk)
 - Sa 26.12. 12:15 · pick-03 — Profilbild-Check vor der Kamera · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7723569774688554279) · YouTube: offen
 - Fr 25.12. 19:30 · verschw-13 — Der Dämon zeigt sich (Teil 2/2) · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7723311155287985441) · YouTube: offen
-- Fr 25.12. 13:00 · teslasolar-2 — Tesla-Solarfabrik Teil 2/2 · [TikTok](https://tiktok.com/@usert4re69298394883925/video/7719859052519443745) · [YouTube](https://www.youtube.com/shorts/efsHF-Ue4WM)
 
-Insgesamt veröffentlicht: TikTok 143, YouTube 118
+Insgesamt veröffentlicht: TikTok 144, YouTube 118
 
 ## Probleme
 
@@ -83,8 +83,6 @@ Insgesamt veröffentlicht: TikTok 143, YouTube 118
 ## Protokoll
 
 ```
-29.12. 14:41  youtube: konnte paradox-36 nicht einplanen (5. Versuch): InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
-29.12. 14:41  youtube: konnte paradox-37 nicht einplanen (5. Versuch): InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
 29.12. 14:41  youtube: konnte paradox-38 nicht einplanen (5. Versuch): InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
 29.12. 14:41  youtube: konnte paradox-39 nicht einplanen (5. Versuch): InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
 29.12. 14:41  youtube: konnte paradox-40 nicht einplanen (5. Versuch): InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
@@ -123,8 +121,10 @@ Insgesamt veröffentlicht: TikTok 143, YouTube 118
 29.12. 14:41  ACHTUNG: paradox-41 lässt sich auf youtube nicht einplanen: InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
 29.12. 14:41  ACHTUNG: paradox-42 lässt sich auf youtube nicht einplanen: InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
 29.12. 14:41  ACHTUNG: paradox-43 lässt sich auf youtube nicht einplanen: InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
+29.12. 19:41  tiktok: veröffentlicht — folk-08  https://tiktok.com/@usert4re69298394883925/video/7724795870922738977
+29.12. 19:41  tiktok: eingeplant So 03.01. 19:30 — paradox-41
 ```
 
 ---
 Das Auffüllen läuft alle 30 Minuten als GitHub-Action (`autopost/cloud.py`, Version 2.6), auch wenn der PC aus ist.
-Zuletzt bestätigter Lauf: Di 29.12. 15:11 <!-- puls 2026-12-29T14:11:03.000Z -->
+Zuletzt bestätigter Lauf: Di 29.12. 19:41 <!-- puls 2026-12-29T18:41:06.000Z -->
